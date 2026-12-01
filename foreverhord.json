@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:31:01.547Z",
+  "generatedAt": "2026-12-01T00:18:18.658Z",
   "region": "EU",
   "guild": {
     "id": 797001,
@@ -7349,7 +7349,7 @@
       "surname": "Kristus",
       "slug": "chrille-kristus",
       "rank": 4,
-      "level": 14,
+      "level": 15,
       "classId": 5,
       "className": "Priest",
       "raceId": 8,
@@ -7358,9 +7358,9 @@
         "gender": "MALE",
         "race": "Troll",
         "className": "Priest",
-        "level": 14,
-        "experience": 2718,
-        "lastLogin": "2026-11-27T11:06:07.000Z",
+        "level": 15,
+        "experience": 12309,
+        "lastLogin": "2026-11-30T19:11:17.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -7369,7 +7369,7 @@
           "trees": [
             {
               "name": "Holy",
-              "points": 3
+              "points": 4
             },
             {
               "name": "Discipline",
@@ -7381,21 +7381,28 @@
           {
             "name": "Alchemy",
             "type": "primary",
-            "skill": 38,
+            "skill": 59,
             "max": 75,
-            "recipes": 4,
+            "recipes": 11,
             "known": [
+              "Cerulean Dye",
               "Elixir of Minor Defense",
               "Elixir of Minor Force",
+              "Elixir of Minor Fortitude",
+              "Elixir of Minor Strength",
+              "Mana Well",
               "Minor Arcane Elixir",
-              "Minor Troll's Blood Elixir"
+              "Minor Mana Potion",
+              "Minor Rejuvenation Potion",
+              "Minor Troll's Blood Elixir",
+              "Sulfuric Acid"
             ]
           },
           {
             "name": "Herbalism",
             "type": "primary",
-            "skill": 56,
-            "max": 75,
+            "skill": 61,
+            "max": 150,
             "recipes": 3,
             "known": [
               "Herbalism",
@@ -7447,7 +7454,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 38 / 40"
+              "durability": "Durability 35 / 40"
             }
           },
           {
@@ -7461,22 +7468,29 @@
               "type": "Waist",
               "sub": "Cloth",
               "armor": "3 Armor",
-              "durability": "Durability 10 / 12"
+              "durability": "Durability 9 / 12"
             }
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 6713,
-            "name": "Ripped Pants",
-            "quality": "COMMON",
+            "id": 3291,
+            "name": "Ancestral Woollies",
+            "quality": "UNCOMMON",
             "level": null,
             "tip": {
-              "bind": "Binds when picked up",
+              "bind": "Binds when equipped",
               "type": "Legs",
               "sub": "Cloth",
-              "armor": "9 Armor",
-              "durability": "Durability 29 / 30"
+              "armor": "22 Armor",
+              "stats": [
+                {
+                  "t": "+3 Spirit",
+                  "g": true
+                }
+              ],
+              "req": "Requires Level 8",
+              "durability": "Durability 31 / 35"
             }
           },
           {
@@ -7502,7 +7516,7 @@
                 }
               ],
               "req": "Requires Level 10",
-              "durability": "Durability 22 / 25"
+              "durability": "Durability 21 / 25"
             }
           },
           {
@@ -7523,7 +7537,37 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 14 / 16"
+              "durability": "Durability 12 / 16"
+            }
+          },
+          {
+            "slot": "Hands",
+            "slotType": "HANDS",
+            "id": 3308,
+            "name": "Barbaric Cloth Gloves",
+            "quality": "UNCOMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when equipped",
+              "type": "Hands",
+              "sub": "Cloth",
+              "armor": "17 Armor",
+              "stats": [
+                {
+                  "t": "+1 Strength",
+                  "g": false
+                },
+                {
+                  "t": "+1 Stamina",
+                  "g": false
+                },
+                {
+                  "t": "+2 Spirit",
+                  "g": true
+                }
+              ],
+              "req": "Requires Level 10",
+              "durability": "Durability 17 / 18"
             }
           },
           {
@@ -7569,33 +7613,49 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 4566,
-            "name": "Sturdy Quarterstaff of Healing",
+            "id": 272996,
+            "name": "Trogg Scepter",
+            "quality": "RARE",
+            "level": null,
+            "tip": {
+              "bind": "Binds when picked up",
+              "type": "Main Hand",
+              "sub": "Mace",
+              "damage": "13 - 26 Damage",
+              "speed": "Speed 2.40",
+              "dps": "(8.1 damage per second)",
+              "stats": [
+                {
+                  "t": "+4 Spirit",
+                  "g": true
+                }
+              ],
+              "req": "Requires Level 13",
+              "durability": "Durability 65 / 65"
+            }
+          },
+          {
+            "slot": "Off Hand",
+            "slotType": "OFF_HAND",
+            "id": 15970,
+            "name": "Native Branch of the Gorilla",
             "quality": "UNCOMMON",
             "level": null,
             "tip": {
               "bind": "Binds when equipped",
-              "type": "Two-Hand",
-              "sub": "Staff",
-              "damage": "15 - 23 Damage",
-              "speed": "Speed 2.80",
-              "dps": "(6.8 damage per second)",
+              "type": "Held In Off-hand",
+              "sub": "Miscellaneous",
               "stats": [
                 {
-                  "t": "+3 Intellect",
+                  "t": "+1 Intellect",
                   "g": false
                 },
                 {
-                  "t": "+4 Spell Damage",
-                  "g": true
-                },
-                {
-                  "t": "+11 Spell Healing",
-                  "g": true
+                  "t": "+1 Strength",
+                  "g": false
                 }
               ],
-              "req": "Requires Level 8",
-              "durability": "Durability 50 / 50"
+              "req": "Requires Level 10"
             }
           },
           {
@@ -7619,15 +7679,15 @@
                 }
               ],
               "req": "Requires Level 5",
-              "durability": "Durability 27 / 35"
+              "durability": "Durability 17 / 35"
             }
           }
         ],
         "stats": {
           "attributes": {
             "strength": [
-              23,
-              23
+              24,
+              26
             ],
             "agility": [
               25,
@@ -7635,23 +7695,23 @@
             ],
             "stamina": [
               26,
-              30
+              31
             ],
             "intellect": [
-              34,
-              39
+              35,
+              38
             ],
             "spirit": [
-              40,
-              42
+              42,
+              53
             ],
             "armor": [
               1,
-              114
+              144
             ],
             "defense": [
-              65,
-              65
+              68,
+              68
             ]
           },
           "resistances": {
@@ -7662,13 +7722,13 @@
             "shadow": 0
           },
           "melee": {
-            "min": 17.6,
-            "max": 25.6,
-            "speed": 2.8,
-            "dps": 7.7,
-            "offDps": 0.7,
+            "min": 15.7,
+            "max": 28.7,
+            "speed": 2.4,
+            "dps": 9.3,
+            "offDps": 0,
             "hit": 0,
-            "crit": 2.6,
+            "crit": 3.4,
             "haste": 0
           },
           "ranged": {
@@ -7676,66 +7736,66 @@
             "min": 15,
             "max": 27.5,
             "hit": 0,
-            "crit": 5.1,
+            "crit": 5.2,
             "haste": 0
           },
           "spell": {
-            "healing": 12,
+            "healing": 34,
             "hit": 0,
-            "crit": 4.2,
+            "crit": 3.9,
             "haste": 0,
             "penetration": 0,
-            "regen": 52,
+            "regen": 64,
             "regenCombat": 0
           },
           "parry": 0,
           "block": 0,
           "speed": 100,
-          "health": 297,
-          "power": 565,
+          "health": 322,
+          "power": 572,
           "powerType": "Mana",
-          "crit": 5.1,
+          "crit": 5.2,
           "haste": 0,
-          "dodge": 5,
-          "attackPower": 13,
-          "spellPower": 5,
-          "dps": 7.7
+          "dodge": 4.9,
+          "attackPower": 16,
+          "spellPower": 12,
+          "dps": 9.3
         },
-        "questsCompleted": 88,
+        "questsCompleted": 97,
         "honorableKills": 0,
         "reputations": [
           {
             "faction": "Darkspear Trolls",
             "standing": "Friendly",
-            "value": 4963,
+            "value": 5163,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Orgrimmar",
             "standing": "Friendly",
-            "value": 4651,
+            "value": 5151,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Thunder Bluff",
             "standing": "Friendly",
-            "value": 293,
+            "value": 393,
             "max": 6000,
             "tier": 4
+          },
+          {
+            "faction": "Undercity",
+            "standing": "Neutral",
+            "value": 962,
+            "max": 3000,
+            "tier": 3
           },
           {
             "faction": "Ratchet",
             "standing": "Neutral",
             "value": 900,
-            "max": 3000,
-            "tier": 3
-          },
-          {
-            "faction": "Undercity",
-            "standing": "Neutral",
-            "value": 862,
             "max": 3000,
             "tier": 3
           }
@@ -7744,38 +7804,48 @@
         "statistics": {
           "values": {
             "Times camped": 2,
-            "Mana potions consumed": 1,
-            "Elixirs consumed": 8,
+            "Mana potions consumed": 3,
+            "Elixirs consumed": 13,
             "Beverages consumed": 2,
-            "Food eaten": 3,
+            "Food eaten": 6,
             "Most Horde factions at Exalted": 4,
             "Total factions encountered": 7,
             "Mounts owned": 1,
-            "Total kills": 587,
-            "Total kills that grant experience or honor": 574,
-            "Creatures killed": 579,
-            "Different creature types killed": 4,
-            "Creature type killed the most": 291,
+            "Total 5-player dungeons entered": 1,
+            "Bazzalan kills (Ragefire Chasm)": 1,
+            "Total kills": 710,
+            "Total kills that grant experience or honor": 697,
+            "Creatures killed": 702,
+            "Different creature types killed": 5,
+            "Creature type killed the most": 351,
             "Critters killed": 8,
-            "Total Killing Blows": 450,
-            "World Killing Blows": 450,
-            "Continent with the most Killing Blows": 420,
+            "Total Killing Blows": 476,
+            "World Killing Blows": 466,
+            "Continent with the most Killing Blows": 436,
             "Total deaths": 2,
-            "Quests completed": 64,
+            "Quests completed": 73,
             "Average quests completed per day": 0,
+            "Quests abandoned": 1,
             "Professions learned": 2,
             "Professions at maximum skill": 2,
             "Secondary skills at maximum skill": 1,
             "Weapon skills at maximum skill": 4,
             "Cooking skill": 1,
             "Cooking Recipes known": 10,
-            "First Aid skill": 38,
-            "Highest Alchemy skill": 38,
-            "Alchemy Recipes learned": 10,
-            "Highest Herbalism skill": 56,
+            "First Aid skill": 59,
+            "Highest Alchemy skill": 59,
+            "Alchemy Recipes learned": 24,
+            "Highest Herbalism skill": 61,
+            "Flight paths taken": 2,
             "Number of times hearthed": 1
           },
-          "bosses": [],
+          "bosses": [
+            {
+              "boss": "Bazzalan",
+              "instance": "Ragefire Chasm",
+              "kills": 1
+            }
+          ],
           "groups": [
             {
               "name": "Character",
@@ -7803,6 +7873,18 @@
               "name": "Character · Gear",
               "stats": [
                 "Mounts owned"
+              ]
+            },
+            {
+              "name": "Dungeons & Raids",
+              "stats": [
+                "Total 5-player dungeons entered"
+              ]
+            },
+            {
+              "name": "Dungeons & Raids · Boss Kills",
+              "stats": [
+                "Bazzalan kills (Ragefire Chasm)"
               ]
             },
             {
@@ -7839,7 +7921,8 @@
               "name": "Quests",
               "stats": [
                 "Quests completed",
-                "Average quests completed per day"
+                "Average quests completed per day",
+                "Quests abandoned"
               ]
             },
             {
@@ -7870,6 +7953,7 @@
             {
               "name": "Travel",
               "stats": [
+                "Flight paths taken",
                 "Number of times hearthed"
               ]
             }
@@ -7964,7 +8048,9 @@
       "3191": "https://render.worldofwarcraft.com/forever-eu/icons/56/132397.jpg",
       "3193": "https://render.worldofwarcraft.com/forever-eu/icons/56/133052.jpg",
       "3284": "https://render.worldofwarcraft.com/forever-eu/icons/56/132542.jpg",
+      "3291": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
       "3306": "https://render.worldofwarcraft.com/forever-eu/icons/56/132647.jpg",
+      "3308": "https://render.worldofwarcraft.com/forever-eu/icons/56/132952.jpg",
       "3309": "https://render.worldofwarcraft.com/forever-eu/icons/56/134706.jpg",
       "3363": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg",
       "3370": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg",
@@ -8046,6 +8132,7 @@
       "271209": "https://render.worldofwarcraft.com/forever-eu/icons/56/134653.jpg",
       "271216": "https://render.worldofwarcraft.com/forever-eu/icons/56/133728.jpg",
       "271668": "https://render.worldofwarcraft.com/forever-eu/icons/56/7813752.jpg",
+      "272996": "https://render.worldofwarcraft.com/forever-eu/icons/56/133727.jpg",
       "273005": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg",
       "277109": "https://render.worldofwarcraft.com/forever-eu/icons/56/7798447.jpg",
       "279391": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg",
@@ -8250,7 +8337,9 @@
       "3191": true,
       "3193": true,
       "3284": true,
+      "3291": true,
       "3306": true,
+      "3308": true,
       "3309": true,
       "3363": true,
       "3370": true,
@@ -8332,6 +8421,7 @@
       "271209": false,
       "271216": false,
       "271668": false,
+      "272996": false,
       "273005": false,
       "277109": false,
       "279391": false,
