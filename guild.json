@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:03:40.618Z",
+  "generatedAt": "2026-12-18T01:49:00.067Z",
   "region": "EU",
   "guild": {
     "id": 110163,
@@ -6228,8 +6228,8 @@
         "race": "Windshaper Skyborne",
         "className": "Druid",
         "level": 56,
-        "experience": 945,
-        "lastLogin": "2026-12-16T23:26:24.000Z",
+        "experience": 164813,
+        "lastLogin": "2026-12-17T23:44:01.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -6250,9 +6250,9 @@
           {
             "name": "Alchemy",
             "type": "primary",
-            "skill": 244,
+            "skill": 296,
             "max": 300,
-            "recipes": 48,
+            "recipes": 58,
             "known": [
               "Arcane Elixir",
               "Blackmouth Oil",
@@ -6267,7 +6267,9 @@
               "Elixir of Fire Power",
               "Elixir of Giant Growth",
               "Elixir of Greater Agility",
+              "Elixir of Greater Defense",
               "Elixir of Greater Intellect",
+              "Elixir of Holy Power",
               "Elixir of Lesser Agility",
               "Elixir of Lesser Defense",
               "Elixir of Lesser Fortitude",
@@ -6278,19 +6280,26 @@
               "Elixir of Minor Spirit",
               "Elixir of Minor Strength",
               "Elixir of Ogre Strength",
+              "Elixir of Shadow Power",
               "Elixir of Spirit",
+              "Elixir of the Mongoose",
+              "Elixir of the Sages",
               "Elixir of Wisdom",
               "Fire Oil",
               "Frenzy Potion",
+              "Gift of Arthas",
               "Greater Mana Potion",
+              "Invisibility Potion",
               "Lesser Invisibility Potion",
               "Lesser Mageblood Elixir",
               "Lesser Mana Potion",
               "Lesser Troll's Blood Elixir",
+              "Limited Invulnerability Potion",
               "Magenta Dye",
               "Mana Potion",
               "Mana Well",
               "Mender's Potion",
+              "Mighty Rage Potion",
               "Minor Arcane Elixir",
               "Minor Magic Resistance Potion",
               "Minor Mana Potion",
@@ -6299,6 +6308,7 @@
               "Oil of Immolation",
               "Rage Potion",
               "Sulfuric Acid",
+              "Superior Mana Potion",
               "Swim Speed Potion",
               "Viridian Dye",
               "Wildvine Potion"
@@ -6400,7 +6410,7 @@
                 }
               ],
               "req": "Requires Level 44",
-              "durability": "Durability 59 / 60"
+              "durability": "Durability 35 / 60"
             }
           },
           {
@@ -6433,31 +6443,32 @@
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 22241,
-            "name": "Dark Warder's Pauldrons",
+            "id": 276741,
+            "name": "Defias Enforcer's Shoulderpads",
             "quality": "RARE",
             "level": null,
             "tip": {
               "bind": "Binds when picked up",
               "type": "Shoulder",
               "sub": "Leather",
-              "armor": "122 Armor",
+              "armor": "115 Armor",
               "stats": [
                 {
-                  "t": "+17 Agility",
+                  "t": "+13 Stamina",
                   "g": false
                 },
                 {
-                  "t": "+11 Strength",
-                  "g": false
+                  "t": "+7 Critical Strike",
+                  "g": true
                 },
                 {
-                  "t": "+7 Stamina",
-                  "g": false
+                  "t": "+28 Attack Power",
+                  "g": true
                 }
               ],
-              "req": "Requires Level 52",
-              "durability": "Durability 57 / 60"
+              "req": "Requires Level 48",
+              "durability": "Durability 22 / 60",
+              "set": "Defias Enforcer's Garb (2/5)"
             }
           },
           {
@@ -6475,27 +6486,26 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 8119,
-            "name": "Heraldic Breastplate",
+            "id": 281299,
+            "name": "Profane Ritual Robes",
             "quality": "UNCOMMON",
             "level": null,
             "tip": {
-              "bind": "Binds when equipped",
+              "bind": "Binds when picked up",
               "type": "Chest",
               "sub": "Leather",
-              "armor": "135 Armor",
+              "armor": "131 Armor",
               "stats": [
                 {
-                  "t": "+4 Strength",
+                  "t": "+17 Agility",
                   "g": false
                 },
                 {
-                  "t": "+20 Stamina",
+                  "t": "+9 Stamina",
                   "g": false
                 }
               ],
-              "req": "Requires Level 46",
-              "durability": "Durability 85 / 85"
+              "durability": "Durability 41 / 85"
             }
           },
           {
@@ -6525,45 +6535,38 @@
                 }
               ],
               "req": "Requires Level 40",
-              "durability": "Durability 30 / 30"
+              "durability": "Durability 7 / 30"
             }
           },
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 11821,
-            "name": "Warstrife Leggings",
+            "id": 276746,
+            "name": "Defias Enforcer's Legguards",
             "quality": "RARE",
             "level": null,
             "tip": {
               "bind": "Binds when picked up",
               "type": "Legs",
               "sub": "Leather",
-              "armor": "144 Armor",
+              "armor": "138 Armor",
               "stats": [
                 {
-                  "t": "+7 Agility",
+                  "t": "+20 Agility",
                   "g": false
                 },
                 {
-                  "t": "+8 Strength",
-                  "g": false
-                },
-                {
-                  "t": "+22 Stamina",
-                  "g": false
-                },
-                {
-                  "t": "+7 Defense",
+                  "t": "+10 Hit",
                   "g": true
                 },
                 {
-                  "t": "+12 Dodge",
+                  "t": "+16 Fire Resistance",
                   "g": true
                 }
               ],
-              "req": "Requires Level 53",
-              "durability": "Durability 75 / 75"
+              "req": "Requires Level 50",
+              "durability": "Durability 34 / 75",
+              "set": "Defias Enforcer's Garb (2/5)"
             }
           },
           {
@@ -6597,7 +6600,7 @@
                 }
               ],
               "req": "Requires Level 47",
-              "durability": "Durability 50 / 50"
+              "durability": "Durability 23 / 50"
             }
           },
           {
@@ -6631,7 +6634,7 @@
                 }
               ],
               "req": "Requires Level 47",
-              "durability": "Durability 35 / 35"
+              "durability": "Durability 18 / 35"
             }
           },
           {
@@ -6659,7 +6662,7 @@
               "enchants": [
                 "Enchanted: Agility +7"
               ],
-              "durability": "Durability 30 / 30"
+              "durability": "Durability 11 / 30"
             }
           },
           {
@@ -6721,17 +6724,15 @@
           {
             "slot": "Trinket 1",
             "slotType": "TRINKET_1",
-            "id": 17774,
-            "name": "Mark of the Chosen",
-            "quality": "UNCOMMON",
+            "id": 12846,
+            "name": "Argent Dawn Commission",
+            "quality": "COMMON",
             "level": null,
             "tip": {
               "bind": "Binds when picked up",
               "type": "Trinket",
               "sub": "Miscellaneous",
-              "spells": [
-                "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
-              ]
+              "desc": "Equipping this badge is an indication of service to the Argent Dawn."
             }
           },
           {
@@ -6759,26 +6760,26 @@
           {
             "slot": "Back",
             "slotType": "BACK",
-            "id": 276737,
-            "name": "Cloak of the Tidemistress",
-            "quality": "RARE",
+            "id": 10174,
+            "name": "Mystical Cape of the Bandit",
+            "quality": "UNCOMMON",
             "level": null,
             "tip": {
-              "bind": "Binds when picked up",
+              "bind": "Binds when equipped",
               "type": "Back",
               "sub": "Cloth",
-              "armor": "37 Armor",
+              "armor": "34 Armor",
               "stats": [
                 {
-                  "t": "+13 Stamina",
+                  "t": "+4 Agility",
                   "g": false
                 },
                 {
-                  "t": "+5 Hit",
-                  "g": true
+                  "t": "+9 Stamina",
+                  "g": false
                 },
                 {
-                  "t": "+60 Bonus Armor",
+                  "t": "+10 Attack Power",
                   "g": true
                 }
               ],
@@ -6818,7 +6819,7 @@
                 }
               ],
               "req": "Requires Level 52",
-              "durability": "Durability 99 / 100"
+              "durability": "Durability 35 / 100"
             }
           },
           {
@@ -6854,15 +6855,15 @@
           "attributes": {
             "strength": [
               57,
-              110
+              87
             ],
             "agility": [
               59,
-              132
+              149
             ],
             "stamina": [
               65,
-              214
+              183
             ],
             "intellect": [
               92,
@@ -6873,43 +6874,43 @@
               120
             ],
             "armor": [
-              90,
-              1212
+              30,
+              1166
             ],
             "defense": [
-              272,
-              286
+              276,
+              283
             ]
           },
           "resistances": {
             "arcane": 0,
-            "fire": 0,
+            "fire": 26,
             "nature": 0,
             "frost": 0,
             "shadow": 7
           },
           "melee": {
-            "min": 167.7,
-            "max": 225,
+            "min": 166.1,
+            "max": 223.3,
             "speed": 2.6,
-            "dps": 74.2,
-            "offDps": 10.9,
-            "hit": 3.2,
-            "crit": 5.3,
+            "dps": 73.6,
+            "offDps": 10.6,
+            "hit": 3.7,
+            "crit": 6.8,
             "haste": 2
           },
           "ranged": {
-            "ap": 76,
-            "min": 16.6,
-            "max": 16.6,
-            "hit": 3.2,
-            "crit": 1.5,
+            "ap": 114,
+            "min": 24.4,
+            "max": 24.4,
+            "hit": 3.7,
+            "crit": 2,
             "haste": 2
           },
           "spell": {
             "healing": 25,
-            "hit": 3.2,
-            "crit": 5.1,
+            "hit": 3.7,
+            "crit": 5.6,
             "haste": 2,
             "penetration": 0,
             "regen": 106,
@@ -6918,30 +6919,30 @@
           "parry": 0,
           "block": 0,
           "speed": 100,
-          "health": 4229,
+          "health": 3764,
           "power": 2404,
           "powerType": "Mana",
-          "crit": 5.3,
+          "crit": 6.8,
           "haste": 2,
-          "dodge": 13.3,
-          "attackPower": 276,
+          "dodge": 13.2,
+          "attackPower": 268,
           "spellPower": 0,
-          "dps": 74.2
+          "dps": 73.6
         },
-        "questsCompleted": 706,
+        "questsCompleted": 723,
         "honorableKills": 9,
         "reputations": [
           {
             "faction": "Undercity",
             "standing": "Honored",
-            "value": 1220,
+            "value": 1470,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Orgrimmar",
             "standing": "Honored",
-            "value": 1210,
+            "value": 1385,
             "max": 12000,
             "tier": 5
           },
@@ -6955,14 +6956,14 @@
           {
             "faction": "Thunder Bluff",
             "standing": "Honored",
-            "value": 738,
+            "value": 913,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Darkspear Trolls",
             "standing": "Friendly",
-            "value": 5481,
+            "value": 5656,
             "max": 6000,
             "tier": 4
           },
@@ -7030,6 +7031,13 @@
             "tier": 4
           },
           {
+            "faction": "Argent Dawn",
+            "standing": "Neutral",
+            "value": 2366,
+            "max": 3000,
+            "tier": 3
+          },
+          {
             "faction": "Earthen Ring",
             "standing": "Neutral",
             "value": 2250,
@@ -7040,20 +7048,6 @@
             "faction": "Durotar Supply and Logistics",
             "standing": "Neutral",
             "value": 2075,
-            "max": 3000,
-            "tier": 3
-          },
-          {
-            "faction": "Argent Dawn",
-            "standing": "Neutral",
-            "value": 1826,
-            "max": 3000,
-            "tier": 3
-          },
-          {
-            "faction": "Thorium Brotherhood",
-            "standing": "Neutral",
-            "value": 0,
             "max": 3000,
             "tier": 3
           },
@@ -7083,15 +7077,15 @@
         "statistics": {
           "values": {
             "Times camped": 47,
-            "Health potions consumed": 79,
-            "Mana potions consumed": 40,
+            "Health potions consumed": 81,
+            "Mana potions consumed": 41,
             "Elixirs consumed": 29,
-            "Beverages consumed": 241,
-            "Food eaten": 167,
+            "Beverages consumed": 243,
+            "Food eaten": 169,
             "Healthstones used": 1,
             "Most factions at Honored or higher": 4,
             "Most Horde factions at Exalted": 4,
-            "Total factions encountered": 24,
+            "Total factions encountered": 23,
             "Mounts owned": 3,
             "Duels won": 1,
             "Duels lost": 1,
@@ -7112,19 +7106,19 @@
             "Princess Theradras kills (Maraudon)": 3,
             "Shade of Eranikus kills (Sunken Temple)": 1,
             "Emperor Dagran Thaurissan kills (Blackrock Depths)": 1,
-            "Total kills": 13703,
-            "Total kills that grant experience or honor": 11859,
-            "Creatures killed": 13477,
+            "Total kills": 13932,
+            "Total kills that grant experience or honor": 12087,
+            "Creatures killed": 13705,
             "Different creature types killed": 9,
-            "Creature type killed the most": 6657,
-            "Critters killed": 217,
+            "Creature type killed the most": 6677,
+            "Critters killed": 218,
             "Total Honorable Kills": 9,
             "World Honorable Kills": 9,
             "Continent with the most Honorable Kills": 8,
-            "Total Killing Blows": 4617,
-            "World Killing Blows": 3216,
-            "Continent with the most Killing Blows": 2047,
-            "Total deaths": 78,
+            "Total Killing Blows": 4834,
+            "World Killing Blows": 3433,
+            "Continent with the most Killing Blows": 2264,
+            "Total deaths": 80,
             "Total raid and dungeon deaths": 36,
             "Total deaths in 5-player dungeons": 31,
             "Total deaths in 10-player raids": 1,
@@ -7133,26 +7127,26 @@
             "Resurrected by priests": 7,
             "Spirit returned to body by shamans": 5,
             "Redeemed by paladins": 1,
-            "Quests completed": 618,
-            "Average quests completed per day": 24.72,
-            "Quests abandoned": 112,
+            "Quests completed": 635,
+            "Average quests completed per day": 24.423076923076923,
+            "Quests abandoned": 114,
             "Professions learned": 2,
             "Professions at maximum skill": 2,
             "Secondary skills at maximum skill": 3,
             "Weapon skills at maximum skill": 6,
             "Cooking skill": 104,
             "Cooking Recipes known": 42,
-            "First Aid skill": 303,
+            "First Aid skill": 346,
             "First Aid Manuals learned": 10,
             "Fishing skill": 1,
-            "Highest Alchemy skill": 244,
-            "Alchemy Recipes learned": 98,
+            "Highest Alchemy skill": 287,
+            "Alchemy Recipes learned": 118,
             "Highest Herbalism skill": 300,
-            "Flight paths taken": 108,
+            "Flight paths taken": 109,
             "Summons accepted": 4,
             "Mage Portals taken": 1,
             "Mage portal taken most": 1,
-            "Number of times hearthed": 62,
+            "Number of times hearthed": 63,
             "Total times LOL'd": 2,
             "Total waves": 1
           },
