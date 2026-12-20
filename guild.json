@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:46:36.280Z",
+  "generatedAt": "2026-12-20T17:58:15.965Z",
   "region": "EU",
   "guild": {
     "id": 110163,
@@ -3800,8 +3800,8 @@
         "race": "Tauren",
         "className": "Druid",
         "level": 49,
-        "experience": 72942,
-        "lastLogin": "2026-12-11T19:53:02.000Z",
+        "experience": 121392,
+        "lastLogin": "2026-12-20T17:53:46.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -3895,7 +3895,7 @@
           {
             "name": "Skinning",
             "type": "primary",
-            "skill": 272,
+            "skill": 274,
             "max": 300,
             "recipes": 2,
             "known": [
@@ -3982,7 +3982,7 @@
                 }
               ],
               "req": "Requires Level 40",
-              "durability": "Durability 54 / 60"
+              "durability": "Durability 60 / 60"
             }
           },
           {
@@ -4020,27 +4020,31 @@
           {
             "slot": "Shoulders",
             "slotType": "SHOULDER",
-            "id": 9389,
-            "name": "Revelosh's Spaulders of the Bear",
+            "id": 17749,
+            "name": "Phytoskin Spaulders",
             "quality": "RARE",
             "level": null,
             "tip": {
               "bind": "Binds when picked up",
               "type": "Shoulder",
               "sub": "Leather",
-              "armor": "95 Armor",
+              "armor": "111 Armor",
               "stats": [
                 {
-                  "t": "+12 Strength",
+                  "t": "+15 Agility",
                   "g": false
                 },
                 {
-                  "t": "+12 Stamina",
+                  "t": "+9 Stamina",
                   "g": false
+                },
+                {
+                  "t": "+10 Nature Resistance",
+                  "g": true
                 }
               ],
-              "req": "Requires Level 37",
-              "durability": "Durability 53 / 60"
+              "req": "Requires Level 46",
+              "durability": "Durability 60 / 60"
             }
           },
           {
@@ -4072,7 +4076,7 @@
               "enchants": [
                 "Enchanted: Stamina +3 and Armor +24"
               ],
-              "durability": "Durability 76 / 85"
+              "durability": "Durability 85 / 85"
             }
           },
           {
@@ -4102,7 +4106,7 @@
                 }
               ],
               "req": "Requires Level 42",
-              "durability": "Durability 27 / 30"
+              "durability": "Durability 30 / 30"
             }
           },
           {
@@ -4132,7 +4136,7 @@
                 }
               ],
               "req": "Requires Level 38",
-              "durability": "Durability 66 / 75"
+              "durability": "Durability 75 / 75"
             }
           },
           {
@@ -4161,7 +4165,7 @@
                 "Enchanted: Stamina +3 and Armor +24"
               ],
               "req": "Requires Level 37",
-              "durability": "Durability 43 / 50"
+              "durability": "Durability 50 / 50"
             }
           },
           {
@@ -4194,7 +4198,7 @@
                 "Enchanted: Strength +5"
               ],
               "req": "Requires Level 22",
-              "durability": "Durability 32 / 35"
+              "durability": "Durability 35 / 35"
             }
           },
           {
@@ -4227,7 +4231,7 @@
                 "Enchanted: Stamina +3 and Armor +24"
               ],
               "req": "Requires Level 44",
-              "durability": "Durability 26 / 30"
+              "durability": "Durability 30 / 30"
             }
           },
           {
@@ -4252,8 +4256,8 @@
           {
             "slot": "Ring 2",
             "slotType": "FINGER_2",
-            "id": 9533,
-            "name": "Masons Fraternity Ring",
+            "id": 17713,
+            "name": "Blackstone Ring",
             "quality": "RARE",
             "level": null,
             "tip": {
@@ -4262,14 +4266,19 @@
               "sub": "Miscellaneous",
               "stats": [
                 {
-                  "t": "+14 Agility",
+                  "t": "+6 Stamina",
                   "g": false
                 },
                 {
-                  "t": "+5 Stamina",
-                  "g": false
+                  "t": "+10 Hit",
+                  "g": true
+                },
+                {
+                  "t": "+20 Attack Power",
+                  "g": true
                 }
-              ]
+              ],
+              "req": "Requires Level 49"
             }
           },
           {
@@ -4308,29 +4317,29 @@
           {
             "slot": "Back",
             "slotType": "BACK",
-            "id": 13121,
-            "name": "Wing of the Whelpling",
+            "id": 17739,
+            "name": "Grovekeeper's Drape",
             "quality": "RARE",
             "level": null,
             "tip": {
-              "bind": "Binds when equipped",
+              "bind": "Binds when picked up",
               "type": "Back",
               "sub": "Cloth",
-              "armor": "28 Armor",
+              "armor": "37 Armor",
               "stats": [
                 {
-                  "t": "+4 Agility",
+                  "t": "+12 Stamina",
                   "g": false
                 },
                 {
-                  "t": "+10 Stamina",
-                  "g": false
+                  "t": "+10 Nature Resistance",
+                  "g": true
                 }
               ],
-              "enchants": [
-                "Enchanted: Armor +60"
+              "spells": [
+                "Equip: Reduces the hit chance of Charm effects against you by 5%."
               ],
-              "req": "Requires Level 33"
+              "req": "Requires Level 47"
             }
           },
           {
@@ -4362,7 +4371,7 @@
                 }
               ],
               "req": "Requires Level 42",
-              "durability": "Durability 87 / 100"
+              "durability": "Durability 100 / 100"
             }
           },
           {
@@ -4386,11 +4395,11 @@
           "attributes": {
             "strength": [
               59,
-              90
+              78
             ],
             "agility": [
               45,
-              136
+              133
             ],
             "stamina": [
               60,
@@ -4405,8 +4414,8 @@
               93
             ],
             "armor": [
-              272,
-              1289
+              212,
+              1248
             ],
             "defense": [
               239,
@@ -4416,31 +4425,31 @@
           "resistances": {
             "arcane": 0,
             "fire": 0,
-            "nature": 0,
+            "nature": 20,
             "frost": 0,
             "shadow": 0
           },
           "melee": {
-            "min": 125.4,
-            "max": 170.4,
+            "min": 124.6,
+            "max": 169.6,
             "speed": 2.7,
-            "dps": 54.8,
-            "offDps": 7.2,
-            "hit": 0,
+            "dps": 54.5,
+            "offDps": 7,
+            "hit": 1,
             "crit": 0,
             "haste": 0
           },
           "ranged": {
-            "ap": 34,
-            "min": 7.6,
-            "max": 7.6,
-            "hit": 0,
+            "ap": 54,
+            "min": 11.4,
+            "max": 11.4,
+            "hit": 1,
             "crit": 0,
             "haste": 0
           },
           "spell": {
             "healing": 22,
-            "hit": 0,
+            "hit": 1,
             "crit": 3.7,
             "haste": 0,
             "penetration": 0,
@@ -4455,39 +4464,39 @@
           "powerType": "Mana",
           "crit": 3.7,
           "haste": 0,
-          "dodge": 13.4,
-          "attackPower": 194,
+          "dodge": 13.2,
+          "attackPower": 190,
           "spellPower": 0,
-          "dps": 54.8
+          "dps": 54.5
         },
-        "questsCompleted": 551,
+        "questsCompleted": 555,
         "honorableKills": 0,
         "reputations": [
           {
             "faction": "Thunder Bluff",
             "standing": "Honored",
-            "value": 7932,
+            "value": 8132,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Orgrimmar",
             "standing": "Honored",
-            "value": 3198,
+            "value": 3248,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Darkspear Trolls",
             "standing": "Honored",
-            "value": 1116,
+            "value": 1166,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Undercity",
             "standing": "Friendly",
-            "value": 4666,
+            "value": 4716,
             "max": 6000,
             "tier": 4
           },
@@ -4543,7 +4552,7 @@
           {
             "faction": "Earthen Ring",
             "standing": "Neutral",
-            "value": 1600,
+            "value": 1900,
             "max": 3000,
             "tier": 3
           },
@@ -4595,7 +4604,7 @@
             "Most factions at Honored or higher": 3,
             "Most Horde factions at Exalted": 4,
             "Total factions encountered": 20,
-            "Total 5-player dungeons entered": 39,
+            "Total 5-player dungeons entered": 41,
             "Total 10-player raids entered": 2,
             "Scarlet Commander Mograine kills (Scarlet Monastery)": 1,
             "Rath'mael Kills (Ruins of Lordaeron)": 1,
@@ -4610,26 +4619,27 @@
             "High Inquisitor Whitemane kills (Scarlet Monastery)": 1,
             "Archaedas kills (Uldaman)": 2,
             "Chief Ukorz Sandscalp kills (Zul'Farrak)": 1,
-            "Total kills": 10647,
-            "Total kills that grant experience or honor": 9265,
-            "Creatures killed": 10530,
+            "Princess Theradras kills (Maraudon)": 1,
+            "Total kills": 10937,
+            "Total kills that grant experience or honor": 9527,
+            "Creatures killed": 10819,
             "Different creature types killed": 9,
-            "Creature type killed the most": 5553,
-            "Critters killed": 117,
-            "Total Killing Blows": 4632,
-            "World Killing Blows": 3577,
-            "Continent with the most Killing Blows": 2158,
-            "Total deaths": 81,
-            "Total raid and dungeon deaths": 33,
-            "Total deaths in 5-player dungeons": 29,
+            "Creature type killed the most": 5565,
+            "Critters killed": 118,
+            "Total Killing Blows": 4704,
+            "World Killing Blows": 3591,
+            "Continent with the most Killing Blows": 2172,
+            "Total deaths": 82,
+            "Total raid and dungeon deaths": 34,
+            "Total deaths in 5-player dungeons": 30,
             "Total deaths in 10-player raids": 4,
             "Deaths from drowning": 2,
             "Deaths from falling": 10,
             "Resurrected by priests": 6,
             "Revived by druids": 1,
             "Spirit returned to body by shamans": 6,
-            "Redeemed by paladins": 5,
-            "Quests completed": 497,
+            "Redeemed by paladins": 6,
+            "Quests completed": 501,
             "Average quests completed per day": 0,
             "Quests abandoned": 86,
             "Professions learned": 2,
@@ -4718,6 +4728,11 @@
               "boss": "Chief Ukorz Sandscalp",
               "instance": "Zul'Farrak",
               "kills": 1
+            },
+            {
+              "boss": "Princess Theradras",
+              "instance": "Maraudon",
+              "kills": 1
             }
           ],
           "groups": [
@@ -4767,7 +4782,8 @@
                 "Amnennar the Coldbringer kills (Razorfen Downs)",
                 "High Inquisitor Whitemane kills (Scarlet Monastery)",
                 "Archaedas kills (Uldaman)",
-                "Chief Ukorz Sandscalp kills (Zul'Farrak)"
+                "Chief Ukorz Sandscalp kills (Zul'Farrak)",
+                "Princess Theradras kills (Maraudon)"
               ]
             },
             {
@@ -11540,9 +11556,11 @@
       "17732": "https://render.worldofwarcraft.com/forever-eu/icons/56/135036.jpg",
       "17734": "https://render.worldofwarcraft.com/forever-eu/icons/56/133122.jpg",
       "17737": "https://render.worldofwarcraft.com/forever-eu/icons/56/134333.jpg",
+      "17739": "https://render.worldofwarcraft.com/forever-eu/icons/56/133769.jpg",
       "17743": "https://render.worldofwarcraft.com/forever-eu/icons/56/135225.jpg",
       "17745": "https://render.worldofwarcraft.com/forever-eu/icons/56/135466.jpg",
       "17746": "https://render.worldofwarcraft.com/forever-eu/icons/56/132605.jpg",
+      "17749": "https://render.worldofwarcraft.com/forever-eu/icons/56/135037.jpg",
       "17759": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
       "17768": "https://render.worldofwarcraft.com/forever-eu/icons/56/133360.jpg",
       "17774": "https://render.worldofwarcraft.com/forever-eu/icons/56/133441.jpg",
@@ -13270,9 +13288,11 @@
       "17732": true,
       "17734": true,
       "17737": true,
+      "17739": true,
       "17743": true,
       "17745": true,
       "17746": true,
+      "17749": true,
       "17759": true,
       "17768": true,
       "17774": true,
