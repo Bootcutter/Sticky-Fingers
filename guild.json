@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:10:14.769Z",
+  "generatedAt": "2026-12-21T00:22:28.752Z",
   "region": "EU",
   "guild": {
     "id": 110163,
@@ -5055,8 +5055,8 @@
         "race": "Windshaper Skyborne",
         "className": "Druid",
         "level": 59,
-        "experience": 13991,
-        "lastLogin": "2026-12-20T12:36:53.000Z",
+        "experience": 196555,
+        "lastLogin": "2026-12-20T23:02:04.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -5065,15 +5065,15 @@
           "trees": [
             {
               "name": "Feral Combat",
-              "points": 36
-            },
-            {
-              "name": "Restoration",
-              "points": 11
+              "points": 37
             },
             {
               "name": "Balance",
-              "points": 3
+              "points": 8
+            },
+            {
+              "name": "Restoration",
+              "points": 5
             }
           ]
         },
@@ -5167,7 +5167,7 @@
             "type": "secondary",
             "skill": 104,
             "max": 150,
-            "recipes": 20,
+            "recipes": 22,
             "known": [
               "Basic Campfire",
               "Boiled Clams",
@@ -5177,6 +5177,8 @@
               "Coyote Steak",
               "Crab Cake",
               "Dry Pork Ribs",
+              "Egg Nog",
+              "Gingerbread Cookie",
               "Herb Baked Egg",
               "Longjaw Mud Snapper",
               "Pincer Bites",
@@ -5247,14 +5249,14 @@
                 }
               ],
               "req": "Requires Level 44",
-              "durability": "Durability 43 / 60"
+              "durability": "Durability 59 / 60"
             }
           },
           {
             "slot": "Neck",
             "slotType": "NECK",
-            "id": 19159,
-            "name": "Woven Ivy Necklace",
+            "id": 11755,
+            "name": "Verek's Collar",
             "quality": "RARE",
             "level": null,
             "tip": {
@@ -5263,18 +5265,23 @@
               "sub": "Miscellaneous",
               "stats": [
                 {
-                  "t": "+9 Agility",
-                  "g": false
-                },
-                {
                   "t": "+6 Strength",
                   "g": false
                 },
                 {
-                  "t": "+10 Stamina",
+                  "t": "+7 Stamina",
                   "g": false
+                },
+                {
+                  "t": "+3 Defense",
+                  "g": true
+                },
+                {
+                  "t": "+12 Dodge",
+                  "g": true
                 }
-              ]
+              ],
+              "req": "Requires Level 51"
             }
           },
           {
@@ -5304,7 +5311,7 @@
                 }
               ],
               "req": "Requires Level 48",
-              "durability": "Durability 49 / 60",
+              "durability": "Durability 57 / 60",
               "set": "Defias Enforcer's Garb (2/5)"
             }
           },
@@ -5327,65 +5334,65 @@
           {
             "slot": "Chest",
             "slotType": "CHEST",
-            "id": 281299,
-            "name": "Profane Ritual Robes",
-            "quality": "UNCOMMON",
+            "id": 15064,
+            "name": "Warbear Harness",
+            "quality": "RARE",
             "level": null,
             "tip": {
-              "bind": "Binds when picked up",
+              "bind": "Binds when equipped",
               "type": "Chest",
               "sub": "Leather",
-              "armor": "131 Armor",
+              "armor": "158 Armor",
               "stats": [
                 {
-                  "t": "+17 Agility",
+                  "t": "+18 Agility",
                   "g": false
                 },
                 {
-                  "t": "+9 Stamina",
+                  "t": "+11 Strength",
+                  "g": false
+                },
+                {
+                  "t": "+27 Stamina",
                   "g": false
                 }
               ],
-              "durability": "Durability 72 / 85"
+              "req": "Requires Level 50",
+              "durability": "Durability 98 / 100"
             }
           },
           {
             "slot": "Waist",
             "slotType": "WAIST",
-            "id": 16716,
-            "name": "Wildheart Belt",
+            "id": 226797,
+            "name": "Feralheart Waistguard",
             "quality": "RARE",
             "level": null,
             "tip": {
-              "bind": "Binds when equipped",
+              "bind": "Binds when picked up",
               "type": "Waist",
               "sub": "Leather",
-              "armor": "93 Armor",
+              "armor": "102 Armor",
               "stats": [
                 {
-                  "t": "+17 Intellect",
+                  "t": "+9 Agility",
                   "g": false
                 },
                 {
-                  "t": "+9 Stamina",
+                  "t": "+11 Strength",
                   "g": false
                 },
                 {
-                  "t": "+4 Spell Damage",
-                  "g": true
+                  "t": "+18 Stamina",
+                  "g": false
                 },
                 {
-                  "t": "+11 Spell Healing",
-                  "g": true
-                },
-                {
-                  "t": "+10 Spirit",
+                  "t": "+7 Defense",
                   "g": true
                 }
               ],
-              "req": "Requires Level 53",
-              "durability": "Durability 31 / 35",
-              "set": "Wildheart Raiment (1/8)"
+              "durability": "Durability 34 / 35",
+              "set": "Feralheart Raiment (3/8)"
             }
           },
           {
@@ -5415,7 +5422,7 @@
                 }
               ],
               "req": "Requires Level 50",
-              "durability": "Durability 61 / 75",
+              "durability": "Durability 74 / 75",
               "set": "Defias Enforcer's Garb (2/5)"
             }
           },
@@ -5450,72 +5457,86 @@
                 }
               ],
               "req": "Requires Level 47",
-              "durability": "Durability 41 / 50"
+              "durability": "Durability 49 / 50"
             }
           },
           {
             "slot": "Wrist",
             "slotType": "WRIST",
-            "id": 270124,
-            "name": "Warpwood Bracers",
+            "id": 226796,
+            "name": "Feralheart Wristguards",
             "quality": "RARE",
             "level": null,
             "tip": {
               "bind": "Binds when picked up",
               "type": "Wrist",
               "sub": "Leather",
-              "armor": "71 Armor",
+              "armor": "79 Armor",
               "stats": [
                 {
-                  "t": "+10 Agility",
+                  "t": "+5 Agility",
                   "g": false
                 },
                 {
-                  "t": "+10 Strength",
+                  "t": "+8 Strength",
                   "g": false
                 },
                 {
-                  "t": "+9 Health Per 5 Sec.",
+                  "t": "+16 Stamina",
+                  "g": false
+                },
+                {
+                  "t": "+3 Defense",
                   "g": true
                 }
               ],
-              "durability": "Durability 28 / 35"
+              "durability": "Durability 34 / 35",
+              "set": "Feralheart Raiment (3/8)"
             }
           },
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 12114,
-            "name": "Nightfall Gloves",
-            "quality": "UNCOMMON",
+            "id": 226802,
+            "name": "Feralheart Grips",
+            "quality": "EPIC",
             "level": null,
             "tip": {
               "bind": "Binds when picked up",
               "type": "Hands",
               "sub": "Leather",
-              "armor": "91 Armor",
+              "armor": "108 Armor",
               "stats": [
                 {
-                  "t": "+9 Intellect",
+                  "t": "+7 Agility",
                   "g": false
                 },
                 {
-                  "t": "+9 Agility",
+                  "t": "+11 Strength",
                   "g": false
                 },
                 {
-                  "t": "+9 Strength",
+                  "t": "+15 Stamina",
                   "g": false
+                },
+                {
+                  "t": "+7 Defense",
+                  "g": true
+                },
+                {
+                  "t": "+12 Dodge",
+                  "g": true
                 }
               ],
-              "durability": "Durability 25 / 30"
+              "durability": "Durability 40 / 40",
+              "set": "Feralheart Raiment (3/8)"
             }
           },
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
-            "id": 18302,
-            "name": "Band of Vigor",
+            "id": 276734,
+            "name": "Wrex's Pinky Ring",
             "quality": "RARE",
             "level": null,
             "tip": {
@@ -5524,23 +5545,19 @@
               "sub": "Miscellaneous",
               "stats": [
                 {
-                  "t": "+7 Agility",
+                  "t": "+11 Agility",
                   "g": false
                 },
                 {
-                  "t": "+8 Strength",
+                  "t": "+9 Stamina",
                   "g": false
                 },
                 {
-                  "t": "+7 Stamina",
-                  "g": false
-                },
-                {
-                  "t": "+10 Spirit",
+                  "t": "+9 Health Per 5 Sec.",
                   "g": true
                 }
               ],
-              "req": "Requires Level 53"
+              "req": "Requires Level 47"
             }
           },
           {
@@ -5677,7 +5694,7 @@
                 }
               ],
               "req": "Requires Level 52",
-              "durability": "Durability 78 / 100"
+              "durability": "Durability 99 / 100"
             }
           },
           {
@@ -5713,101 +5730,101 @@
           "attributes": {
             "strength": [
               60,
-              106
+              120
             ],
             "agility": [
               62,
-              134
+              132
             ],
             "stamina": [
               69,
-              182
+              239
             ],
             "intellect": [
               97,
-              135
+              106
             ],
             "spirit": [
               111,
-              146
+              126
             ],
             "armor": [
               90,
-              1255
+              1312
             ],
             "defense": [
-              290,
-              297
+              294,
+              321
             ]
           },
           "resistances": {
-            "arcane": 0,
-            "fire": 26,
-            "nature": 0,
-            "frost": 0,
-            "shadow": 0
+            "arcane": 8,
+            "fire": 34,
+            "nature": 8,
+            "frost": 8,
+            "shadow": 8
           },
           "melee": {
-            "min": 175.5,
-            "max": 232.7,
+            "min": 165.6,
+            "max": 219.6,
             "speed": 2.6,
-            "dps": 77.1,
-            "offDps": 12.4,
-            "hit": 4.2,
-            "crit": 5.8,
+            "dps": 72.7,
+            "offDps": 11.7,
+            "hit": 8.2,
+            "crit": 7.8,
             "haste": 2
           },
           "ranged": {
-            "ap": 122,
-            "min": 26,
-            "max": 26,
-            "hit": 4.2,
-            "crit": 2.5,
+            "ap": 94,
+            "min": 19.1,
+            "max": 19.1,
+            "hit": 8.2,
+            "crit": 4.5,
             "haste": 2
           },
           "spell": {
-            "healing": 68,
-            "hit": 4.2,
-            "crit": 6.6,
+            "healing": 20,
+            "hit": 8.2,
+            "crit": 8.1,
             "haste": 2,
             "penetration": 0,
-            "regen": 122,
-            "regenCombat": 0
+            "regen": 118,
+            "regenCombat": 8
           },
           "parry": 0,
           "block": 0,
-          "speed": 125,
-          "health": 3883,
-          "power": 2974,
+          "speed": 100,
+          "health": 4738,
+          "power": 2539,
           "powerType": "Mana",
-          "crit": 6.6,
+          "crit": 8.1,
           "haste": 2,
-          "dodge": 12,
+          "dodge": 24.8,
           "attackPower": 314,
-          "spellPower": 28,
-          "dps": 77.1
+          "spellPower": 8,
+          "dps": 72.7
         },
-        "questsCompleted": 776,
+        "questsCompleted": 804,
         "honorableKills": 9,
         "reputations": [
           {
-            "faction": "Undercity",
+            "faction": "Orgrimmar",
             "standing": "Honored",
-            "value": 2645,
+            "value": 2782,
             "max": 12000,
             "tier": 5
           },
           {
-            "faction": "Orgrimmar",
+            "faction": "Undercity",
             "standing": "Honored",
-            "value": 2522,
+            "value": 2710,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Thunder Bluff",
             "standing": "Honored",
-            "value": 1601,
+            "value": 1666,
             "max": 12000,
             "tier": 5
           },
@@ -5821,35 +5838,35 @@
           {
             "faction": "Darkspear Trolls",
             "standing": "Honored",
-            "value": 231,
+            "value": 296,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Booty Bay",
             "standing": "Friendly",
-            "value": 4491,
+            "value": 4591,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Gadgetzan",
             "standing": "Friendly",
-            "value": 3783,
+            "value": 3833,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Powderfuse",
             "standing": "Friendly",
-            "value": 3198,
+            "value": 3248,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Ratchet",
             "standing": "Friendly",
-            "value": 3107,
+            "value": 3157,
             "max": 6000,
             "tier": 4
           },
@@ -5863,7 +5880,7 @@
           {
             "faction": "Everlook",
             "standing": "Friendly",
-            "value": 2586,
+            "value": 2636,
             "max": 6000,
             "tier": 4
           },
@@ -5891,7 +5908,7 @@
           {
             "faction": "Argent Dawn",
             "standing": "Neutral",
-            "value": 2761,
+            "value": 2891,
             "max": 3000,
             "tier": 3
           },
@@ -5926,7 +5943,7 @@
           {
             "faction": "Bloodsail Buccaneers",
             "standing": "Hated",
-            "value": 18050,
+            "value": 17550,
             "max": 36000,
             "tier": 0
           },
@@ -5941,21 +5958,25 @@
         "titles": [],
         "statistics": {
           "values": {
-            "Times camped": 48,
-            "Health potions consumed": 86,
+            "Times camped": 49,
+            "Health potions consumed": 88,
             "Mana potions consumed": 42,
             "Elixirs consumed": 29,
-            "Beverages consumed": 243,
-            "Food eaten": 185,
+            "Beverages consumed": 245,
+            "Food eaten": 194,
             "Healthstones used": 1,
             "Most factions at Honored or higher": 5,
             "Most Horde factions at Exalted": 4,
             "Total factions encountered": 24,
+            "Equipped epic items in item slots": 1,
+            "Epic items acquired": 1,
+            "Epic items looted": 1,
             "Mounts owned": 3,
+            "Vanity pets owned": 2,
             "Duels won": 1,
             "Duels lost": 1,
             "Total 5-player dungeons entered": 56,
-            "Total 10-player raids entered": 1,
+            "Total 10-player raids entered": 4,
             "Scarlet Commander Mograine kills (Scarlet Monastery)": 1,
             "Edwin VanCleef Kills (Deadmines)": 1,
             "Rath'mael Kills (Ruins of Lordaeron)": 3,
@@ -5971,47 +5992,49 @@
             "Princess Theradras kills (Maraudon)": 3,
             "Shade of Eranikus kills (Sunken Temple)": 1,
             "Emperor Dagran Thaurissan kills (Blackrock Depths)": 2,
-            "Total kills": 15488,
-            "Total kills that grant experience or honor": 13243,
-            "Creatures killed": 15248,
+            "Overlord Wyrmthalak kills (Lower Blackrock Spire)": 2,
+            "Total kills": 16054,
+            "Total kills that grant experience or honor": 13779,
+            "Creatures killed": 15811,
             "Different creature types killed": 9,
-            "Creature type killed the most": 7474,
-            "Critters killed": 231,
+            "Creature type killed the most": 7792,
+            "Critters killed": 234,
             "Total Honorable Kills": 9,
             "World Honorable Kills": 9,
             "Continent with the most Honorable Kills": 8,
-            "Total Killing Blows": 5275,
-            "World Killing Blows": 3650,
-            "Continent with the most Killing Blows": 2375,
-            "Total deaths": 87,
-            "Total raid and dungeon deaths": 38,
+            "Total Killing Blows": 5387,
+            "World Killing Blows": 3669,
+            "Continent with the most Killing Blows": 2394,
+            "Total deaths": 91,
+            "Total raid and dungeon deaths": 41,
             "Total deaths in 5-player dungeons": 33,
-            "Total deaths in 10-player raids": 1,
+            "Total deaths in 10-player raids": 4,
             "Deaths from falling": 2,
             "Deaths from fire and lava": 1,
             "Resurrected by priests": 7,
-            "Spirit returned to body by shamans": 6,
+            "Revived by druids": 1,
+            "Spirit returned to body by shamans": 7,
             "Redeemed by paladins": 1,
-            "Quests completed": 671,
-            "Average quests completed per day": 23.964285714285715,
-            "Quests abandoned": 124,
+            "Quests completed": 683,
+            "Average quests completed per day": 23.551724137931036,
+            "Quests abandoned": 130,
             "Professions learned": 2,
             "Professions at maximum skill": 2,
             "Secondary skills at maximum skill": 3,
             "Weapon skills at maximum skill": 6,
             "Cooking skill": 104,
-            "Cooking Recipes known": 42,
+            "Cooking Recipes known": 46,
             "First Aid skill": 359,
             "First Aid Manuals learned": 10,
             "Fishing skill": 1,
             "Highest Alchemy skill": 300,
             "Alchemy Recipes learned": 130,
             "Highest Herbalism skill": 300,
-            "Flight paths taken": 125,
+            "Flight paths taken": 137,
             "Summons accepted": 5,
-            "Mage Portals taken": 7,
-            "Mage portal taken most": 6,
-            "Number of times hearthed": 71,
+            "Mage Portals taken": 9,
+            "Mage portal taken most": 8,
+            "Number of times hearthed": 75,
             "Total times LOL'd": 2,
             "Total waves": 1
           },
@@ -6090,6 +6113,11 @@
               "boss": "Emperor Dagran Thaurissan",
               "instance": "Blackrock Depths",
               "kills": 2
+            },
+            {
+              "boss": "Overlord Wyrmthalak",
+              "instance": "Lower Blackrock Spire",
+              "kills": 2
             }
           ],
           "groups": [
@@ -6121,7 +6149,11 @@
             {
               "name": "Character · Gear",
               "stats": [
-                "Mounts owned"
+                "Equipped epic items in item slots",
+                "Epic items acquired",
+                "Epic items looted",
+                "Mounts owned",
+                "Vanity pets owned"
               ]
             },
             {
@@ -6155,7 +6187,8 @@
                 "Chief Ukorz Sandscalp kills (Zul'Farrak)",
                 "Princess Theradras kills (Maraudon)",
                 "Shade of Eranikus kills (Sunken Temple)",
-                "Emperor Dagran Thaurissan kills (Blackrock Depths)"
+                "Emperor Dagran Thaurissan kills (Blackrock Depths)",
+                "Overlord Wyrmthalak kills (Lower Blackrock Spire)"
               ]
             },
             {
@@ -6215,6 +6248,7 @@
               "name": "Deaths · Resurrection",
               "stats": [
                 "Resurrected by priests",
+                "Revived by druids",
                 "Spirit returned to body by shamans",
                 "Redeemed by paladins"
               ]
@@ -6278,15 +6312,15 @@
           "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6855/49/11980849-avatar.jpg",
           "box": {
             "x": 571,
-            "y": 355,
+            "y": 356,
             "w": 353,
-            "h": 629,
+            "h": 628,
             "W": 1600,
             "H": 1200
           }
         },
         "mounts": 3,
-        "pets": 4,
+        "pets": 6,
         "achievements": {
           "total": 10,
           "points": 0,
@@ -10469,6 +10503,9 @@
       "217287": "https://render.worldofwarcraft.com/forever-eu/icons/56/135469.jpg",
       "219345": "https://render.worldofwarcraft.com/forever-eu/icons/56/136091.jpg",
       "221316": "https://render.worldofwarcraft.com/forever-eu/icons/56/135022.jpg",
+      "226796": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg",
+      "226797": "https://render.worldofwarcraft.com/forever-eu/icons/56/132504.jpg",
+      "226802": "https://render.worldofwarcraft.com/forever-eu/icons/56/132951.jpg",
       "226830": "https://render.worldofwarcraft.com/forever-eu/icons/56/132606.jpg",
       "226832": "https://render.worldofwarcraft.com/forever-eu/icons/56/132492.jpg",
       "226885": "https://render.worldofwarcraft.com/forever-eu/icons/56/132616.jpg",
@@ -12201,6 +12238,9 @@
       "217287": true,
       "219345": true,
       "221316": true,
+      "226796": true,
+      "226797": true,
+      "226802": true,
       "226830": true,
       "226832": true,
       "226885": true,
