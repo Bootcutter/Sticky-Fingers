@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:29:55.418Z",
+  "generatedAt": "2026-12-22T17:38:59.831Z",
   "region": "EU",
   "guild": {
     "id": 110163,
@@ -7283,10 +7283,10 @@
           "main": "https://render.worldofwarcraft.com/forever-eu/character/6939/105/19305833-main-raw.png",
           "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/105/19305833-avatar.jpg",
           "box": {
-            "x": 453,
+            "x": 455,
             "y": 426,
-            "w": 492,
-            "h": 549,
+            "w": 489,
+            "h": 548,
             "W": 1600,
             "H": 1200
           }
@@ -7382,25 +7382,25 @@
         "race": "Undead",
         "className": "Paladin",
         "level": 54,
-        "experience": 82652,
-        "lastLogin": "2026-12-22T10:28:36.000Z",
+        "experience": 88802,
+        "lastLogin": "2026-12-22T13:09:39.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
         "spec": {
-          "name": "Retribution",
+          "name": "Protection",
           "trees": [
             {
-              "name": "Retribution",
+              "name": "Protection",
               "points": 31
             },
             {
-              "name": "Protection",
-              "points": 8
+              "name": "Holy",
+              "points": 12
             },
             {
-              "name": "Holy",
-              "points": 6
+              "name": "Retribution",
+              "points": 2
             }
           ]
         },
@@ -7593,7 +7593,7 @@
             "type": "secondary",
             "skill": 300,
             "max": 300,
-            "recipes": 37,
+            "recipes": 38,
             "known": [
               "Baked Salmon",
               "Barbecued Buzzard Wing",
@@ -7610,6 +7610,7 @@
               "Crab Cake",
               "Dry Pork Ribs",
               "Filet of Redgill",
+              "Gingerbread Cookie",
               "Goblin Deviled Clams",
               "Heavy Crocolisk Stew",
               "Herb Baked Egg",
@@ -7693,7 +7694,7 @@
                 }
               ],
               "req": "Requires Level 42",
-              "durability": "Durability 58 / 70"
+              "durability": "Durability 48 / 70"
             }
           },
           {
@@ -7751,8 +7752,8 @@
                 }
               ],
               "req": "Requires Level 47",
-              "durability": "Durability 65 / 70",
-              "set": "Blessed Plate (3/8)"
+              "durability": "Durability 57 / 70",
+              "set": "Blessed Plate (2/8)"
             }
           },
           {
@@ -7793,7 +7794,7 @@
                 "Enchanted: Stamina +5 and Armor +40"
               ],
               "req": "Requires Level 50",
-              "durability": "Durability 102 / 115"
+              "durability": "Durability 88 / 115"
             }
           },
           {
@@ -7831,8 +7832,8 @@
                 }
               ],
               "req": "Requires Level 53",
-              "durability": "Durability 44 / 45",
-              "set": "Lightforge Armor (2/8)"
+              "durability": "Durability 37 / 45",
+              "set": "Lightforge Armor (3/8)"
             }
           },
           {
@@ -7860,7 +7861,7 @@
               "enchants": [
                 "Enchanted: Stamina +5 and Armor +40"
               ],
-              "durability": "Durability 71 / 85"
+              "durability": "Durability 62 / 85"
             }
           },
           {
@@ -7893,8 +7894,8 @@
                 "Enchanted: Stamina +5 and Armor +40"
               ],
               "req": "Requires Level 47",
-              "durability": "Durability 49 / 55",
-              "set": "Blessed Plate (3/8)"
+              "durability": "Durability 43 / 55",
+              "set": "Blessed Plate (2/8)"
             }
           },
           {
@@ -7928,42 +7929,43 @@
                 }
               ],
               "req": "Requires Level 52",
-              "durability": "Durability 37 / 45",
-              "set": "Lightforge Armor (2/8)"
+              "durability": "Durability 30 / 45",
+              "set": "Lightforge Armor (3/8)"
             }
           },
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 250588,
-            "name": "Blessed Plate Gauntlet",
-            "quality": "UNCOMMON",
+            "id": 16724,
+            "name": "Lightforge Gauntlets",
+            "quality": "RARE",
             "level": null,
             "tip": {
               "bind": "Binds when equipped",
               "type": "Hands",
               "sub": "Plate",
-              "armor": "322 Armor",
+              "armor": "386 Armor",
               "stats": [
                 {
-                  "t": "+5 Strength",
+                  "t": "+5 Intellect",
                   "g": false
                 },
                 {
-                  "t": "+13 Stamina",
+                  "t": "+14 Strength",
                   "g": false
                 },
                 {
-                  "t": "+8 Spell Power",
+                  "t": "+9 Stamina",
+                  "g": false
+                },
+                {
+                  "t": "+14 Spirit",
                   "g": true
                 }
               ],
-              "enchants": [
-                "Enchanted: Stamina +5 and Armor +40"
-              ],
-              "req": "Requires Level 49",
-              "durability": "Durability 37 / 40",
-              "set": "Blessed Plate (3/8)"
+              "req": "Requires Level 54",
+              "durability": "Durability 40 / 45",
+              "set": "Lightforge Armor (3/8)"
             }
           },
           {
@@ -8081,29 +8083,74 @@
           {
             "slot": "Main Hand",
             "slotType": "MAIN_HAND",
-            "id": 250613,
-            "name": "Thorium Greatmace",
+            "id": 13026,
+            "name": "Heaven's Light",
             "quality": "RARE",
             "level": null,
             "tip": {
-              "bind": "Binds when picked up",
-              "type": "Two-Hand",
+              "bind": "Binds when equipped",
+              "type": "Main Hand",
               "sub": "Mace",
-              "damage": "136 - 205 Damage",
-              "speed": "Speed 3.60",
-              "dps": "(47.4 damage per second)",
+              "damage": "57 - 107 Damage",
+              "speed": "Speed 2.70",
+              "dps": "(30.4 damage per second)",
               "stats": [
                 {
-                  "t": "+21 Strength",
+                  "t": "+4 Intellect",
                   "g": false
                 },
                 {
-                  "t": "+23 Spell Power",
+                  "t": "+4 Agility",
+                  "g": false
+                },
+                {
+                  "t": "+4 Strength",
+                  "g": false
+                },
+                {
+                  "t": "+4 Stamina",
+                  "g": false
+                },
+                {
+                  "t": "+5 Spirit",
                   "g": true
                 }
               ],
-              "req": "Requires Level 50",
-              "durability": "Durability 95 / 100"
+              "req": "Requires Level 40",
+              "durability": "Durability 82 / 90"
+            }
+          },
+          {
+            "slot": "Off Hand",
+            "slotType": "OFF_HAND",
+            "id": 9958,
+            "name": "Warmonger's Buckler of the Channeler",
+            "quality": "UNCOMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when equipped",
+              "type": "Off Hand",
+              "sub": "Shield",
+              "armor": "1,550 Armor",
+              "stats": [
+                {
+                  "t": "+9 Stamina",
+                  "g": false
+                },
+                {
+                  "t": "+4 Spell Power",
+                  "g": true
+                },
+                {
+                  "t": "+5 Spirit",
+                  "g": true
+                }
+              ],
+              "enchants": [
+                "Enchanted: Mithril Spike (16-20)"
+              ],
+              "req": "Requires Level 45",
+              "durability": "Durability 37 / 85"
             }
           },
           {
@@ -8123,15 +8170,15 @@
           "attributes": {
             "strength": [
               92,
-              231
+              200
             ],
             "agility": [
               57,
-              62
+              66
             ],
             "stamina": [
               90,
-              201
+              205
             ],
             "intellect": [
               61,
@@ -8139,11 +8186,11 @@
             ],
             "spirit": [
               72,
-              76
+              100
             ],
             "armor": [
-              260,
-              3402
+              238,
+              5373
             ],
             "defense": [
               267,
@@ -8158,46 +8205,46 @@
             "shadow": 23
           },
           "melee": {
-            "min": 308.8,
-            "max": 381.9,
-            "speed": 3.6,
-            "dps": 95.9,
-            "offDps": 23.1,
+            "min": 161.5,
+            "max": 211.5,
+            "speed": 2.7,
+            "dps": 69.1,
+            "offDps": 0,
             "hit": 3.5,
-            "crit": 11.1,
+            "crit": 4.3,
             "haste": 0
           },
           "ranged": {
             "ap": 0,
-            "min": 1.1,
-            "max": 1.1,
+            "min": 1,
+            "max": 1,
             "hit": 3.5,
-            "crit": 1.7,
+            "crit": 2,
             "haste": 0
           },
           "spell": {
-            "healing": 91,
+            "healing": 82,
             "hit": 3.5,
-            "crit": 12.4,
+            "crit": 6.4,
             "haste": 0,
             "penetration": 0,
-            "regen": 78,
+            "regen": 93,
             "regenCombat": 0
           },
-          "parry": 4.9,
+          "parry": 6.9,
           "block": 4.9,
-          "speed": 115,
-          "health": 3857,
+          "speed": 100,
+          "health": 3917,
           "power": 2630,
           "powerType": "Mana",
-          "crit": 12.4,
+          "crit": 6.4,
           "haste": 0,
-          "dodge": 4.1,
-          "attackPower": 604,
-          "spellPower": 152,
-          "dps": 95.9
+          "dodge": 4.3,
+          "attackPower": 542,
+          "spellPower": 82,
+          "dps": 69.1
         },
-        "questsCompleted": 734,
+        "questsCompleted": 739,
         "honorableKills": 5,
         "reputations": [
           {
@@ -8347,41 +8394,42 @@
             "Total deaths from opposite faction": 5,
             "Duels won": 1,
             "Duels lost": 1,
-            "Total 5-player dungeons entered": 19,
+            "Total 5-player dungeons entered": 21,
             "Scarlet Commander Mograine kills (Scarlet Monastery)": 3,
             "Edwin VanCleef Kills (Deadmines)": 1,
+            "Rath'mael Kills (Ruins of Lordaeron)": 1,
             "Shade of the Archmage Kills (City of Dalaran)": 1,
             "Lyn the Ignored Kills (City of Dalaran)": 1,
             "Mutanus the Devourer kills (Wailing Caverns)": 1,
-            "Archmage Arugal kills (Shadowfang Keep)": 1,
+            "Archmage Arugal kills (Shadowfang Keep)": 2,
             "Aku'mai kills (Blackfathom Deeps)": 1,
             "Charlga Razorflank kills (Razorfen Kraul)": 1,
             "High Inquisitor Whitemane kills (Scarlet Monastery)": 3,
-            "Total kills": 9444,
+            "Total kills": 9816,
             "Total kills that grant experience or honor": 8017,
-            "Creatures killed": 9390,
+            "Creatures killed": 9756,
             "Different creature types killed": 9,
-            "Creature type killed the most": 5297,
-            "Critters killed": 49,
+            "Creature type killed the most": 5358,
+            "Critters killed": 55,
             "Total Honorable Kills": 5,
             "World Honorable Kills": 5,
             "Continent with the most Honorable Kills": 5,
-            "Total Killing Blows": 7862,
+            "Total Killing Blows": 8177,
             "World Killing Blows": 6836,
             "Continent with the most Killing Blows": 4914,
             "Total deaths": 37,
             "Total raid and dungeon deaths": 9,
             "Total deaths in 5-player dungeons": 9,
             "Redeemed by paladins": 1,
-            "Quests completed": 682,
-            "Average quests completed per day": 23.517241379310345,
-            "Quests abandoned": 165,
+            "Quests completed": 686,
+            "Average quests completed per day": 23.655172413793103,
+            "Quests abandoned": 167,
             "Professions learned": 2,
             "Professions at maximum skill": 2,
             "Secondary skills at maximum skill": 3,
             "Weapon skills at maximum skill": 8,
             "Cooking skill": 300,
-            "Cooking Recipes known": 76,
+            "Cooking Recipes known": 78,
             "First Aid skill": 221,
             "First Aid Manuals learned": 30,
             "Fishing skill": 248,
@@ -8391,10 +8439,10 @@
             "Blacksmithing Plans learned": 305,
             "Highest Mining skill": 300,
             "Smelting Recipes learned": 32,
-            "Flight paths taken": 267,
-            "Number of times hearthed": 48,
+            "Flight paths taken": 268,
+            "Number of times hearthed": 49,
             "Total cheers": 3,
-            "Total waves": 6
+            "Total waves": 9
           },
           "bosses": [
             {
@@ -8405,6 +8453,11 @@
             {
               "boss": "Edwin VanCleef",
               "instance": "Deadmines",
+              "kills": 1
+            },
+            {
+              "boss": "Rath'mael",
+              "instance": "Ruins of Lordaeron",
               "kills": 1
             },
             {
@@ -8425,7 +8478,7 @@
             {
               "boss": "Archmage Arugal",
               "instance": "Shadowfang Keep",
-              "kills": 1
+              "kills": 2
             },
             {
               "boss": "Aku'mai",
@@ -8502,6 +8555,7 @@
               "stats": [
                 "Scarlet Commander Mograine kills (Scarlet Monastery)",
                 "Edwin VanCleef Kills (Deadmines)",
+                "Rath'mael Kills (Ruins of Lordaeron)",
                 "Shade of the Archmage Kills (City of Dalaran)",
                 "Lyn the Ignored Kills (City of Dalaran)",
                 "Mutanus the Devourer kills (Wailing Caverns)",
@@ -8620,9 +8674,9 @@
           "main": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/54221497-main-raw.png",
           "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6939/185/54221497-avatar.jpg",
           "box": {
-            "x": 523,
+            "x": 585,
             "y": 417,
-            "w": 405,
+            "w": 418,
             "h": 557,
             "W": 1600,
             "H": 1200
