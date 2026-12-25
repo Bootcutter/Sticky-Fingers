@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:28:12.621Z",
+  "generatedAt": "2026-12-25T00:53:22.706Z",
   "region": "EU",
   "guild": {
     "id": 110163,
@@ -3801,7 +3801,7 @@
         "className": "Warlock",
         "level": 48,
         "experience": 121856,
-        "lastLogin": "2026-12-24T08:37:25.000Z",
+        "lastLogin": "2026-12-24T22:24:57.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -6424,7 +6424,7 @@
       "surname": "Rouge",
       "slug": "simons-rouge",
       "rank": 3,
-      "level": 22,
+      "level": 23,
       "classId": 4,
       "className": "Rogue",
       "raceId": 2,
@@ -6433,9 +6433,9 @@
         "gender": "FEMALE",
         "race": "Orc",
         "className": "Rogue",
-        "level": 22,
-        "experience": 13158,
-        "lastLogin": "2026-12-13T21:48:12.000Z",
+        "level": 23,
+        "experience": 7078,
+        "lastLogin": "2026-12-24T23:15:12.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -6444,7 +6444,7 @@
           "trees": [
             {
               "name": "Combat",
-              "points": 8
+              "points": 9
             },
             {
               "name": "Assassination",
@@ -6471,7 +6471,7 @@
           {
             "name": "Mining",
             "type": "primary",
-            "skill": 99,
+            "skill": 101,
             "max": 150,
             "recipes": 6,
             "known": [
@@ -6527,7 +6527,7 @@
                 "Equip: Reduces the hit chance of Disorient effects against you by 7%."
               ],
               "req": "Requires Level 21",
-              "durability": "Durability 45 / 45"
+              "durability": "Durability 43 / 45"
             }
           },
           {
@@ -6552,7 +6552,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 50 / 50"
+              "durability": "Durability 48 / 50"
             }
           },
           {
@@ -6593,7 +6593,7 @@
                 "Enchanted: Stamina +8"
               ],
               "req": "Requires Level 21",
-              "durability": "Durability 80 / 80"
+              "durability": "Durability 78 / 80"
             }
           },
           {
@@ -6623,7 +6623,7 @@
                 }
               ],
               "req": "Requires Level 18",
-              "durability": "Durability 30 / 30"
+              "durability": "Durability 29 / 30"
             }
           },
           {
@@ -6681,7 +6681,7 @@
                 "Enchanted: Agility +5"
               ],
               "req": "Requires Level 19",
-              "durability": "Durability 45 / 45"
+              "durability": "Durability 44 / 45"
             }
           },
           {
@@ -6706,37 +6706,40 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 25 / 25"
+              "durability": "Durability 24 / 25"
             }
           },
           {
             "slot": "Hands",
             "slotType": "HANDS",
-            "id": 10401,
-            "name": "Blackened Defias Gloves",
+            "id": 1978,
+            "name": "Wolfclaw Gloves",
             "quality": "RARE",
             "level": null,
             "tip": {
               "bind": "Binds when equipped",
               "type": "Hands",
               "sub": "Leather",
-              "armor": "52 Armor",
+              "armor": "61 Armor",
               "stats": [
                 {
-                  "t": "+6 Strength",
+                  "t": "+6 Agility",
                   "g": false
                 },
                 {
-                  "t": "+2 Stamina",
+                  "t": "+5 Strength",
+                  "g": false
+                },
+                {
+                  "t": "+6 Stamina",
                   "g": false
                 }
               ],
               "enchants": [
                 "Enchanted: Agility +10"
               ],
-              "req": "Requires Level 14",
-              "durability": "Durability 30 / 30",
-              "set": "Defias Leather (1/5)"
+              "req": "Requires Level 22",
+              "durability": "Durability 35 / 35"
             }
           },
           {
@@ -6834,82 +6837,87 @@
                 "Enchanted: Fiery Weapon"
               ],
               "req": "Requires Level 14",
-              "durability": "Durability 65 / 65"
+              "durability": "Durability 62 / 65"
             }
           },
           {
             "slot": "Off Hand",
             "slotType": "OFF_HAND",
-            "id": 1951,
-            "name": "Blackwater Cutlass",
+            "id": 13032,
+            "name": "Sword of Corruption",
             "quality": "RARE",
             "level": null,
             "tip": {
               "bind": "Binds when equipped",
               "type": "One-Hand",
               "sub": "Sword",
-              "damage": "17 - 32 Damage",
-              "speed": "Speed 1.90",
-              "dps": "(12.9 damage per second)",
-              "stats": [
-                {
-                  "t": "+4 Agility",
-                  "g": false
-                }
-              ],
+              "damage": "25 - 47 Damage",
+              "speed": "Speed 2.10",
+              "dps": "(17.1 damage per second)",
               "enchants": [
                 "Enchanted: Fiery Weapon"
               ],
-              "req": "Requires Level 14",
-              "durability": "Durability 65 / 65"
+              "spells": [
+                "Chance on hit: Corrupts the target, causing 30 damage over 3 sec."
+              ],
+              "req": "Requires Level 22",
+              "durability": "Durability 80 / 80"
             }
           },
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 3111,
-            "name": "Crude Throwing Axe",
-            "quality": "COMMON",
+            "id": 6315,
+            "name": "Steelarrow Crossbow",
+            "quality": "UNCOMMON",
             "level": null,
             "tip": {
-              "type": "Thrown",
-              "sub": "Thrown",
-              "damage": "1 - 3 Damage",
-              "speed": "Speed 2.00",
-              "dps": "(1 damage per second)",
-              "durability": "Durability 200 / 200"
+              "bind": "Binds when equipped",
+              "type": "Ranged",
+              "sub": "Crossbow",
+              "damage": "29 - 45 Damage",
+              "speed": "Speed 3.40",
+              "dps": "(10.9 damage per second)",
+              "stats": [
+                {
+                  "t": "+3 Agility",
+                  "g": false
+                }
+              ],
+              "req": "Requires Level 22",
+              "durability": "Durability 60 / 60"
             }
           }
         ],
         "stats": {
           "attributes": {
             "strength": [
-              40,
+              41,
               61
             ],
             "agility": [
-              49,
-              107
+              51,
+              114
             ],
             "stamina": [
-              38,
-              68
+              39,
+              73
             ],
             "intellect": [
               21,
               27
             ],
             "spirit": [
-              31,
-              38
+              32,
+              39
             ],
             "armor": [
               24,
-              725
+              748
             ],
             "defense": [
-              98,
-              99
+              110,
+              111
             ]
           },
           "resistances": {
@@ -6920,21 +6928,21 @@
             "shadow": 0
           },
           "melee": {
-            "min": 44.7,
-            "max": 59.7,
+            "min": 45.9,
+            "max": 60.9,
             "speed": 1.9,
-            "dps": 27.5,
-            "offDps": 13.7,
+            "dps": 28.1,
+            "offDps": 16.2,
             "hit": 3,
-            "crit": 16.7,
+            "crit": 17,
             "haste": 0
           },
           "ranged": {
-            "ap": 228,
-            "min": 33.6,
-            "max": 35.6,
+            "ap": 243,
+            "min": 88,
+            "max": 104,
             "hit": 0,
-            "crit": 15.5,
+            "crit": 12.4,
             "haste": 0
           },
           "spell": {
@@ -6946,82 +6954,82 @@
             "regen": 0,
             "regenCombat": 0
           },
-          "parry": 4.6,
+          "parry": 6.8,
           "block": 0,
           "speed": 100,
-          "health": 1000,
+          "health": 1090,
           "power": 100,
           "powerType": "Energy",
-          "crit": 16.7,
+          "crit": 17,
           "haste": 0,
-          "dodge": 23.3,
-          "attackPower": 204,
+          "dodge": 23.8,
+          "attackPower": 213,
           "spellPower": 0,
-          "dps": 27.5
+          "dps": 28.1
         },
-        "questsCompleted": 127,
+        "questsCompleted": 134,
         "honorableKills": 1,
         "reputations": [
           {
             "faction": "Orgrimmar",
             "standing": "Friendly",
-            "value": 4885,
+            "value": 5060,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Darkspear Trolls",
             "standing": "Friendly",
-            "value": 3485,
+            "value": 3547,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Thunder Bluff",
             "standing": "Friendly",
-            "value": 1557,
+            "value": 1620,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Undercity",
             "standing": "Friendly",
-            "value": 1302,
+            "value": 1440,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Ratchet",
             "standing": "Neutral",
-            "value": 1250,
+            "value": 1280,
             "max": 3000,
             "tier": 3
           },
           {
             "faction": "Everlook",
             "standing": "Neutral",
-            "value": 675,
+            "value": 690,
             "max": 3000,
             "tier": 3
           },
           {
             "faction": "Booty Bay",
             "standing": "Neutral",
-            "value": 675,
+            "value": 690,
             "max": 3000,
             "tier": 3
           },
           {
             "faction": "Gadgetzan",
             "standing": "Neutral",
-            "value": 675,
+            "value": 690,
             "max": 3000,
             "tier": 3
           },
           {
             "faction": "Powderfuse",
             "standing": "Neutral",
-            "value": 675,
+            "value": 690,
             "max": 3000,
             "tier": 3
           },
@@ -7037,11 +7045,11 @@
         "statistics": {
           "values": {
             "Times camped": 1,
-            "Bandages used": 17,
-            "Bandage used most": 10,
-            "Health potions consumed": 4,
+            "Bandages used": 25,
+            "Bandage used most": 18,
+            "Health potions consumed": 5,
             "Elixirs consumed": 5,
-            "Beverages consumed": 1,
+            "Beverages consumed": 7,
             "Food eaten": 6,
             "Most Horde factions at Exalted": 4,
             "Total factions encountered": 13,
@@ -7051,25 +7059,25 @@
             "Bazzalan kills (Ragefire Chasm)": 1,
             "Mutanus the Devourer kills (Wailing Caverns)": 1,
             "Archmage Arugal kills (Shadowfang Keep)": 1,
-            "Total kills": 1429,
-            "Total kills that grant experience or honor": 1345,
-            "Creatures killed": 1399,
+            "Total kills": 1490,
+            "Total kills that grant experience or honor": 1400,
+            "Creatures killed": 1459,
             "Different creature types killed": 6,
-            "Creature type killed the most": 465,
-            "Critters killed": 29,
+            "Creature type killed the most": 514,
+            "Critters killed": 30,
             "Total Honorable Kills": 1,
             "World Honorable Kills": 1,
             "Continent with the most Honorable Kills": 1,
-            "Total Killing Blows": 986,
-            "World Killing Blows": 703,
-            "Continent with the most Killing Blows": 357,
-            "Total deaths": 5,
+            "Total Killing Blows": 1046,
+            "World Killing Blows": 763,
+            "Continent with the most Killing Blows": 400,
+            "Total deaths": 7,
             "Total raid and dungeon deaths": 4,
             "Total deaths in 5-player dungeons": 4,
             "Revived by druids": 1,
-            "Quests completed": 106,
+            "Quests completed": 113,
             "Average quests completed per day": 0,
-            "Quests abandoned": 15,
+            "Quests abandoned": 18,
             "Professions learned": 2,
             "Professions at maximum skill": 2,
             "Secondary skills at maximum skill": 2,
@@ -7078,14 +7086,14 @@
             "Cooking Recipes known": 10,
             "First Aid skill": 65,
             "First Aid Manuals learned": 10,
-            "Highest Mining skill": 99,
+            "Highest Mining skill": 100,
             "Smelting Recipes learned": 15,
             "Highest Tailoring skill": 9,
             "Tailoring Patterns learned": 14,
-            "Flight paths taken": 14,
-            "Mage Portals taken": 5,
-            "Mage portal taken most": 4,
-            "Number of times hearthed": 7
+            "Flight paths taken": 16,
+            "Mage Portals taken": 6,
+            "Mage portal taken most": 5,
+            "Number of times hearthed": 9
           },
           "bosses": [
             {
@@ -7256,10 +7264,10 @@
           "main": "https://render.worldofwarcraft.com/forever-eu/character/6841/170/194140074-main-raw.png",
           "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6841/170/194140074-avatar.jpg",
           "box": {
-            "x": 676,
-            "y": 395,
-            "w": 241,
-            "h": 574,
+            "x": 677,
+            "y": 396,
+            "w": 240,
+            "h": 573,
             "W": 1600,
             "H": 1200
           }
@@ -7383,6 +7391,7 @@
       "1934": "https://render.worldofwarcraft.com/forever-eu/icons/56/134582.jpg",
       "1937": "https://render.worldofwarcraft.com/forever-eu/icons/56/135325.jpg",
       "1951": "https://render.worldofwarcraft.com/forever-eu/icons/56/135325.jpg",
+      "1978": "https://render.worldofwarcraft.com/forever-eu/icons/56/132938.jpg",
       "2032": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg",
       "2075": "https://render.worldofwarcraft.com/forever-eu/icons/56/133481.jpg",
       "2105": "https://render.worldofwarcraft.com/forever-eu/icons/56/135018.jpg",
@@ -7555,6 +7564,7 @@
       "6267": "https://render.worldofwarcraft.com/forever-eu/icons/56/134586.jpg",
       "6282": "https://render.worldofwarcraft.com/forever-eu/icons/56/134581.jpg",
       "6314": "https://render.worldofwarcraft.com/forever-eu/icons/56/133762.jpg",
+      "6315": "https://render.worldofwarcraft.com/forever-eu/icons/56/135530.jpg",
       "6320": "https://render.worldofwarcraft.com/forever-eu/icons/56/134949.jpg",
       "6323": "https://render.worldofwarcraft.com/forever-eu/icons/56/133477.jpg",
       "6335": "https://render.worldofwarcraft.com/forever-eu/icons/56/132537.jpg",
@@ -7908,6 +7918,7 @@
       "13018": "https://render.worldofwarcraft.com/forever-eu/icons/56/132418.jpg",
       "13026": "https://render.worldofwarcraft.com/forever-eu/icons/56/133041.jpg",
       "13029": "https://render.worldofwarcraft.com/forever-eu/icons/56/134336.jpg",
+      "13032": "https://render.worldofwarcraft.com/forever-eu/icons/56/135327.jpg",
       "13044": "https://render.worldofwarcraft.com/forever-eu/icons/56/135273.jpg",
       "13048": "https://render.worldofwarcraft.com/forever-eu/icons/56/133041.jpg",
       "13056": "https://render.worldofwarcraft.com/forever-eu/icons/56/135130.jpg",
@@ -9131,6 +9142,7 @@
       "1934": true,
       "1937": true,
       "1951": true,
+      "1978": true,
       "2032": true,
       "2075": true,
       "2105": true,
@@ -9303,6 +9315,7 @@
       "6267": true,
       "6282": true,
       "6314": true,
+      "6315": true,
       "6320": true,
       "6323": true,
       "6335": true,
@@ -9656,6 +9669,7 @@
       "13018": true,
       "13026": true,
       "13029": true,
+      "13032": true,
       "13044": true,
       "13048": true,
       "13056": true,
