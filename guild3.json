@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:31:07.971Z",
+  "generatedAt": "2026-12-27T11:59:34.560Z",
   "region": "EU",
   "guild": {
     "id": 65213,
@@ -15757,7 +15757,7 @@
         "className": "Warrior",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-26T23:45:40.000Z",
+        "lastLogin": "2026-12-27T11:43:10.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -29978,7 +29978,7 @@
         "className": "Paladin",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-26T23:36:49.000Z",
+        "lastLogin": "2026-12-27T10:42:57.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -30227,8 +30227,8 @@
           {
             "slot": "Head",
             "slotType": "HEAD",
-            "id": 18718,
-            "name": "Grand Crusader's Helm",
+            "id": 22411,
+            "name": "Helm of the Executioner",
             "quality": "RARE",
             "level": null,
             "tip": {
@@ -30238,28 +30238,20 @@
               "armor": "534 Armor",
               "stats": [
                 {
-                  "t": "+16 Strength",
+                  "t": "+15 Strength",
                   "g": false
                 },
                 {
-                  "t": "+16 Stamina",
+                  "t": "+23 Stamina",
                   "g": false
                 },
                 {
-                  "t": "+10 Shadow Resistance",
-                  "g": true
-                },
-                {
-                  "t": "+10 Spirit",
-                  "g": true
-                },
-                {
-                  "t": "+17 Holy Damage",
+                  "t": "+15 Hit",
                   "g": true
                 }
               ],
               "req": "Requires Level 58",
-              "durability": "Durability 78 / 80"
+              "durability": "Durability 80 / 80"
             }
           },
           {
@@ -30321,7 +30313,7 @@
                 }
               ],
               "req": "Requires Level 46",
-              "durability": "Durability 78 / 80"
+              "durability": "Durability 80 / 80"
             }
           },
           {
@@ -30366,7 +30358,7 @@
                 "Enchanted: Spell Power +6 and Armor +40"
               ],
               "req": "Requires Level 58",
-              "durability": "Durability 113 / 115"
+              "durability": "Durability 115 / 115"
             }
           },
           {
@@ -30410,34 +30402,43 @@
           {
             "slot": "Legs",
             "slotType": "LEGS",
-            "id": 14936,
-            "name": "Heroic Legplates of the Knight",
-            "quality": "UNCOMMON",
+            "id": 16728,
+            "name": "Lightforge Legplates",
+            "quality": "RARE",
             "level": null,
             "tip": {
-              "bind": "Binds when equipped",
+              "bind": "Binds when picked up",
               "type": "Legs",
               "sub": "Plate",
-              "armor": "507 Armor",
+              "armor": "557 Armor",
               "stats": [
                 {
-                  "t": "+11 Strength",
+                  "t": "+12 Intellect",
                   "g": false
                 },
                 {
-                  "t": "+20 Stamina",
+                  "t": "+9 Agility",
                   "g": false
                 },
                 {
-                  "t": "+10 Spell Power",
+                  "t": "+20 Strength",
+                  "g": false
+                },
+                {
+                  "t": "+14 Stamina",
+                  "g": false
+                },
+                {
+                  "t": "+3 Mana Regeneration per 5 sec",
                   "g": true
                 }
               ],
               "enchants": [
-                "Enchanted: Spell Power +5 and Armor +32"
+                "Enchanted: Spell Power +6 and Armor +40"
               ],
               "req": "Requires Level 56",
-              "durability": "Durability 85 / 85"
+              "durability": "Durability 100 / 100",
+              "set": "Lightforge Armor (2/8)"
             }
           },
           {
@@ -30466,9 +30467,12 @@
                   "g": true
                 }
               ],
+              "enchants": [
+                "Enchanted: Mithril Spurs"
+              ],
               "req": "Requires Level 54",
-              "durability": "Durability 64 / 65",
-              "set": "Lightforge Armor (1/8)"
+              "durability": "Durability 65 / 65",
+              "set": "Lightforge Armor (2/8)"
             }
           },
           {
@@ -30633,24 +30637,15 @@
           {
             "slot": "Trinket 2",
             "slotType": "TRINKET_2",
-            "id": 10418,
-            "name": "Glimmering Mithril Insignia",
-            "quality": "UNCOMMON",
+            "id": 12846,
+            "name": "Argent Dawn Commission",
+            "quality": "COMMON",
             "level": null,
             "tip": {
               "bind": "Binds when picked up",
               "type": "Trinket",
               "sub": "Miscellaneous",
-              "stats": [
-                {
-                  "t": "+100 Bonus Armor",
-                  "g": true
-                }
-              ],
-              "spells": [
-                "Use: Increases all Resistances by 10 and grants Immunity to Fear for 30 sec. (10 Min Cooldown)"
-              ],
-              "desc": "Courage, Honor, and above all, Patience"
+              "desc": "Equipping this badge is an indication of service to the Argent Dawn."
             }
           },
           {
@@ -30710,7 +30705,7 @@
                 "Enchanted: Weapon Chain - Immune Disarm"
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 99 / 100"
+              "durability": "Durability 100 / 100"
             }
           },
           {
@@ -30735,27 +30730,27 @@
           "attributes": {
             "strength": [
               105,
-              253
+              261
             ],
             "agility": [
               65,
-              73
+              82
             ],
             "stamina": [
               100,
-              254
+              255
             ],
             "intellect": [
               70,
-              146
+              159
             ],
             "spirit": [
               75,
-              103
+              92
             ],
             "armor": [
-              212,
-              3938
+              120,
+              3914
             ],
             "defense": [
               300,
@@ -30767,47 +30762,47 @@
             "fire": 8,
             "nature": 8,
             "frost": 8,
-            "shadow": 18
+            "shadow": 8
           },
           "melee": {
-            "min": 309.5,
-            "max": 382.6,
+            "min": 313.5,
+            "max": 386.6,
             "speed": 3.3,
-            "dps": 104.9,
-            "offDps": 25.5,
-            "hit": 6,
-            "crit": 12.4,
+            "dps": 106.1,
+            "offDps": 26.1,
+            "hit": 7.5,
+            "crit": 12.8,
             "haste": 0
           },
           "ranged": {
             "ap": 0,
             "min": 1.1,
             "max": 1.1,
-            "hit": 6,
+            "hit": 7.5,
             "crit": 2,
             "haste": 0
           },
           "spell": {
-            "healing": 133,
-            "hit": 6,
-            "crit": 13.9,
+            "healing": 124,
+            "hit": 7.5,
+            "crit": 14.2,
             "haste": 0,
             "penetration": 0,
-            "regen": 103,
-            "regenCombat": 8
+            "regen": 99,
+            "regenCombat": 11
           },
           "parry": 5,
           "block": 5,
           "speed": 115,
-          "health": 4911,
-          "power": 3422,
+          "health": 4926,
+          "power": 3617,
           "powerType": "Mana",
-          "crit": 13.9,
+          "crit": 14.2,
           "haste": 0,
-          "dodge": 4.4,
-          "attackPower": 666,
-          "spellPower": 208,
-          "dps": 104.9
+          "dodge": 4.8,
+          "attackPower": 682,
+          "spellPower": 207,
+          "dps": 106.1
         },
         "questsCompleted": 1120,
         "honorableKills": 2,
@@ -30822,7 +30817,7 @@
           {
             "faction": "Argent Dawn",
             "standing": "Honored",
-            "value": 8312,
+            "value": 9218,
             "max": 12000,
             "tier": 5
           },
@@ -30948,7 +30943,7 @@
             "Health potions consumed": 67,
             "Mana potions consumed": 31,
             "Elixirs consumed": 9,
-            "Beverages consumed": 1366,
+            "Beverages consumed": 1378,
             "Food eaten": 645,
             "Most factions at Revered or higher": 1,
             "Most factions at Honored or higher": 7,
@@ -30960,7 +30955,7 @@
             "Mounts owned": 3,
             "Total deaths from other players": 1,
             "Total deaths from opposite faction": 1,
-            "Total 5-player dungeons entered": 32,
+            "Total 5-player dungeons entered": 33,
             "Total 10-player raids entered": 4,
             "Durgen Dirgehammer Kills (Hall of Thanes)": 2,
             "Edwin VanCleef Kills (Deadmines)": 2,
@@ -30974,19 +30969,19 @@
             "Emperor Dagran Thaurissan kills (Blackrock Depths)": 2,
             "Overlord Wyrmthalak kills (Lower Blackrock Spire)": 3,
             "Darkmaster Gandling kills (Scholomance)": 3,
-            "Baron Rivendare kills (Stratholme)": 8,
-            "Total kills": 13895,
-            "Total kills that grant experience or honor": 12081,
-            "Creatures killed": 13707,
+            "Baron Rivendare kills (Stratholme)": 9,
+            "Total kills": 14124,
+            "Total kills that grant experience or honor": 12268,
+            "Creatures killed": 13936,
             "Different creature types killed": 9,
-            "Creature type killed the most": 5907,
+            "Creature type killed the most": 5940,
             "Critters killed": 186,
             "Total Honorable Kills": 2,
             "World Honorable Kills": 2,
             "Continent with the most Honorable Kills": 2,
-            "Total Killing Blows": 7701,
-            "World Killing Blows": 5739,
-            "Continent with the most Killing Blows": 3963,
+            "Total Killing Blows": 7776,
+            "World Killing Blows": 5741,
+            "Continent with the most Killing Blows": 3965,
             "Total deaths": 49,
             "Total raid and dungeon deaths": 20,
             "Total deaths in 5-player dungeons": 17,
@@ -30997,7 +30992,7 @@
             "Rebirthed by druids": 1,
             "Revived by druids": 1,
             "Spirit returned to body by shamans": 1,
-            "Quests completed": 996,
+            "Quests completed": 995,
             "Average quests completed per day": 0,
             "Quests abandoned": 116,
             "Professions learned": 2,
@@ -31015,10 +31010,10 @@
             "Blacksmithing Plans learned": 210,
             "Highest Mining skill": 300,
             "Smelting Recipes learned": 32,
-            "Flight paths taken": 312,
+            "Flight paths taken": 314,
             "Summons accepted": 1,
-            "Mage Portals taken": 8,
-            "Mage portal taken most": 4,
+            "Mage Portals taken": 9,
+            "Mage portal taken most": 5,
             "Number of times hearthed": 72,
             "Total times LOL'd": 1,
             "Total cheers": 9,
@@ -31088,7 +31083,7 @@
             {
               "boss": "Baron Rivendare",
               "instance": "Stratholme",
-              "kills": 8
+              "kills": 9
             }
           ],
           "groups": [
@@ -37381,7 +37376,7 @@
         "className": "Hunter",
         "level": 41,
         "experience": 18710,
-        "lastLogin": "2026-12-26T15:40:17.000Z",
+        "lastLogin": "2026-12-27T07:31:24.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -42584,7 +42579,7 @@
         "className": "Mage",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-27T04:13:26.000Z",
+        "lastLogin": "2026-12-27T10:17:09.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -42955,7 +42950,7 @@
                 "Use: Restores 375 to 625 mana. (5 Min Cooldown)"
               ],
               "req": "Requires Level 57",
-              "durability": "Durability 100 / 100"
+              "durability": "Durability 99 / 100"
             }
           },
           {
@@ -43632,7 +43627,7 @@
             "Mana potions consumed": 12,
             "Elixirs consumed": 39,
             "Flasks consumed": 5,
-            "Beverages consumed": 4971,
+            "Beverages consumed": 4973,
             "Food eaten": 994,
             "Most factions at Revered or higher": 1,
             "Most factions at Honored or higher": 4,
@@ -43673,15 +43668,15 @@
             "Darkmaster Gandling kills (Scholomance)": 9,
             "Baron Rivendare kills (Stratholme)": 13,
             "Onyxia kills (Onyxia's Lair)": 1,
-            "Total kills": 30558,
+            "Total kills": 30564,
             "Total kills that grant experience or honor": 25750,
             "Creatures killed": 29937,
             "Different creature types killed": 9,
             "Creature type killed the most": 12571,
-            "Critters killed": 621,
-            "Total Killing Blows": 11636,
-            "World Killing Blows": 4039,
-            "Continent with the most Killing Blows": 2671,
+            "Critters killed": 627,
+            "Total Killing Blows": 11642,
+            "World Killing Blows": 4045,
+            "Continent with the most Killing Blows": 2676,
             "Total deaths": 135,
             "Total raid and dungeon deaths": 101,
             "Total deaths in 5-player dungeons": 56,
@@ -43711,8 +43706,8 @@
             "Tailoring Patterns learned": 178,
             "Flight paths taken": 250,
             "Summons accepted": 28,
-            "Mage Portals taken": 120,
-            "Mage portal taken most": 65,
+            "Mage Portals taken": 124,
+            "Mage portal taken most": 67,
             "Number of times hearthed": 58,
             "Total cheers": 1,
             "Total waves": 2
@@ -44179,7 +44174,7 @@
       "surname": "Case",
       "slug": "charity-case",
       "rank": 4,
-      "level": 37,
+      "level": 38,
       "classId": 5,
       "className": "Priest",
       "raceId": 1,
@@ -44188,9 +44183,9 @@
         "gender": "FEMALE",
         "race": "Human",
         "className": "Priest",
-        "level": 37,
-        "experience": 42638,
-        "lastLogin": "2026-12-26T05:42:39.000Z",
+        "level": 38,
+        "experience": 27280,
+        "lastLogin": "2026-12-27T07:22:18.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -44199,7 +44194,7 @@
           "trees": [
             {
               "name": "Shadow Magic",
-              "points": 26
+              "points": 27
             },
             {
               "name": "Discipline",
@@ -44460,7 +44455,7 @@
                 }
               ],
               "req": "Requires Level 33",
-              "durability": "Durability 36 / 45"
+              "durability": "Durability 45 / 45"
             }
           },
           {
@@ -44509,7 +44504,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 44 / 50"
+              "durability": "Durability 50 / 50"
             }
           },
           {
@@ -44551,7 +44546,7 @@
                 }
               ],
               "req": "Requires Level 35",
-              "durability": "Durability 67 / 80"
+              "durability": "Durability 80 / 80"
             }
           },
           {
@@ -44573,7 +44568,7 @@
                 }
               ],
               "req": "Requires Level 29",
-              "durability": "Durability 23 / 25"
+              "durability": "Durability 25 / 25"
             }
           },
           {
@@ -44599,7 +44594,7 @@
                 }
               ],
               "req": "Requires Level 34",
-              "durability": "Durability 51 / 55"
+              "durability": "Durability 55 / 55"
             }
           },
           {
@@ -44629,7 +44624,7 @@
                 }
               ],
               "req": "Requires Level 36",
-              "durability": "Durability 33 / 35"
+              "durability": "Durability 35 / 35"
             }
           },
           {
@@ -44662,7 +44657,7 @@
                 "Enchanted: Strength +5"
               ],
               "req": "Requires Level 26",
-              "durability": "Durability 26 / 30"
+              "durability": "Durability 30 / 30"
             }
           },
           {
@@ -44692,7 +44687,7 @@
                 }
               ],
               "req": "Requires Level 35",
-              "durability": "Durability 23 / 25"
+              "durability": "Durability 25 / 25"
             }
           },
           {
@@ -44883,28 +44878,28 @@
               39
             ],
             "agility": [
-              30,
-              30
+              31,
+              31
             ],
             "stamina": [
               36,
               68
             ],
             "intellect": [
-              73,
-              146
+              75,
+              148
             ],
             "spirit": [
-              76,
-              114
+              78,
+              116
             ],
             "armor": [
               0,
-              389
+              391
             ],
             "defense": [
-              179,
-              179
+              183,
+              183
             ]
           },
           "resistances": {
@@ -44921,7 +44916,7 @@
             "dps": 21,
             "offDps": 1.3,
             "hit": 0,
-            "crit": 4.8,
+            "crit": 4.6,
             "haste": 0
           },
           "ranged": {
@@ -44935,26 +44930,26 @@
           "spell": {
             "healing": 124,
             "hit": 0,
-            "crit": 6.1,
+            "crit": 6,
             "haste": 0,
             "penetration": 0,
-            "regen": 111,
+            "regen": 112,
             "regenCombat": 9
           },
           "parry": 0,
           "block": 0,
           "speed": 100,
-          "health": 1288,
-          "power": 2749,
+          "health": 1320,
+          "power": 2803,
           "powerType": "Mana",
-          "crit": 6.1,
+          "crit": 6,
           "haste": 0,
-          "dodge": 4.8,
+          "dodge": 4.7,
           "attackPower": 29,
           "spellPower": 118,
           "dps": 21
         },
-        "questsCompleted": 497,
+        "questsCompleted": 506,
         "honorableKills": 1,
         "reputations": [
           {
@@ -45002,35 +44997,35 @@
           {
             "faction": "Booty Bay",
             "standing": "Neutral",
-            "value": 1575,
+            "value": 1840,
             "max": 3000,
             "tier": 3
           },
           {
             "faction": "Ratchet",
             "standing": "Neutral",
-            "value": 1337,
+            "value": 1470,
             "max": 3000,
             "tier": 3
           },
           {
             "faction": "Gadgetzan",
             "standing": "Neutral",
-            "value": 1237,
+            "value": 1370,
             "max": 3000,
             "tier": 3
           },
           {
             "faction": "Everlook",
             "standing": "Neutral",
-            "value": 1137,
+            "value": 1270,
             "max": 3000,
             "tier": 3
           },
           {
             "faction": "Powderfuse",
             "standing": "Neutral",
-            "value": 1137,
+            "value": 1270,
             "max": 3000,
             "tier": 3
           },
@@ -45044,7 +45039,7 @@
           {
             "faction": "Bloodsail Buccaneers",
             "standing": "Hated",
-            "value": 31625,
+            "value": 30625,
             "max": 36000,
             "tier": 0
           }
@@ -45055,8 +45050,8 @@
             "Times camped": 37,
             "Health potions consumed": 3,
             "Mana potions consumed": 4,
-            "Beverages consumed": 181,
-            "Food eaten": 17,
+            "Beverages consumed": 185,
+            "Food eaten": 18,
             "Most factions at Honored or higher": 2,
             "Most Alliance factions at Exalted": 4,
             "Total factions encountered": 16,
@@ -45072,18 +45067,18 @@
             "Aku'mai kills (Blackfathom Deeps)": 1,
             "Charlga Razorflank kills (Razorfen Kraul)": 1,
             "Mekgineer Thermaplugg kills (Gnomeregan)": 2,
-            "Total kills": 4306,
-            "Total kills that grant experience or honor": 3641,
-            "Creatures killed": 4220,
+            "Total kills": 4387,
+            "Total kills that grant experience or honor": 3721,
+            "Creatures killed": 4300,
             "Different creature types killed": 8,
-            "Creature type killed the most": 2298,
-            "Critters killed": 85,
+            "Creature type killed the most": 2313,
+            "Critters killed": 86,
             "Total Honorable Kills": 1,
             "World Honorable Kills": 1,
             "Continent with the most Honorable Kills": 1,
-            "Total Killing Blows": 1870,
-            "World Killing Blows": 1557,
-            "Continent with the most Killing Blows": 1542,
+            "Total Killing Blows": 1951,
+            "World Killing Blows": 1638,
+            "Continent with the most Killing Blows": 1622,
             "Total deaths": 25,
             "Total raid and dungeon deaths": 5,
             "Total deaths in 5-player dungeons": 5,
@@ -45091,7 +45086,7 @@
             "Deaths from falling": 1,
             "Rebirthed by druids": 1,
             "Redeemed by paladins": 1,
-            "Quests completed": 419,
+            "Quests completed": 428,
             "Average quests completed per day": 0,
             "Quests abandoned": 18,
             "Professions learned": 2,
@@ -45112,7 +45107,7 @@
             "Leatherworking Patterns learned": 2,
             "Highest Tailoring skill": 241,
             "Tailoring Patterns learned": 184,
-            "Flight paths taken": 66,
+            "Flight paths taken": 67,
             "Summons accepted": 1,
             "Number of times hearthed": 32
           },
@@ -65251,7 +65246,7 @@
         "className": "Warrior",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-26T18:36:21.000Z",
+        "lastLogin": "2026-12-27T10:49:47.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -65446,7 +65441,7 @@
                 }
               ],
               "req": "Requires Level 56",
-              "durability": "Durability 91 / 100"
+              "durability": "Durability 100 / 100"
             }
           },
           {
@@ -65500,7 +65495,7 @@
                 }
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 72 / 80",
+              "durability": "Durability 79 / 80",
               "set": "Lieutenant Commander's Battlegear (4/6)"
             }
           },
@@ -65534,7 +65529,7 @@
                 "Enchanted: Attack Power +8 and Armor +32"
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 121 / 135",
+              "durability": "Durability 135 / 135",
               "set": "Lieutenant Commander's Battlegear (4/6)"
             }
           },
@@ -65568,7 +65563,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 41 / 45",
+              "durability": "Durability 45 / 45",
               "set": "Battlegear of Heroism (2/8)"
             }
           },
@@ -65601,7 +65596,7 @@
               "enchants": [
                 "Enchanted: Attack Power +8 and Armor +32"
               ],
-              "durability": "Durability 92 / 100"
+              "durability": "Durability 100 / 100"
             }
           },
           {
@@ -65634,7 +65629,7 @@
                 "Enchanted: Minor Speed Increase"
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 60 / 65",
+              "durability": "Durability 65 / 65",
               "set": "Lieutenant Commander's Battlegear (4/6)"
             }
           },
@@ -65671,7 +65666,7 @@
               "enchants": [
                 "Enchanted: Strength +7"
               ],
-              "durability": "Durability 42 / 45",
+              "durability": "Durability 45 / 45",
               "set": "Battlegear of Heroism (2/8)"
             }
           },
@@ -65708,7 +65703,7 @@
                 "Equip: Hamstring Rage cost reduced by 3."
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 41 / 45",
+              "durability": "Durability 45 / 45",
               "set": "Lieutenant Commander's Battlegear (4/6)"
             }
           },
@@ -65880,7 +65875,7 @@
                 "Enchanted: Crusader"
               ],
               "req": "Requires Level 60",
-              "durability": "Durability 83 / 90"
+              "durability": "Durability 90 / 90"
             }
           },
           {
@@ -65915,7 +65910,7 @@
                 "Enchanted: Crusader"
               ],
               "req": "Requires Level 58",
-              "durability": "Durability 81 / 90"
+              "durability": "Durability 90 / 90"
             }
           },
           {
@@ -65942,7 +65937,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 69 / 75"
+              "durability": "Durability 75 / 75"
             }
           },
           {
@@ -66050,7 +66045,7 @@
           "spellPower": 0,
           "dps": 100.6
         },
-        "questsCompleted": 1830,
+        "questsCompleted": 1867,
         "honorableKills": 2507,
         "reputations": [
           {
@@ -66063,35 +66058,35 @@
           {
             "faction": "Stormwind",
             "standing": "Revered",
-            "value": 10780,
-            "max": 21000,
-            "tier": 6
-          },
-          {
-            "faction": "Darnassus",
-            "standing": "Revered",
-            "value": 9047,
+            "value": 11625,
             "max": 21000,
             "tier": 6
           },
           {
             "faction": "Ironforge",
             "standing": "Revered",
-            "value": 7940,
+            "value": 10690,
+            "max": 21000,
+            "tier": 6
+          },
+          {
+            "faction": "Darnassus",
+            "standing": "Revered",
+            "value": 9728,
             "max": 21000,
             "tier": 6
           },
           {
             "faction": "Gnomeregan Exiles",
-            "standing": "Honored",
-            "value": 11660,
-            "max": 12000,
-            "tier": 5
+            "standing": "Revered",
+            "value": 698,
+            "max": 21000,
+            "tier": 6
           },
           {
             "faction": "Argent Dawn",
             "standing": "Honored",
-            "value": 4242,
+            "value": 4847,
             "max": 12000,
             "tier": 5
           },
@@ -66272,7 +66267,7 @@
             "Food eaten": 623,
             "Healthstones used": 1,
             "Most factions at Exalted": 1,
-            "Most factions at Revered or higher": 4,
+            "Most factions at Revered or higher": 5,
             "Most factions at Honored or higher": 15,
             "Most Alliance factions at Exalted": 8,
             "Total factions encountered": 34,
@@ -66324,11 +66319,11 @@
             "Darkmaster Gandling kills (Scholomance)": 4,
             "Baron Rivendare kills (Stratholme)": 1,
             "Onyxia kills (Onyxia's Lair)": 2,
-            "Total kills": 32204,
+            "Total kills": 32380,
             "Total kills that grant experience or honor": 21773,
-            "Creatures killed": 29233,
+            "Creatures killed": 29409,
             "Different creature types killed": 9,
-            "Creature type killed the most": 13622,
+            "Creature type killed the most": 13754,
             "Critters killed": 464,
             "Total Honorable Kills": 2507,
             "Battleground Honorable Kills": 1990,
@@ -66337,9 +66332,9 @@
             "Arathi Basin Honorable Kills": 813,
             "Warsong Gulch Honorable Kills": 142,
             "Darkspear Islands Honorable Kills": 517,
-            "Total Killing Blows": 18327,
-            "World Killing Blows": 9830,
-            "Continent with the most Killing Blows": 5111,
+            "Total Killing Blows": 18503,
+            "World Killing Blows": 10006,
+            "Continent with the most Killing Blows": 5287,
             "Battleground Killing Blows": 353,
             "Battleground with the most Killing Blows": 177,
             "Alterac Valley Killing Blows": 177,
@@ -66363,7 +66358,7 @@
             "Revived by druids": 6,
             "Spirit returned to body by shamans": 5,
             "Redeemed by paladins": 1,
-            "Quests completed": 1656,
+            "Quests completed": 1693,
             "Average quests completed per day": 0,
             "Quests abandoned": 103,
             "Professions learned": 2,
@@ -66383,11 +66378,11 @@
             "Items disenchanted": 120,
             "Highest Mining skill": 300,
             "Smelting Recipes learned": 28,
-            "Flight paths taken": 559,
+            "Flight paths taken": 569,
             "Summons accepted": 5,
             "Mage Portals taken": 11,
             "Mage portal taken most": 11,
-            "Number of times hearthed": 183,
+            "Number of times hearthed": 184,
             "Total times LOL'd": 4,
             "Total cheers": 5,
             "Total waves": 10
@@ -96173,7 +96168,7 @@
         "className": "Warrior",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-21T20:01:06.000Z",
+        "lastLogin": "2026-12-27T11:03:19.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -97164,7 +97159,7 @@
             "Spirit returned to body by shamans": 3,
             "Redeemed by paladins": 2,
             "Quests completed": 1092,
-            "Average quests completed per day": 27.3,
+            "Average quests completed per day": 24.266666666666666,
             "Quests abandoned": 132,
             "Professions learned": 2,
             "Professions at maximum skill": 2,
@@ -100511,7 +100506,7 @@
         "className": "Shaman",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-27T04:48:40.000Z",
+        "lastLogin": "2026-12-27T11:44:40.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": "the Alchemist",
@@ -100758,7 +100753,7 @@
                 }
               ],
               "req": "Requires Level 56",
-              "durability": "Durability 74 / 85"
+              "durability": "Durability 85 / 85"
             }
           },
           {
@@ -100831,7 +100826,7 @@
                 }
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 59 / 70",
+              "durability": "Durability 70 / 70",
               "set": "The Elements (1/8)"
             }
           },
@@ -100873,7 +100868,7 @@
                 "Equip: When struck in combat has a 5% chance to make you invulnerable to melee damage for 3 sec. This effect can only occur once every 10 sec."
               ],
               "req": "Requires Level 57",
-              "durability": "Durability 131 / 140"
+              "durability": "Durability 140 / 140"
             }
           },
           {
@@ -100911,7 +100906,7 @@
                 }
               ],
               "req": "Requires Level 60",
-              "durability": "Durability 33 / 40"
+              "durability": "Durability 40 / 40"
             }
           },
           {
@@ -100944,7 +100939,7 @@
                 "Enchanted: Spell Power +5 and Armor +32"
               ],
               "req": "Requires Level 56",
-              "durability": "Durability 80 / 90"
+              "durability": "Durability 90 / 90"
             }
           },
           {
@@ -100981,7 +100976,7 @@
                 "Enchanted: Speed Increase"
               ],
               "req": "Requires Level 48",
-              "durability": "Durability 56 / 60"
+              "durability": "Durability 60 / 60"
             }
           },
           {
@@ -101022,7 +101017,7 @@
                 "Enchanted: Strength +7"
               ],
               "req": "Requires Level 54",
-              "durability": "Durability 35 / 40"
+              "durability": "Durability 40 / 40"
             }
           },
           {
@@ -101058,7 +101053,7 @@
               "enchants": [
                 "Enchanted: Spell Power +6 and Armor +40"
               ],
-              "durability": "Durability 44 / 50"
+              "durability": "Durability 50 / 50"
             }
           },
           {
@@ -101136,28 +101131,24 @@
           {
             "slot": "Trinket 2",
             "slotType": "TRINKET_2",
-            "id": 280060,
-            "name": "Lucky Shovelnose Tuft",
-            "quality": "RARE",
+            "id": 833,
+            "name": "Lifestone",
+            "quality": "EPIC",
             "level": null,
             "tip": {
-              "bind": "Binds when picked up",
+              "bind": "Binds when equipped",
               "type": "Trinket",
               "sub": "Miscellaneous",
               "stats": [
                 {
-                  "t": "+11 Strength",
-                  "g": false
-                },
-                {
-                  "t": "+11 Spirit",
+                  "t": "+15 Health Per 5 Sec.",
                   "g": true
                 }
               ],
               "spells": [
-                "Use: Increases your chance to Dodge by 5% for 15 sec. (5 Min Cooldown)"
+                "Use: Restores 640 to 960 Health, increased by 1% for each 1% of your Health missing. (8 Min Cooldown)"
               ],
-              "req": "Requires Level 55"
+              "req": "Requires Level 51"
             }
           },
           {
@@ -101221,10 +101212,12 @@
                 }
               ],
               "enchants": [
-                "Enchanted: Crusader"
+                "Enchanted: Crusader",
+                "Frost Oil",
+                "Windfury 4"
               ],
               "req": "Requires Level 60",
-              "durability": "Durability 114 / 120"
+              "durability": "Durability 120 / 120"
             }
           },
           {
@@ -101261,7 +101254,7 @@
           "attributes": {
             "strength": [
               90,
-              151
+              140
             ],
             "agility": [
               48,
@@ -101277,7 +101270,7 @@
             ],
             "spirit": [
               99,
-              131
+              120
             ],
             "armor": [
               112,
@@ -101296,13 +101289,13 @@
             "shadow": 0
           },
           "melee": {
-            "min": 317.1,
-            "max": 399.1,
+            "min": 311.9,
+            "max": 393.9,
             "speed": 3.3,
-            "dps": 108.5,
-            "offDps": 23.8,
+            "dps": 106.9,
+            "offDps": 23,
             "hit": 7,
-            "crit": 15.5,
+            "crit": 15.6,
             "haste": 0
           },
           "ranged": {
@@ -101319,7 +101312,7 @@
             "crit": 15.1,
             "haste": 0,
             "penetration": 2,
-            "regen": 113,
+            "regen": 106,
             "regenCombat": 0
           },
           "parry": 5,
@@ -101328,14 +101321,14 @@
           "health": 4240,
           "power": 4630,
           "powerType": "Mana",
-          "crit": 15.5,
+          "crit": 15.6,
           "haste": 0,
           "dodge": 5.6,
-          "attackPower": 658,
+          "attackPower": 636,
           "spellPower": 215,
-          "dps": 108.5
+          "dps": 106.9
         },
-        "questsCompleted": 1342,
+        "questsCompleted": 1347,
         "honorableKills": 648,
         "reputations": [
           {
@@ -101541,23 +101534,23 @@
         ],
         "statistics": {
           "values": {
-            "Times camped": 186,
-            "Bandages used": 335,
-            "Bandage used most": 106,
+            "Times camped": 190,
+            "Bandages used": 336,
+            "Bandage used most": 107,
             "Health potions consumed": 193,
-            "Mana potions consumed": 191,
-            "Elixirs consumed": 326,
+            "Mana potions consumed": 193,
+            "Elixirs consumed": 338,
             "Flasks consumed": 4,
-            "Beverages consumed": 2225,
-            "Food eaten": 551,
+            "Beverages consumed": 2328,
+            "Food eaten": 557,
             "Healthstones used": 4,
             "Most factions at Revered or higher": 4,
             "Most factions at Honored or higher": 7,
             "Most Alliance factions at Exalted": 7,
             "Total factions encountered": 33,
             "Equipped epic items in item slots": 9,
-            "Epic items acquired": 6,
-            "Epic items looted": 3,
+            "Epic items acquired": 7,
+            "Epic items looted": 4,
             "Mounts owned": 3,
             "Total deaths from other players": 117,
             "Total deaths from opposite faction": 109,
@@ -101574,7 +101567,7 @@
             "Darkspear Islands bases assaulted": 2,
             "Duels won": 11,
             "Duels lost": 1,
-            "Total 5-player dungeons entered": 137,
+            "Total 5-player dungeons entered": 157,
             "Total 10-player raids entered": 14,
             "Total 20-player raids entered": 3,
             "Total 40-player raids entered": 2,
@@ -101594,7 +101587,7 @@
             "Amnennar the Coldbringer kills (Razorfen Downs)": 1,
             "High Inquisitor Whitemane kills (Scarlet Monastery)": 1,
             "Archaedas kills (Uldaman)": 1,
-            "Chief Ukorz Sandscalp kills (Zul'Farrak)": 49,
+            "Chief Ukorz Sandscalp kills (Zul'Farrak)": 69,
             "Princess Theradras kills (Maraudon)": 1,
             "Shade of Eranikus kills (Sunken Temple)": 4,
             "Emperor Dagran Thaurissan kills (Blackrock Depths)": 4,
@@ -101604,11 +101597,11 @@
             "Darkmaster Gandling kills (Scholomance)": 9,
             "Baron Rivendare kills (Stratholme)": 9,
             "Onyxia kills (Onyxia's Lair)": 2,
-            "Total kills": 27968,
-            "Total kills that grant experience or honor": 21999,
-            "Creatures killed": 26930,
+            "Total kills": 28288,
+            "Total kills that grant experience or honor": 22039,
+            "Creatures killed": 27250,
             "Different creature types killed": 9,
-            "Creature type killed the most": 11321,
+            "Creature type killed the most": 11479,
             "Critters killed": 390,
             "Total Honorable Kills": 648,
             "World Honorable Kills": 3,
@@ -101619,7 +101612,7 @@
             "Arathi Basin Honorable Kills": 193,
             "Warsong Gulch Honorable Kills": 163,
             "Darkspear Islands Honorable Kills": 123,
-            "Total Killing Blows": 11773,
+            "Total Killing Blows": 12130,
             "World Killing Blows": 6494,
             "Continent with the most Killing Blows": 3296,
             "Battleground Killing Blows": 31,
@@ -101646,8 +101639,8 @@
             "Revived by druids": 5,
             "Spirit returned to body by shamans": 9,
             "Redeemed by paladins": 3,
-            "Quests completed": 1220,
-            "Average quests completed per day": 26.52173913043478,
+            "Quests completed": 1225,
+            "Average quests completed per day": 26.630434782608695,
             "Quests abandoned": 70,
             "Professions learned": 2,
             "Professions at maximum skill": 2,
@@ -101664,10 +101657,10 @@
             "Alchemy Recipes learned": 154,
             "Highest Herbalism skill": 300,
             "Flight paths taken": 355,
-            "Summons accepted": 23,
-            "Mage Portals taken": 17,
+            "Summons accepted": 26,
+            "Mage Portals taken": 18,
             "Mage portal taken most": 12,
-            "Number of times hearthed": 54,
+            "Number of times hearthed": 55,
             "Number of hugs": 1,
             "Total times LOL'd": 2,
             "Total cheers": 1,
@@ -101757,7 +101750,7 @@
             {
               "boss": "Chief Ukorz Sandscalp",
               "instance": "Zul'Farrak",
-              "kills": 49
+              "kills": 69
             },
             {
               "boss": "Princess Theradras",
@@ -110473,7 +110466,7 @@
         "className": "Mage",
         "level": 41,
         "experience": 25326,
-        "lastLogin": "2026-12-24T02:15:46.000Z",
+        "lastLogin": "2026-12-27T09:42:02.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -111515,9 +111508,14 @@
         "mounts": 4,
         "pets": null,
         "achievements": {
-          "total": 24,
+          "total": 25,
           "points": 0,
           "list": [
+            {
+              "id": 62019,
+              "name": "Expert Enchanter",
+              "date": "2026-12-27T09:21:00.000Z"
+            },
             {
               "id": 61998,
               "name": "Experienced Paladin",
@@ -128516,7 +128514,7 @@
         "className": "Priest",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-27T05:24:15.000Z",
+        "lastLogin": "2026-12-27T11:12:53.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -129443,7 +129441,7 @@
             "dps": 28.9,
             "offDps": 0,
             "hit": 5.1,
-            "crit": 2.2,
+            "crit": 2.3,
             "haste": 0
           },
           "ranged": {
@@ -129482,7 +129480,7 @@
           {
             "faction": "Argent Dawn",
             "standing": "Revered",
-            "value": 5519,
+            "value": 5805,
             "max": 21000,
             "tier": 6
           },
@@ -129637,14 +129635,14 @@
         "titles": [],
         "statistics": {
           "values": {
-            "Times camped": 152,
+            "Times camped": 153,
             "Bandages used": 1,
             "Bandage used most": 1,
             "Health potions consumed": 37,
             "Mana potions consumed": 72,
             "Elixirs consumed": 236,
             "Flasks consumed": 12,
-            "Beverages consumed": 1341,
+            "Beverages consumed": 1354,
             "Food eaten": 254,
             "Healthstones used": 3,
             "Most factions at Revered or higher": 3,
@@ -129658,7 +129656,7 @@
             "Total deaths from other players": 7,
             "Duels won": 11,
             "Duels lost": 11,
-            "Total 5-player dungeons entered": 151,
+            "Total 5-player dungeons entered": 155,
             "Total 10-player raids entered": 20,
             "Total 20-player raids entered": 4,
             "Total 40-player raids entered": 2,
@@ -129671,26 +129669,26 @@
             "Amnennar the Coldbringer kills (Razorfen Downs)": 1,
             "High Inquisitor Whitemane kills (Scarlet Monastery)": 1,
             "Archaedas kills (Uldaman)": 2,
-            "Chief Ukorz Sandscalp kills (Zul'Farrak)": 48,
+            "Chief Ukorz Sandscalp kills (Zul'Farrak)": 50,
             "Princess Theradras kills (Maraudon)": 1,
             "Shade of Eranikus kills (Sunken Temple)": 4,
             "Emperor Dagran Thaurissan kills (Blackrock Depths)": 1,
             "King Gordok kills (Dire Maul)": 2,
             "Overlord Wyrmthalak kills (Lower Blackrock Spire)": 3,
             "General Drakkisath kills (Upper Blackrock Spire)": 13,
-            "Darkmaster Gandling kills (Scholomance)": 12,
+            "Darkmaster Gandling kills (Scholomance)": 13,
             "Baron Rivendare kills (Stratholme)": 15,
             "Onyxia kills (Onyxia's Lair)": 2,
-            "Total kills": 29230,
-            "Total kills that grant experience or honor": 24459,
-            "Creatures killed": 28545,
+            "Total kills": 29485,
+            "Total kills that grant experience or honor": 24660,
+            "Creatures killed": 28777,
             "Different creature types killed": 9,
-            "Creature type killed the most": 10996,
-            "Critters killed": 682,
+            "Creature type killed the most": 11071,
+            "Critters killed": 705,
             "Total Honorable Kills": 3,
             "World Honorable Kills": 3,
             "Continent with the most Honorable Kills": 2,
-            "Total Killing Blows": 12710,
+            "Total Killing Blows": 12800,
             "World Killing Blows": 6239,
             "Continent with the most Killing Blows": 3372,
             "Total deaths": 158,
@@ -129709,7 +129707,7 @@
             "Spirit returned to body by shamans": 12,
             "Redeemed by paladins": 2,
             "Quests completed": 1241,
-            "Average quests completed per day": 32.6578947368421,
+            "Average quests completed per day": 31.82051282051282,
             "Quests abandoned": 211,
             "Professions learned": 2,
             "Professions at maximum skill": 2,
@@ -129724,15 +129722,15 @@
             "Fish and other things caught": 115,
             "Highest Enchanting skill": 300,
             "Enchanting formulae learned": 203,
-            "Materials produced from disenchanting": 989,
-            "Items disenchanted": 510,
+            "Materials produced from disenchanting": 992,
+            "Items disenchanted": 513,
             "Highest Tailoring skill": 255,
             "Tailoring Patterns learned": 242,
-            "Flight paths taken": 477,
-            "Summons accepted": 22,
-            "Mage Portals taken": 35,
-            "Mage portal taken most": 19,
-            "Number of times hearthed": 187,
+            "Flight paths taken": 478,
+            "Summons accepted": 23,
+            "Mage Portals taken": 36,
+            "Mage portal taken most": 20,
+            "Number of times hearthed": 188,
             "Number of hugs": 1,
             "Total times LOL'd": 4,
             "Total cheers": 12,
@@ -129787,7 +129785,7 @@
             {
               "boss": "Chief Ukorz Sandscalp",
               "instance": "Zul'Farrak",
-              "kills": 48
+              "kills": 50
             },
             {
               "boss": "Princess Theradras",
@@ -129822,7 +129820,7 @@
             {
               "boss": "Darkmaster Gandling",
               "instance": "Scholomance",
-              "kills": 12
+              "kills": 13
             },
             {
               "boss": "Baron Rivendare",
@@ -135026,7 +135024,7 @@
         "className": "Warrior",
         "level": 49,
         "experience": 55688,
-        "lastLogin": "2026-12-26T23:46:08.000Z",
+        "lastLogin": "2026-12-27T09:18:18.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -135946,9 +135944,9 @@
             "Blacksmithing Plans learned": 110,
             "Materials produced from disenchanting": 48,
             "Items disenchanted": 25,
-            "Highest Mining skill": 228,
+            "Highest Mining skill": 229,
             "Smelting Recipes learned": 24,
-            "Flight paths taken": 120,
+            "Flight paths taken": 121,
             "Summons accepted": 1,
             "Number of times hearthed": 51,
             "Total times LOL'd": 1,
@@ -146195,7 +146193,7 @@
       "surname": "Malleotempus",
       "slug": "celcius-malleotempus",
       "rank": 4,
-      "level": 38,
+      "level": 39,
       "classId": 7,
       "className": "Shaman",
       "raceId": 3,
@@ -155502,7 +155500,7 @@
       "surname": "Swaynee",
       "slug": "hailee-swaynee",
       "rank": 4,
-      "level": 53,
+      "level": 54,
       "classId": 8,
       "className": "Mage",
       "raceId": 7,
@@ -155511,9 +155509,9 @@
         "gender": "FEMALE",
         "race": "Gnome",
         "className": "Mage",
-        "level": 53,
-        "experience": 125448,
-        "lastLogin": "2026-12-26T10:25:14.000Z",
+        "level": 54,
+        "experience": 17964,
+        "lastLogin": "2026-12-27T11:22:23.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -155526,7 +155524,7 @@
             },
             {
               "name": "Frost",
-              "points": 15
+              "points": 16
             }
           ]
         },
@@ -155534,7 +155532,7 @@
           {
             "name": "Mining",
             "type": "primary",
-            "skill": 261,
+            "skill": 263,
             "max": 300,
             "recipes": 13,
             "known": [
@@ -155759,7 +155757,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 30 / 45"
+              "durability": "Durability 27 / 45"
             }
           },
           {
@@ -155820,7 +155818,7 @@
                 }
               ],
               "req": "Requires Level 42",
-              "durability": "Durability 31 / 45"
+              "durability": "Durability 28 / 45"
             }
           },
           {
@@ -155871,7 +155869,7 @@
                 }
               ],
               "req": "Requires Level 42",
-              "durability": "Durability 52 / 80"
+              "durability": "Durability 42 / 80"
             }
           },
           {
@@ -155905,7 +155903,7 @@
                 }
               ],
               "req": "Requires Level 35",
-              "durability": "Durability 22 / 30"
+              "durability": "Durability 20 / 30"
             }
           },
           {
@@ -155938,7 +155936,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 28 / 55"
+              "durability": "Durability 24 / 55"
             }
           },
           {
@@ -155968,7 +155966,7 @@
                 }
               ],
               "req": "Requires Level 34",
-              "durability": "Durability 25 / 35"
+              "durability": "Durability 24 / 35"
             }
           },
           {
@@ -156019,7 +156017,7 @@
                 }
               ],
               "req": "Requires Level 41",
-              "durability": "Durability 20 / 25"
+              "durability": "Durability 18 / 25"
             }
           },
           {
@@ -156176,8 +156174,7 @@
                 }
               ],
               "enchants": [
-                "Enchanted: Enchant: Fiery Blaze",
-                "Accuracy"
+                "Enchanted: Enchant: Fiery Blaze"
               ],
               "req": "Requires Level 36",
               "durability": "Durability 80 / 100"
@@ -156207,7 +156204,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 53 / 65"
+              "durability": "Durability 52 / 65"
             }
           },
           {
@@ -156227,32 +156224,32 @@
         "stats": {
           "attributes": {
             "strength": [
-              23,
-              23
+              24,
+              24
             ],
             "agility": [
               36,
               36
             ],
             "stamina": [
-              40,
-              76
+              41,
+              77
             ],
             "intellect": [
-              111,
-              229
+              114,
+              232
             ],
             "spirit": [
-              104,
-              162
+              106,
+              164
             ],
             "armor": [
               30,
               484
             ],
             "defense": [
-              252,
-              252
+              254,
+              254
             ]
           },
           "resistances": {
@@ -156263,12 +156260,12 @@
             "shadow": 0
           },
           "melee": {
-            "min": 74.1,
-            "max": 111.1,
+            "min": 74.3,
+            "max": 111.3,
             "speed": 3.3,
-            "dps": 28,
-            "offDps": 0.7,
-            "hit": 0.5,
+            "dps": 28.1,
+            "offDps": 0.8,
+            "hit": 0,
             "crit": 0,
             "haste": 0
           },
@@ -156276,60 +156273,60 @@
             "ap": 0,
             "min": 36,
             "max": 68,
-            "hit": 0.5,
-            "crit": 5,
+            "hit": 0,
+            "crit": 4.9,
             "haste": 0
           },
           "spell": {
             "healing": 180,
-            "hit": 6.5,
-            "crit": 4.8,
+            "hit": 6,
+            "crit": 4.7,
             "haste": 0,
             "penetration": 0,
-            "regen": 142,
+            "regen": 143,
             "regenCombat": 10
           },
           "parry": 0,
           "block": 0,
           "speed": 100,
-          "health": 1927,
-          "power": 4479,
+          "health": 1978,
+          "power": 4533,
           "powerType": "Mana",
-          "crit": 5,
+          "crit": 4.9,
           "haste": 0,
-          "dodge": 4.6,
-          "attackPower": 13,
+          "dodge": 4.5,
+          "attackPower": 14,
           "spellPower": 129,
-          "dps": 28
+          "dps": 28.1
         },
-        "questsCompleted": 912,
+        "questsCompleted": 920,
         "honorableKills": 252,
         "reputations": [
           {
             "faction": "Stormwind",
             "standing": "Revered",
-            "value": 1730,
+            "value": 1755,
             "max": 21000,
             "tier": 6
           },
           {
             "faction": "Ironforge",
             "standing": "Revered",
-            "value": 452,
+            "value": 477,
             "max": 21000,
             "tier": 6
           },
           {
             "faction": "Gnomeregan Exiles",
             "standing": "Honored",
-            "value": 7197,
+            "value": 7222,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Darnassus",
             "standing": "Honored",
-            "value": 1488,
+            "value": 1588,
             "max": 12000,
             "tier": 5
           },
@@ -156385,7 +156382,14 @@
           {
             "faction": "Argent Dawn",
             "standing": "Neutral",
-            "value": 1511,
+            "value": 1676,
+            "max": 3000,
+            "tier": 3
+          },
+          {
+            "faction": "Cenarion Circle",
+            "standing": "Neutral",
+            "value": 450,
             "max": 3000,
             "tier": 3
           },
@@ -156393,13 +156397,6 @@
             "faction": "Theramore Expeditionary Force",
             "standing": "Neutral",
             "value": 440,
-            "max": 3000,
-            "tier": 3
-          },
-          {
-            "faction": "Cenarion Circle",
-            "standing": "Neutral",
-            "value": 375,
             "max": 3000,
             "tier": 3
           },
@@ -156442,13 +156439,13 @@
         "titles": [],
         "statistics": {
           "values": {
-            "Times camped": 117,
+            "Times camped": 120,
             "Bandages used": 95,
             "Bandage used most": 30,
-            "Health potions consumed": 90,
+            "Health potions consumed": 91,
             "Mana potions consumed": 57,
-            "Beverages consumed": 2417,
-            "Food eaten": 870,
+            "Beverages consumed": 2445,
+            "Food eaten": 890,
             "Healthstones used": 3,
             "Most factions at Revered or higher": 2,
             "Most factions at Honored or higher": 5,
@@ -156483,21 +156480,21 @@
             "Archaedas kills (Uldaman)": 2,
             "Chief Ukorz Sandscalp kills (Zul'Farrak)": 2,
             "Princess Theradras kills (Maraudon)": 1,
-            "Total kills": 11113,
-            "Total kills that grant experience or honor": 8744,
-            "Creatures killed": 10694,
+            "Total kills": 11162,
+            "Total kills that grant experience or honor": 8788,
+            "Creatures killed": 10742,
             "Different creature types killed": 9,
             "Creature type killed the most": 6025,
-            "Critters killed": 167,
+            "Critters killed": 168,
             "Total Honorable Kills": 252,
             "Battleground Honorable Kills": 184,
             "Battleground with the most Honorable Kills": 117,
             "Arathi Basin Honorable Kills": 117,
             "Warsong Gulch Honorable Kills": 67,
             "Darkspear Islands Honorable Kills": 68,
-            "Total Killing Blows": 5316,
-            "World Killing Blows": 4075,
-            "Continent with the most Killing Blows": 3492,
+            "Total Killing Blows": 5370,
+            "World Killing Blows": 4129,
+            "Continent with the most Killing Blows": 3546,
             "Battleground Killing Blows": 20,
             "Battleground with the most Killing Blows": 15,
             "Arathi Basin Killing Blows": 15,
@@ -156513,7 +156510,7 @@
             "Deaths from falling": 1,
             "Revived by druids": 3,
             "Spirit returned to body by shamans": 1,
-            "Quests completed": 813,
+            "Quests completed": 820,
             "Average quests completed per day": 0,
             "Quests abandoned": 44,
             "Professions learned": 2,
@@ -156529,13 +156526,13 @@
             "Fish and other things caught": 334,
             "Highest Engineering skill": 260,
             "Engineering Schematics learned": 168,
-            "Highest Mining skill": 261,
+            "Highest Mining skill": 262,
             "Smelting Recipes learned": 28,
-            "Flight paths taken": 167,
+            "Flight paths taken": 168,
             "Summons accepted": 18,
             "Mage Portals taken": 7,
             "Mage portal taken most": 6,
-            "Number of times hearthed": 85,
+            "Number of times hearthed": 86,
             "Number of hugs": 1,
             "Total times LOL'd": 1,
             "Total cheers": 1,
@@ -156859,9 +156856,14 @@
         "mounts": 1,
         "pets": 2,
         "achievements": {
-          "total": 23,
+          "total": 24,
           "points": 0,
           "list": [
+            {
+              "id": 770,
+              "name": "Explore Western Plaguelands",
+              "date": "2026-12-27T10:13:56.000Z"
+            },
             {
               "id": 851,
               "name": "Explore Tanaris",
@@ -164589,7 +164591,7 @@
         "className": "Hunter",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-26T23:00:49.000Z",
+        "lastLogin": "2026-12-27T11:52:36.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -164764,7 +164766,7 @@
                 "Enchanted: Agility +8"
               ],
               "req": "Requires Level 56",
-              "durability": "Durability 83 / 85"
+              "durability": "Durability 85 / 85"
             }
           },
           {
@@ -164819,7 +164821,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 67 / 70"
+              "durability": "Durability 70 / 70"
             }
           },
           {
@@ -164864,7 +164866,7 @@
                 "Enchanted: All Stats +3"
               ],
               "req": "Requires Level 56",
-              "durability": "Durability 118 / 120"
+              "durability": "Durability 120 / 120"
             }
           },
           {
@@ -164894,7 +164896,7 @@
                 }
               ],
               "req": "Requires Level 60",
-              "durability": "Durability 49 / 50"
+              "durability": "Durability 50 / 50"
             }
           },
           {
@@ -164927,7 +164929,7 @@
                 "Enchanted: Attack Power +8 and Armor +32"
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 70 / 75",
+              "durability": "Durability 75 / 75",
               "set": "Devilsaur Armor (2/2)"
             }
           },
@@ -164965,7 +164967,7 @@
                 "Enchanted: Agility +7"
               ],
               "req": "Requires Level 60",
-              "durability": "Durability 69 / 70"
+              "durability": "Durability 70 / 70"
             }
           },
           {
@@ -165001,7 +165003,7 @@
               "enchants": [
                 "Enchanted: +9 Agility"
               ],
-              "durability": "Durability 39 / 40",
+              "durability": "Durability 40 / 40",
               "set": "Beastmaster Armor (1/8)"
             }
           },
@@ -165035,7 +165037,7 @@
                 "Enchanted: Agility +10"
               ],
               "req": "Requires Level 53",
-              "durability": "Durability 34 / 35",
+              "durability": "Durability 35 / 35",
               "set": "Devilsaur Armor (2/2)"
             }
           },
@@ -165244,21 +165246,22 @@
               "enchants": [
                 "Enchanted: Scope (+7 Damage)"
               ],
-              "durability": "Durability 73 / 75"
+              "durability": "Durability 75 / 75"
             }
           },
           {
             "slot": "Ammo",
             "slotType": "AMMO",
-            "id": 11285,
-            "name": "Jagged Arrow",
-            "quality": "COMMON",
+            "id": 12654,
+            "name": "Doomshot",
+            "quality": "RARE",
             "level": null,
             "tip": {
+              "bind": "Binds when picked up",
               "type": "Ammo",
               "sub": "Arrow",
-              "damage": "Adds 13 damage per second",
-              "req": "Requires Level 40"
+              "damage": "Adds 20 damage per second",
+              "req": "Requires Level 54"
             }
           }
         ],
@@ -165289,8 +165292,8 @@
               2548
             ],
             "defense": [
-              295,
-              295
+              296,
+              296
             ]
           },
           "resistances": {
@@ -165312,8 +165315,8 @@
           },
           "ranged": {
             "ap": 1170,
-            "min": 409.8,
-            "max": 453.8,
+            "min": 433.8,
+            "max": 477.8,
             "hit": 7.9,
             "crit": 20.3,
             "haste": 12
@@ -165501,13 +165504,13 @@
         "titles": [],
         "statistics": {
           "values": {
-            "Times camped": 95,
+            "Times camped": 96,
             "Health potions consumed": 15,
-            "Mana potions consumed": 155,
-            "Elixirs consumed": 49,
+            "Mana potions consumed": 160,
+            "Elixirs consumed": 50,
             "Flasks consumed": 4,
-            "Beverages consumed": 439,
-            "Food eaten": 252,
+            "Beverages consumed": 440,
+            "Food eaten": 255,
             "Healthstones used": 1,
             "Most factions at Exalted": 1,
             "Most factions at Revered or higher": 3,
@@ -165525,7 +165528,7 @@
             "Alterac Valley battles": 44,
             "Alterac Valley victories": 20,
             "Alterac Valley towers captured": 14,
-            "Total 5-player dungeons entered": 68,
+            "Total 5-player dungeons entered": 75,
             "Total 10-player raids entered": 15,
             "Total 20-player raids entered": 4,
             "Total 40-player raids entered": 1,
@@ -165540,7 +165543,7 @@
             "Mekgineer Thermaplugg kills (Gnomeregan)": 1,
             "Amnennar the Coldbringer kills (Razorfen Downs)": 1,
             "Archaedas kills (Uldaman)": 1,
-            "Chief Ukorz Sandscalp kills (Zul'Farrak)": 8,
+            "Chief Ukorz Sandscalp kills (Zul'Farrak)": 13,
             "Princess Theradras kills (Maraudon)": 1,
             "Shade of Eranikus kills (Sunken Temple)": 2,
             "Emperor Dagran Thaurissan kills (Blackrock Depths)": 1,
@@ -165548,27 +165551,27 @@
             "General Drakkisath kills (Upper Blackrock Spire)": 2,
             "Darkmaster Gandling kills (Scholomance)": 4,
             "Baron Rivendare kills (Stratholme)": 10,
-            "Total kills": 22238,
-            "Total kills that grant experience or honor": 19569,
-            "Creatures killed": 20557,
+            "Total kills": 22284,
+            "Total kills that grant experience or honor": 19580,
+            "Creatures killed": 20603,
             "Different creature types killed": 9,
-            "Creature type killed the most": 9989,
+            "Creature type killed the most": 10020,
             "Critters killed": 182,
             "Total Honorable Kills": 1499,
             "Battleground Honorable Kills": 1499,
             "Battleground with the most Honorable Kills": 1499,
             "Alterac Valley Honorable Kills": 1499,
-            "Total Killing Blows": 8509,
+            "Total Killing Blows": 8564,
             "World Killing Blows": 5734,
             "Continent with the most Killing Blows": 2910,
             "Battleground Killing Blows": 73,
             "Battleground with the most Killing Blows": 73,
             "Alterac Valley Killing Blows": 73,
-            "Total deaths": 188,
+            "Total deaths": 189,
             "Deaths in Alterac Valley": 80,
             "Deaths from Drek'Thar": 2,
-            "Total raid and dungeon deaths": 43,
-            "Total deaths in 5-player dungeons": 10,
+            "Total raid and dungeon deaths": 44,
+            "Total deaths in 5-player dungeons": 11,
             "Total deaths in 10-player raids": 7,
             "Total deaths in 20-player raids": 23,
             "Total deaths in 40-player raids": 3,
@@ -165592,10 +165595,10 @@
             "Highest Leatherworking skill": 250,
             "Leatherworking Patterns learned": 156,
             "Flight paths taken": 269,
-            "Summons accepted": 10,
+            "Summons accepted": 11,
             "Mage Portals taken": 15,
             "Mage portal taken most": 11,
-            "Number of times hearthed": 125,
+            "Number of times hearthed": 127,
             "Number of hugs": 2,
             "Total cheers": 1,
             "Total waves": 5
@@ -165659,7 +165662,7 @@
             {
               "boss": "Chief Ukorz Sandscalp",
               "instance": "Zul'Farrak",
-              "kills": 8
+              "kills": 13
             },
             {
               "boss": "Princess Theradras",
@@ -171248,7 +171251,7 @@
       "surname": "Nightbloom",
       "slug": "laryssa-nightbloom",
       "rank": 4,
-      "level": 57,
+      "level": 58,
       "classId": 11,
       "className": "Druid",
       "raceId": 4,
@@ -171257,9 +171260,9 @@
         "gender": "FEMALE",
         "race": "Night Elf",
         "className": "Druid",
-        "level": 57,
-        "experience": 192654,
-        "lastLogin": "2026-12-26T18:08:12.000Z",
+        "level": 58,
+        "experience": 16114,
+        "lastLogin": "2026-12-27T11:51:08.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -171276,7 +171279,7 @@
             },
             {
               "name": "Restoration",
-              "points": 8
+              "points": 9
             }
           ]
         },
@@ -171284,19 +171287,21 @@
           {
             "name": "Leatherworking",
             "type": "primary",
-            "skill": 252,
+            "skill": 278,
             "max": 300,
-            "recipes": 127,
+            "recipes": 129,
             "known": [
               "Barbaric Harness",
               "Barbaric Leggings",
               "Barbaric Shoulders",
               "Black Whelp Slippers",
+              "Blue Suede Gloves",
               "Brawler's Leather Belt",
               "Brawler's Leather Legguards",
               "Brawler's Leather Pants",
               "Brawler's Leather Tunic",
               "Camp Tent",
+              "Chimeric Boots",
               "Cured Heavy Hide",
               "Cured Light Hide",
               "Cured Medium Hide",
@@ -171710,7 +171715,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 25 / 30"
+              "durability": "Durability 24 / 30"
             }
           },
           {
@@ -171881,7 +171886,7 @@
               "speed": "Speed 3.40",
               "dps": "(43.5 damage per second)",
               "spells": [
-                "Chance on hit: Deal 311 Physical damage and stun for1.5 sec. Trolls take 2 times as much damage and stun duration."
+                "Chance on hit: Deal 317 Physical damage and stun for1.5 sec. Trolls take 2 times as much damage and stun duration."
               ],
               "req": "Requires Level 45",
               "durability": "Durability 83 / 100"
@@ -171920,28 +171925,28 @@
         "stats": {
           "attributes": {
             "strength": [
-              59,
-              131
-            ],
-            "agility": [
-              62,
-              155
-            ],
-            "stamina": [
-              65,
+              60,
               132
             ],
+            "agility": [
+              63,
+              156
+            ],
+            "stamina": [
+              67,
+              134
+            ],
             "intellect": [
-              94,
-              103
+              96,
+              105
             ],
             "spirit": [
-              104,
-              104
+              106,
+              106
             ],
             "armor": [
               0,
-              1135
+              1137
             ],
             "defense": [
               274,
@@ -171956,73 +171961,73 @@
             "shadow": 0
           },
           "melee": {
-            "min": 201.3,
-            "max": 264.9,
+            "min": 205.6,
+            "max": 270.4,
             "speed": 3.4,
-            "dps": 68.6,
-            "offDps": 11.5,
+            "dps": 70,
+            "offDps": 11.8,
             "hit": 4.7,
-            "crit": 8.5,
+            "crit": 8.2,
             "haste": 0
           },
           "ranged": {
             "ap": 54,
-            "min": 15,
-            "max": 15,
+            "min": 15.2,
+            "max": 15.2,
             "hit": 4.7,
             "crit": 6,
             "haste": 0
           },
           "spell": {
-            "healing": 49,
+            "healing": 50,
             "hit": 4.7,
             "crit": 9.6,
             "haste": 0,
             "penetration": 0,
-            "regen": 96,
+            "regen": 97,
             "regenCombat": 0
           },
           "parry": 0,
           "block": 0,
           "speed": 102,
-          "health": 3046,
-          "power": 2464,
+          "health": 3114,
+          "power": 2509,
           "powerType": "Mana",
           "crit": 9.6,
           "haste": 0,
-          "dodge": 13.8,
-          "attackPower": 296,
+          "dodge": 13.6,
+          "attackPower": 298,
           "spellPower": 24,
-          "dps": 68.6
+          "dps": 70
         },
-        "questsCompleted": 1136,
+        "questsCompleted": 1139,
         "honorableKills": 1,
         "reputations": [
           {
             "faction": "Darnassus",
             "standing": "Revered",
-            "value": 6216,
+            "value": 6241,
             "max": 21000,
             "tier": 6
           },
           {
             "faction": "Stormwind",
             "standing": "Revered",
-            "value": 2640,
+            "value": 2665,
             "max": 21000,
             "tier": 6
           },
           {
             "faction": "Ironforge",
             "standing": "Honored",
-            "value": 9946,
+            "value": 9971,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Gnomeregan Exiles",
             "standing": "Honored",
-            "value": 6118,
+            "value": 6143,
             "max": 12000,
             "tier": 5
           },
@@ -172036,28 +172041,35 @@
           {
             "faction": "Gadgetzan",
             "standing": "Friendly",
-            "value": 5172,
+            "value": 5222,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Booty Bay",
             "standing": "Friendly",
-            "value": 4657,
+            "value": 4707,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Powderfuse",
             "standing": "Friendly",
-            "value": 4325,
+            "value": 4375,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Ratchet",
             "standing": "Friendly",
-            "value": 4020,
+            "value": 4070,
+            "max": 6000,
+            "tier": 4
+          },
+          {
+            "faction": "Everlook",
+            "standing": "Friendly",
+            "value": 3670,
             "max": 6000,
             "tier": 4
           },
@@ -172065,13 +172077,6 @@
             "faction": "Brotherhood of the Horse",
             "standing": "Friendly",
             "value": 3656,
-            "max": 6000,
-            "tier": 4
-          },
-          {
-            "faction": "Everlook",
-            "standing": "Friendly",
-            "value": 3570,
             "max": 6000,
             "tier": 4
           },
@@ -172092,14 +172097,7 @@
           {
             "faction": "Argent Dawn",
             "standing": "Neutral",
-            "value": 1672,
-            "max": 3000,
-            "tier": 3
-          },
-          {
-            "faction": "Stormpike Guard",
-            "standing": "Neutral",
-            "value": 0,
+            "value": 1772,
             "max": 3000,
             "tier": 3
           },
@@ -172133,9 +172131,8 @@
             "Most factions at Revered or higher": 2,
             "Most factions at Honored or higher": 6,
             "Most Alliance factions at Exalted": 4,
-            "Total factions encountered": 21,
+            "Total factions encountered": 19,
             "Mounts owned": 1,
-            "Vanity pets owned": 1,
             "Total deaths from other players": 2,
             "Total 5-player dungeons entered": 28,
             "Total 10-player raids entered": 1,
@@ -172175,7 +172172,7 @@
             "Deaths from falling": 1,
             "Resurrected by priests": 4,
             "Redeemed by paladins": 1,
-            "Quests completed": 1032,
+            "Quests completed": 1035,
             "Average quests completed per day": 0,
             "Quests abandoned": 24,
             "Professions learned": 2,
@@ -172186,13 +172183,13 @@
             "Cooking Recipes known": 80,
             "First Aid skill": 147,
             "First Aid Manuals learned": 24,
-            "Fishing skill": 195,
+            "Fishing skill": 198,
             "Fish caught": 490,
             "Fish and other things caught": 490,
             "Highest Leatherworking skill": 252,
-            "Leatherworking Patterns learned": 257,
+            "Leatherworking Patterns learned": 261,
             "Highest Skinning skill": 300,
-            "Flight paths taken": 247,
+            "Flight paths taken": 248,
             "Summons accepted": 2,
             "Number of times hearthed": 74,
             "Total facepalms": 4,
@@ -172319,8 +172316,7 @@
             {
               "name": "Character · Gear",
               "stats": [
-                "Mounts owned",
-                "Vanity pets owned"
+                "Mounts owned"
               ]
             },
             {
@@ -206051,7 +206047,7 @@
         "className": "Hunter",
         "level": 10,
         "experience": 6203,
-        "lastLogin": "2026-12-25T23:12:41.000Z",
+        "lastLogin": "2026-12-27T09:46:29.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -208741,7 +208737,7 @@
           }
         },
         "mounts": null,
-        "pets": null,
+        "pets": 1,
         "achievements": {
           "total": 8,
           "points": 0,
@@ -216567,7 +216563,7 @@
         "className": "Paladin",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-26T23:26:38.000Z",
+        "lastLogin": "2026-12-27T10:23:08.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -233184,7 +233180,7 @@
         "className": "Druid",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-26T21:54:49.000Z",
+        "lastLogin": "2026-12-27T09:53:44.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -233425,7 +233421,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 100 / 100"
+              "durability": "Durability 98 / 100"
             }
           },
           {
@@ -233483,7 +233479,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 75 / 75"
+              "durability": "Durability 71 / 75"
             }
           },
           {
@@ -233517,7 +233513,7 @@
                 }
               ],
               "req": "Requires Level 47",
-              "durability": "Durability 50 / 50"
+              "durability": "Durability 48 / 50"
             }
           },
           {
@@ -233546,7 +233542,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 35 / 35"
+              "durability": "Durability 34 / 35"
             }
           },
           {
@@ -233575,7 +233571,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 30 / 30"
+              "durability": "Durability 29 / 30"
             }
           },
           {
@@ -233812,19 +233808,19 @@
             "shadow": 9
           },
           "melee": {
-            "min": 207,
-            "max": 270.8,
+            "min": 199.9,
+            "max": 263.7,
             "speed": 3.2,
-            "dps": 74.6,
-            "offDps": 12.8,
+            "dps": 72.4,
+            "offDps": 11.7,
             "hit": 2.2,
             "crit": 1,
             "haste": 0
           },
           "ranged": {
-            "ap": 84,
-            "min": 22.2,
-            "max": 22.2,
+            "ap": 56,
+            "min": 15.2,
+            "max": 15.2,
             "hit": 2.2,
             "crit": 1,
             "haste": 0
@@ -233847,9 +233843,9 @@
           "crit": 4.9,
           "haste": 0,
           "dodge": 25.2,
-          "attackPower": 320,
+          "attackPower": 292,
           "spellPower": 0,
-          "dps": 74.6
+          "dps": 72.4
         },
         "questsCompleted": 1168,
         "honorableKills": 0,
@@ -234004,9 +234000,9 @@
             "Total factions encountered": 22,
             "Mounts owned": 2,
             "Total deaths from other players": 1,
-            "Total 5-player dungeons entered": 38,
+            "Total 5-player dungeons entered": 39,
             "Total 10-player raids entered": 1,
-            "Durgen Dirgehammer Kills (Hall of Thanes)": 1,
+            "Durgen Dirgehammer Kills (Hall of Thanes)": 2,
             "Scarlet Commander Mograine kills (Scarlet Monastery)": 1,
             "Edwin VanCleef Kills (Deadmines)": 1,
             "Rath'mael Kills (Ruins of Lordaeron)": 1,
@@ -234022,13 +234018,13 @@
             "Chief Ukorz Sandscalp kills (Zul'Farrak)": 2,
             "Princess Theradras kills (Maraudon)": 1,
             "Shade of Eranikus kills (Sunken Temple)": 1,
-            "Total kills": 10054,
+            "Total kills": 10152,
             "Total kills that grant experience or honor": 8858,
-            "Creatures killed": 10008,
+            "Creatures killed": 10106,
             "Different creature types killed": 9,
-            "Creature type killed the most": 5203,
+            "Creature type killed the most": 5244,
             "Critters killed": 46,
-            "Total Killing Blows": 4772,
+            "Total Killing Blows": 4868,
             "World Killing Blows": 3764,
             "Continent with the most Killing Blows": 2181,
             "Total deaths": 42,
@@ -234051,7 +234047,7 @@
             "Highest Alchemy skill": 300,
             "Alchemy Recipes learned": 118,
             "Highest Herbalism skill": 300,
-            "Flight paths taken": 156,
+            "Flight paths taken": 157,
             "Summons accepted": 5,
             "Number of times hearthed": 53,
             "Total times LOL'd": 10,
@@ -234061,7 +234057,7 @@
             {
               "boss": "Durgen Dirgehammer",
               "instance": "Hall of Thanes",
-              "kills": 1
+              "kills": 2
             },
             {
               "boss": "Scarlet Commander Mograine",
@@ -267261,8 +267257,8 @@
         "race": "Night Elf",
         "className": "Warrior",
         "level": 37,
-        "experience": 1159,
-        "lastLogin": "2026-12-26T08:18:54.000Z",
+        "experience": 58356,
+        "lastLogin": "2026-12-27T10:54:58.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -267313,7 +267309,7 @@
           {
             "name": "Alchemy",
             "type": "primary",
-            "skill": 283,
+            "skill": 284,
             "max": 300,
             "recipes": 16,
             "known": [
@@ -267390,7 +267386,7 @@
                 }
               ],
               "req": "Requires Level 34",
-              "durability": "Durability 56 / 60"
+              "durability": "Durability 60 / 60"
             }
           },
           {
@@ -267436,7 +267432,7 @@
                 }
               ],
               "req": "Requires Level 32",
-              "durability": "Durability 55 / 60"
+              "durability": "Durability 60 / 60"
             }
           },
           {
@@ -267474,7 +267470,7 @@
                 }
               ],
               "req": "Requires Level 24",
-              "durability": "Durability 119 / 120"
+              "durability": "Durability 120 / 120"
             }
           },
           {
@@ -267534,7 +267530,7 @@
                 }
               ],
               "req": "Requires Level 29",
-              "durability": "Durability 71 / 75"
+              "durability": "Durability 75 / 75"
             }
           },
           {
@@ -267556,7 +267552,7 @@
                 }
               ],
               "req": "Requires Level 31",
-              "durability": "Durability 48 / 50"
+              "durability": "Durability 50 / 50"
             }
           },
           {
@@ -267578,7 +267574,7 @@
                 }
               ],
               "req": "Requires Level 34",
-              "durability": "Durability 32 / 35"
+              "durability": "Durability 35 / 35"
             }
           },
           {
@@ -267606,6 +267602,26 @@
           {
             "slot": "Ring 1",
             "slotType": "FINGER_1",
+            "id": 11998,
+            "name": "Jet Loop of Stamina",
+            "quality": "UNCOMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when equipped",
+              "type": "Finger",
+              "sub": "Miscellaneous",
+              "stats": [
+                {
+                  "t": "+10 Stamina",
+                  "g": false
+                }
+              ],
+              "req": "Requires Level 37"
+            }
+          },
+          {
+            "slot": "Ring 2",
+            "slotType": "FINGER_2",
             "id": 11970,
             "name": "Spinel Ring of Stamina",
             "quality": "UNCOMMON",
@@ -267621,29 +267637,6 @@
                 }
               ],
               "req": "Requires Level 29"
-            }
-          },
-          {
-            "slot": "Ring 2",
-            "slotType": "FINGER_2",
-            "id": 270053,
-            "name": "Ring of Ruin",
-            "quality": "UNCOMMON",
-            "level": null,
-            "tip": {
-              "bind": "Binds when picked up",
-              "type": "Finger",
-              "sub": "Miscellaneous",
-              "stats": [
-                {
-                  "t": "+6 Agility",
-                  "g": false
-                },
-                {
-                  "t": "+4 Strength",
-                  "g": false
-                }
-              ]
             }
           },
           {
@@ -267699,7 +267692,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 59 / 65"
+              "durability": "Durability 65 / 65"
             }
           },
           {
@@ -267725,7 +267718,7 @@
                 }
               ],
               "req": "Requires Level 36",
-              "durability": "Durability 80 / 85"
+              "durability": "Durability 85 / 85"
             }
           },
           {
@@ -267757,15 +267750,15 @@
           "attributes": {
             "strength": [
               70,
-              97
+              93
             ],
             "agility": [
               56,
-              91
+              85
             ],
             "stamina": [
               67,
-              173
+              183
             ],
             "intellect": [
               25,
@@ -267777,11 +267770,11 @@
             ],
             "armor": [
               50,
-              2577
+              2565
             ],
             "defense": [
-              178,
-              178
+              183,
+              183
             ]
           },
           "resistances": {
@@ -267792,21 +267785,21 @@
             "shadow": 0
           },
           "melee": {
-            "min": 66.7,
-            "max": 90.9,
+            "min": 65.7,
+            "max": 89.9,
             "speed": 1.7,
-            "dps": 46.4,
+            "dps": 45.7,
             "offDps": 0,
             "hit": 0,
-            "crit": 8.2,
+            "crit": 7.9,
             "haste": 0
           },
           "ranged": {
-            "ap": 216,
-            "min": 66.7,
-            "max": 86.5,
+            "ap": 204,
+            "min": 64.2,
+            "max": 84,
             "hit": 0,
-            "crit": 0.1,
+            "crit": 0,
             "haste": 0
           },
           "spell": {
@@ -267818,47 +267811,47 @@
             "regen": 0,
             "regenCombat": 0
           },
-          "parry": 4.7,
-          "block": 9.7,
+          "parry": 4.9,
+          "block": 9.9,
           "speed": 102,
-          "health": 2860,
+          "health": 3010,
           "power": 100,
           "powerType": "Rage",
-          "crit": 8.2,
+          "crit": 7.9,
           "haste": 0,
-          "dodge": 8.2,
-          "attackPower": 302,
+          "dodge": 7.9,
+          "attackPower": 294,
           "spellPower": 0,
-          "dps": 46.4
+          "dps": 45.7
         },
-        "questsCompleted": 445,
+        "questsCompleted": 451,
         "honorableKills": 0,
         "reputations": [
           {
             "faction": "Darnassus",
             "standing": "Honored",
-            "value": 8990,
+            "value": 9190,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Stormwind",
             "standing": "Honored",
-            "value": 5928,
+            "value": 5978,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Ironforge",
             "standing": "Honored",
-            "value": 3398,
+            "value": 3448,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Gnomeregan Exiles",
             "standing": "Honored",
-            "value": 397,
+            "value": 447,
             "max": 12000,
             "tier": 5
           },
@@ -267905,6 +267898,13 @@
             "tier": 3
           },
           {
+            "faction": "Argent Dawn",
+            "standing": "Neutral",
+            "value": 450,
+            "max": 3000,
+            "tier": 3
+          },
+          {
             "faction": "Magram Clan Centaur",
             "standing": "Hostile",
             "value": 950,
@@ -267927,27 +267927,27 @@
             "Bandage used most": 26,
             "Health potions consumed": 18,
             "Elixirs consumed": 3,
-            "Food eaten": 167,
+            "Food eaten": 169,
             "Most factions at Honored or higher": 4,
             "Most Alliance factions at Exalted": 4,
-            "Total factions encountered": 15,
+            "Total factions encountered": 16,
             "Mounts owned": 1,
             "Total deaths from other players": 1,
             "Total deaths from opposite faction": 1,
             "Total 5-player dungeons entered": 1,
             "Bazil Thredd kills (Stormwind Stockade)": 1,
-            "Total kills": 2655,
-            "Total kills that grant experience or honor": 2550,
-            "Creatures killed": 2638,
+            "Total kills": 2787,
+            "Total kills that grant experience or honor": 2681,
+            "Creatures killed": 2769,
             "Different creature types killed": 8,
-            "Creature type killed the most": 1185,
-            "Critters killed": 17,
-            "Total Killing Blows": 2100,
-            "World Killing Blows": 2090,
+            "Creature type killed the most": 1313,
+            "Critters killed": 18,
+            "Total Killing Blows": 2226,
+            "World Killing Blows": 2216,
             "Continent with the most Killing Blows": 1157,
             "Total deaths": 55,
             "Deaths from falling": 1,
-            "Quests completed": 424,
+            "Quests completed": 430,
             "Average quests completed per day": 0,
             "Quests abandoned": 14,
             "Professions learned": 2,
@@ -267956,14 +267956,15 @@
             "Weapon skills at maximum skill": 13,
             "Cooking skill": 58,
             "Cooking Recipes known": 10,
-            "First Aid skill": 508,
+            "First Aid skill": 509,
             "First Aid Manuals learned": 18,
-            "Highest Alchemy skill": 283,
+            "Highest Alchemy skill": 284,
             "Alchemy Recipes learned": 34,
             "Highest Tailoring skill": 235,
             "Tailoring Patterns learned": 44,
             "Flight paths taken": 46,
-            "Number of times hearthed": 36,
+            "Summons accepted": 1,
+            "Number of times hearthed": 37,
             "Number of hugs": 2
           },
           "bosses": [
@@ -268098,6 +268099,7 @@
               "name": "Travel",
               "stats": [
                 "Flight paths taken",
+                "Summons accepted",
                 "Number of times hearthed"
               ]
             },
@@ -284556,7 +284558,7 @@
         "className": "Hunter",
         "level": 43,
         "experience": 27668,
-        "lastLogin": "2026-12-26T14:46:06.000Z",
+        "lastLogin": "2026-12-27T10:17:06.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -284691,7 +284693,7 @@
                 }
               ],
               "req": "Requires Level 40",
-              "durability": "Durability 18 / 50"
+              "durability": "Durability 15 / 50"
             }
           },
           {
@@ -284741,7 +284743,7 @@
                 }
               ],
               "req": "Requires Level 37",
-              "durability": "Durability 30 / 50"
+              "durability": "Durability 28 / 50"
             }
           },
           {
@@ -284782,7 +284784,7 @@
                 "Enchanted: Stamina +4 and Armor +32"
               ],
               "req": "Requires Level 36",
-              "durability": "Durability 42 / 85"
+              "durability": "Durability 38 / 85"
             }
           },
           {
@@ -284835,7 +284837,7 @@
               "enchants": [
                 "Enchanted: Stamina +4 and Armor +32"
               ],
-              "durability": "Durability 34 / 65"
+              "durability": "Durability 32 / 65"
             }
           },
           {
@@ -284863,7 +284865,7 @@
               "enchants": [
                 "Enchanted: Spell Power +4 and Armor +24"
               ],
-              "durability": "Durability 22 / 45"
+              "durability": "Durability 20 / 45"
             }
           },
           {
@@ -284889,7 +284891,7 @@
                 }
               ],
               "req": "Requires Level 31",
-              "durability": "Durability 18 / 30"
+              "durability": "Durability 17 / 30"
             }
           },
           {
@@ -285029,7 +285031,7 @@
                 }
               ],
               "req": "Requires Level 27",
-              "durability": "Durability 51 / 85"
+              "durability": "Durability 49 / 85"
             }
           },
           {
@@ -285074,27 +285076,27 @@
           "attributes": {
             "strength": [
               39,
-              27
+              57
             ],
             "agility": [
               90,
-              126
+              194
             ],
             "stamina": [
               65,
-              55
+              104
             ],
             "intellect": [
               46,
-              19
+              54
             ],
             "spirit": [
               52,
-              16
+              55
             ],
             "armor": [
-              4294967195,
-              246
+              88,
+              1120
             ],
             "defense": [
               194,
@@ -285104,49 +285106,49 @@
           "resistances": {
             "arcane": 0,
             "fire": 0,
-            "nature": 0,
+            "nature": 2,
             "frost": 0,
             "shadow": 0
           },
           "melee": {
-            "min": 28.8,
-            "max": 36.1,
+            "min": 145.7,
+            "max": 174.7,
             "speed": 3.2,
-            "dps": 10.1,
-            "offDps": 2.4,
+            "dps": 50.1,
+            "offDps": 14.4,
             "hit": 0,
-            "crit": 8,
+            "crit": 9.9,
             "haste": 0
           },
           "ranged": {
-            "ap": 363,
-            "min": 63.5,
-            "max": 71.1,
+            "ap": 534,
+            "min": 181.7,
+            "max": 212.2,
             "hit": 0,
-            "crit": 8.4,
+            "crit": 10.3,
             "haste": 11
           },
           "spell": {
             "healing": 4,
             "hit": 0,
-            "crit": 9,
+            "crit": 9.8,
             "haste": 0,
             "penetration": 0,
-            "regen": 22,
+            "regen": 67,
             "regenCombat": 2
           },
           "parry": 4.2,
           "block": 0,
           "speed": 102,
-          "health": 1320,
-          "power": 1229,
+          "health": 2055,
+          "power": 1740,
           "powerType": "Mana",
-          "crit": 9,
+          "crit": 10.3,
           "haste": 0,
-          "dodge": 7.2,
-          "attackPower": 264,
+          "dodge": 11,
+          "attackPower": 397,
           "spellPower": 4,
-          "dps": 10.1
+          "dps": 50.1
         },
         "questsCompleted": 642,
         "honorableKills": 1,
@@ -285256,8 +285258,8 @@
             "Times camped": 52,
             "Health potions consumed": 29,
             "Mana potions consumed": 14,
-            "Beverages consumed": 115,
-            "Food eaten": 26,
+            "Beverages consumed": 117,
+            "Food eaten": 27,
             "Most factions at Revered or higher": 1,
             "Most factions at Honored or higher": 6,
             "Most Alliance factions at Exalted": 4,
@@ -285265,23 +285267,23 @@
             "Mounts owned": 1,
             "Total deaths from other players": 1,
             "Total deaths from opposite faction": 1,
-            "Total 5-player dungeons entered": 8,
-            "Durgen Dirgehammer Kills (Hall of Thanes)": 2,
+            "Total 5-player dungeons entered": 9,
+            "Durgen Dirgehammer Kills (Hall of Thanes)": 3,
             "Edwin VanCleef Kills (Deadmines)": 2,
             "Mutanus the Devourer kills (Wailing Caverns)": 1,
             "Archmage Arugal kills (Shadowfang Keep)": 1,
             "Bazil Thredd kills (Stormwind Stockade)": 1,
             "Aku'mai kills (Blackfathom Deeps)": 1,
-            "Total kills": 6893,
+            "Total kills": 6994,
             "Total kills that grant experience or honor": 4866,
-            "Creatures killed": 6877,
+            "Creatures killed": 6977,
             "Different creature types killed": 8,
-            "Creature type killed the most": 3970,
-            "Critters killed": 15,
+            "Creature type killed the most": 4013,
+            "Critters killed": 16,
             "Total Honorable Kills": 1,
             "World Honorable Kills": 1,
             "Continent with the most Honorable Kills": 1,
-            "Total Killing Blows": 5819,
+            "Total Killing Blows": 5901,
             "World Killing Blows": 5154,
             "Continent with the most Killing Blows": 3005,
             "Total deaths": 19,
@@ -285314,7 +285316,7 @@
             {
               "boss": "Durgen Dirgehammer",
               "instance": "Hall of Thanes",
-              "kills": 2
+              "kills": 3
             },
             {
               "boss": "Edwin VanCleef",
@@ -290828,7 +290830,7 @@
         "className": "Druid",
         "level": 20,
         "experience": 4733,
-        "lastLogin": "2026-12-26T21:09:47.000Z",
+        "lastLogin": "2026-12-27T09:59:59.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -296050,7 +296052,7 @@
         "className": "Hunter",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-26T21:58:40.000Z",
+        "lastLogin": "2026-12-27T10:36:25.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -296207,7 +296209,7 @@
                 "Enchanted: Agility +8"
               ],
               "req": "Requires Level 56",
-              "durability": "Durability 83 / 85"
+              "durability": "Durability 71 / 85"
             }
           },
           {
@@ -296274,7 +296276,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 70 / 70",
+              "durability": "Durability 53 / 70",
               "set": "Beastmaster Armor (3/8)"
             }
           },
@@ -296321,7 +296323,7 @@
                 "Enchanted: All Stats +4"
               ],
               "req": "Requires Level 56",
-              "durability": "Durability 119 / 120"
+              "durability": "Durability 100 / 120"
             }
           },
           {
@@ -296351,7 +296353,7 @@
                 }
               ],
               "req": "Requires Level 60",
-              "durability": "Durability 50 / 50"
+              "durability": "Durability 40 / 50"
             }
           },
           {
@@ -296384,7 +296386,7 @@
                 "Enchanted: Agility +8"
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 74 / 75",
+              "durability": "Durability 59 / 75",
               "set": "Devilsaur Armor (2/2)"
             }
           },
@@ -296420,7 +296422,7 @@
               "spells": [
                 "Equip: Increases damage dealt by your pet by 3%."
               ],
-              "durability": "Durability 68 / 70",
+              "durability": "Durability 60 / 70",
               "set": "Beastmaster Armor (3/8)"
             }
           },
@@ -296454,7 +296456,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 40 / 40",
+              "durability": "Durability 29 / 40",
               "set": "Beastmaster Armor (3/8)"
             }
           },
@@ -296488,7 +296490,7 @@
                 "Enchanted: Agility +10"
               ],
               "req": "Requires Level 53",
-              "durability": "Durability 34 / 35",
+              "durability": "Durability 28 / 35",
               "set": "Devilsaur Armor (2/2)"
             }
           },
@@ -296651,7 +296653,7 @@
               "enchants": [
                 "Enchanted: Agility +25"
               ],
-              "durability": "Durability 99 / 100"
+              "durability": "Durability 87 / 100"
             }
           },
           {
@@ -296686,7 +296688,7 @@
                 "Enchanted: Scope (+7 Damage)"
               ],
               "req": "Requires Level 58",
-              "durability": "Durability 75 / 75"
+              "durability": "Durability 59 / 75"
             }
           },
           {
@@ -296948,7 +296950,7 @@
             "Mana potions consumed": 11,
             "Elixirs consumed": 7,
             "Beverages consumed": 1505,
-            "Food eaten": 630,
+            "Food eaten": 692,
             "Most factions at Exalted": 1,
             "Most factions at Revered or higher": 4,
             "Most factions at Honored or higher": 8,
@@ -296965,7 +296967,7 @@
             "Alterac Valley battles": 36,
             "Alterac Valley victories": 11,
             "Duels won": 1,
-            "Total 5-player dungeons entered": 115,
+            "Total 5-player dungeons entered": 136,
             "Total 10-player raids entered": 20,
             "Total 40-player raids entered": 1,
             "Durgen Dirgehammer Kills (Hall of Thanes)": 1,
@@ -296993,30 +296995,30 @@
             "Darkmaster Gandling kills (Scholomance)": 3,
             "Baron Rivendare kills (Stratholme)": 25,
             "Onyxia kills (Onyxia's Lair)": 1,
-            "Total kills": 33174,
+            "Total kills": 33342,
             "Total kills that grant experience or honor": 27206,
-            "Creatures killed": 30713,
+            "Creatures killed": 30881,
             "Different creature types killed": 9,
-            "Creature type killed the most": 15171,
+            "Creature type killed the most": 15250,
             "Critters killed": 286,
             "Total Honorable Kills": 2175,
             "Battleground Honorable Kills": 2175,
             "Battleground with the most Honorable Kills": 2175,
             "Alterac Valley Honorable Kills": 2175,
-            "Total Killing Blows": 13276,
-            "World Killing Blows": 6768,
+            "Total Killing Blows": 13463,
+            "World Killing Blows": 6772,
             "Continent with the most Killing Blows": 3539,
             "Battleground Killing Blows": 173,
             "Battleground with the most Killing Blows": 173,
             "Alterac Valley Killing Blows": 173,
-            "Total deaths": 392,
+            "Total deaths": 399,
             "Deaths in Alterac Valley": 103,
             "Deaths from Drek'Thar": 1,
-            "Total raid and dungeon deaths": 104,
-            "Total deaths in 5-player dungeons": 84,
+            "Total raid and dungeon deaths": 111,
+            "Total deaths in 5-player dungeons": 91,
             "Total deaths in 10-player raids": 20,
             "Deaths from drowning": 7,
-            "Deaths from falling": 6,
+            "Deaths from falling": 7,
             "Deaths from fire and lava": 1,
             "Resurrected by priests": 8,
             "Revived by druids": 11,
@@ -297039,11 +297041,11 @@
             "Highest Leatherworking skill": 300,
             "Leatherworking Patterns learned": 82,
             "Highest Skinning skill": 300,
-            "Flight paths taken": 299,
-            "Summons accepted": 10,
+            "Flight paths taken": 300,
+            "Summons accepted": 11,
             "Mage Portals taken": 9,
             "Mage portal taken most": 5,
-            "Number of times hearthed": 128,
+            "Number of times hearthed": 130,
             "Total waves": 1
           },
           "bosses": [
@@ -304784,8 +304786,8 @@
         "race": "Dwarf",
         "className": "Hunter",
         "level": 25,
-        "experience": 369,
-        "lastLogin": "2026-12-26T23:34:41.000Z",
+        "experience": 18657,
+        "lastLogin": "2026-12-27T10:20:42.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -304810,7 +304812,7 @@
           {
             "name": "Skinning",
             "type": "primary",
-            "skill": 149,
+            "skill": 150,
             "max": 150,
             "recipes": 2,
             "known": [
@@ -304903,7 +304905,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 40 / 40"
+              "durability": "Durability 38 / 40"
             }
           },
           {
@@ -304941,7 +304943,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 88 / 90"
+              "durability": "Durability 86 / 90"
             }
           },
           {
@@ -304991,7 +304993,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 59 / 60"
+              "durability": "Durability 56 / 60"
             }
           },
           {
@@ -305042,7 +305044,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 24 / 25"
+              "durability": "Durability 23 / 25"
             }
           },
           {
@@ -305068,7 +305070,7 @@
                 }
               ],
               "req": "Requires Level 13",
-              "durability": "Durability 24 / 25"
+              "durability": "Durability 22 / 25"
             }
           },
           {
@@ -305134,7 +305136,7 @@
                   "g": false
                 }
               ],
-              "durability": "Durability 37 / 40"
+              "durability": "Durability 35 / 40"
             }
           },
           {
@@ -305163,24 +305165,25 @@
           {
             "slot": "Ranged",
             "slotType": "RANGED",
-            "id": 279894,
-            "name": "Calibrated Blunderbuss",
-            "quality": "RARE",
+            "id": 217314,
+            "name": "Moonsight Rifle",
+            "quality": "UNCOMMON",
             "level": null,
             "tip": {
               "bind": "Binds when picked up",
               "type": "Ranged",
               "sub": "Gun",
-              "damage": "15 - 29 Damage",
-              "speed": "Speed 2.30",
-              "dps": "(9.6 damage per second)",
+              "damage": "13 - 24 Damage",
+              "speed": "Speed 1.70",
+              "dps": "(10.9 damage per second)",
               "stats": [
                 {
-                  "t": "+3 Stamina",
-                  "g": false
+                  "t": "+9 Attack Power Vs Beasts",
+                  "g": true
                 }
               ],
-              "durability": "Durability 49 / 50"
+              "req": "Requires Level 23",
+              "durability": "Durability 60 / 60"
             }
           },
           {
@@ -305210,7 +305213,7 @@
             ],
             "stamina": [
               47,
-              65
+              62
             ],
             "intellect": [
               32,
@@ -305225,8 +305228,8 @@
               561
             ],
             "defense": [
-              107,
-              108
+              112,
+              113
             ]
           },
           "resistances": {
@@ -305243,15 +305246,15 @@
             "dps": 20.3,
             "offDps": 0,
             "hit": 1,
-            "crit": 9,
+            "crit": 9.1,
             "haste": 0
           },
           "ranged": {
             "ap": 200,
-            "min": 55.9,
-            "max": 69.9,
+            "min": 43.3,
+            "max": 54.3,
             "hit": 1,
-            "crit": 9.2,
+            "crit": 9.4,
             "haste": 10
           },
           "spell": {
@@ -305263,47 +305266,47 @@
             "regen": 54,
             "regenCombat": 1
           },
-          "parry": 4.3,
+          "parry": 4.5,
           "block": 0,
           "speed": 100,
-          "health": 987,
+          "health": 942,
           "power": 1051,
           "powerType": "Mana",
           "crit": 10.3,
           "haste": 0,
-          "dodge": 8.1,
+          "dodge": 8.3,
           "attackPower": 148,
           "spellPower": 0,
           "dps": 20.3
         },
-        "questsCompleted": 185,
+        "questsCompleted": 190,
         "honorableKills": 0,
         "reputations": [
           {
             "faction": "Ironforge",
             "standing": "Honored",
-            "value": 2118,
+            "value": 2618,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Gnomeregan Exiles",
             "standing": "Honored",
-            "value": 112,
+            "value": 237,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Darnassus",
             "standing": "Friendly",
-            "value": 4685,
+            "value": 4810,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Stormwind",
             "standing": "Friendly",
-            "value": 3515,
+            "value": 3640,
             "max": 6000,
             "tier": 4
           },
@@ -305341,13 +305344,6 @@
             "value": 550,
             "max": 3000,
             "tier": 3
-          },
-          {
-            "faction": "Argent Dawn",
-            "standing": "Neutral",
-            "value": 200,
-            "max": 3000,
-            "tier": 3
           }
         ],
         "titles": [],
@@ -305356,29 +305352,29 @@
             "Times camped": 9,
             "Health potions consumed": 3,
             "Mana potions consumed": 1,
-            "Beverages consumed": 6,
+            "Beverages consumed": 8,
             "Food eaten": 15,
             "Most factions at Honored or higher": 2,
             "Most Alliance factions at Exalted": 4,
-            "Total factions encountered": 13,
+            "Total factions encountered": 12,
             "Mounts owned": 3,
             "Total 5-player dungeons entered": 6,
             "Durgen Dirgehammer Kills (Hall of Thanes)": 1,
             "Edwin VanCleef Kills (Deadmines)": 1,
             "Rath'mael Kills (Ruins of Lordaeron)": 1,
             "Mutanus the Devourer kills (Wailing Caverns)": 1,
-            "Total kills": 1587,
-            "Total kills that grant experience or honor": 1503,
-            "Creatures killed": 1582,
+            "Total kills": 1647,
+            "Total kills that grant experience or honor": 1563,
+            "Creatures killed": 1642,
             "Different creature types killed": 7,
             "Creature type killed the most": 755,
             "Critters killed": 5,
-            "Total Killing Blows": 914,
-            "World Killing Blows": 771,
-            "Continent with the most Killing Blows": 504,
+            "Total Killing Blows": 956,
+            "World Killing Blows": 813,
+            "Continent with the most Killing Blows": 546,
             "Total deaths": 6,
             "Deaths from falling": 1,
-            "Quests completed": 171,
+            "Quests completed": 176,
             "Average quests completed per day": 0,
             "Quests abandoned": 6,
             "Professions learned": 2,
@@ -305391,7 +305387,7 @@
             "Fish caught": 49,
             "Fish and other things caught": 49,
             "Highest Herbalism skill": 25,
-            "Highest Skinning skill": 149,
+            "Highest Skinning skill": 150,
             "Flight paths taken": 9,
             "Number of times hearthed": 5,
             "Total waves": 2
@@ -314679,7 +314675,7 @@
         "className": "Mage",
         "level": 46,
         "experience": 30166,
-        "lastLogin": "2026-12-26T23:34:43.000Z",
+        "lastLogin": "2026-12-27T11:51:09.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -315488,12 +315484,12 @@
             "Weapon skills at maximum skill": 5,
             "Cooking skill": 92,
             "Cooking Recipes known": 28,
-            "First Aid skill": 505,
+            "First Aid skill": 511,
             "First Aid Manuals learned": 32,
             "Fishing skill": 177,
             "Fish caught": 356,
             "Fish and other things caught": 356,
-            "Highest Alchemy skill": 243,
+            "Highest Alchemy skill": 249,
             "Alchemy Recipes learned": 82,
             "Highest Herbalism skill": 250,
             "Flight paths taken": 94,
@@ -317030,7 +317026,7 @@
       "surname": "Mage",
       "slug": "sal-mage",
       "rank": 4,
-      "level": 18,
+      "level": 19,
       "classId": 8,
       "className": "Mage",
       "raceId": 7,
@@ -317039,9 +317035,9 @@
         "gender": "MALE",
         "race": "Gnome",
         "className": "Mage",
-        "level": 18,
-        "experience": 4438,
-        "lastLogin": "2026-12-27T00:24:20.000Z",
+        "level": 19,
+        "experience": 284,
+        "lastLogin": "2026-12-27T10:20:56.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -317050,7 +317046,7 @@
           "trees": [
             {
               "name": "Arcane",
-              "points": 12
+              "points": 13
             },
             {
               "name": "Frost",
@@ -317167,7 +317163,7 @@
                 }
               ],
               "req": "Requires Level 14",
-              "durability": "Durability 60 / 60"
+              "durability": "Durability 58 / 60"
             }
           },
           {
@@ -317245,7 +317241,7 @@
                 }
               ],
               "req": "Requires Level 15",
-              "durability": "Durability 30 / 30"
+              "durability": "Durability 29 / 30"
             }
           },
           {
@@ -317301,7 +317297,7 @@
                 }
               ],
               "req": "Requires Level 15",
-              "durability": "Durability 20 / 20"
+              "durability": "Durability 18 / 20"
             }
           },
           {
@@ -317392,7 +317388,7 @@
                 }
               ],
               "req": "Requires Level 13",
-              "durability": "Durability 45 / 45"
+              "durability": "Durability 44 / 45"
             }
           }
         ],
@@ -317407,24 +317403,24 @@
               26
             ],
             "stamina": [
-              24,
-              30
+              25,
+              31
             ],
             "intellect": [
-              48,
-              67
+              49,
+              68
             ],
             "spirit": [
-              43,
-              57
+              44,
+              58
             ],
             "armor": [
               0,
               207
             ],
             "defense": [
-              81,
-              81
+              85,
+              85
             ]
           },
           "resistances": {
@@ -317441,7 +317437,7 @@
             "dps": 13.6,
             "offDps": 0.5,
             "hit": 0,
-            "crit": 4,
+            "crit": 3.9,
             "haste": 0
           },
           "ranged": {
@@ -317455,53 +317451,53 @@
           "spell": {
             "healing": 16,
             "hit": 2,
-            "crit": 4.7,
+            "crit": 4.5,
             "haste": 0,
             "penetration": 15,
-            "regen": 66,
+            "regen": 67,
             "regenCombat": 0
           },
           "parry": 0,
           "block": 0,
           "speed": 100,
-          "health": 407,
-          "power": 1109,
+          "health": 427,
+          "power": 1137,
           "powerType": "Mana",
           "crit": 5,
           "haste": 0,
-          "dodge": 4.9,
+          "dodge": 4.8,
           "attackPower": 7,
           "spellPower": 16,
           "dps": 13.6
         },
-        "questsCompleted": 154,
+        "questsCompleted": 164,
         "honorableKills": 0,
         "reputations": [
           {
             "faction": "Gnomeregan Exiles",
             "standing": "Honored",
-            "value": 18,
+            "value": 281,
             "max": 12000,
             "tier": 5
           },
           {
             "faction": "Ironforge",
             "standing": "Friendly",
-            "value": 5456,
+            "value": 5718,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Stormwind",
             "standing": "Friendly",
-            "value": 2712,
+            "value": 2900,
             "max": 6000,
             "tier": 4
           },
           {
             "faction": "Darnassus",
             "standing": "Friendly",
-            "value": 1947,
+            "value": 2547,
             "max": 6000,
             "tier": 4
           }
@@ -317511,25 +317507,25 @@
           "values": {
             "Times camped": 4,
             "Health potions consumed": 6,
-            "Beverages consumed": 63,
-            "Food eaten": 64,
+            "Beverages consumed": 65,
+            "Food eaten": 66,
             "Most factions at Honored or higher": 1,
             "Most Alliance factions at Exalted": 4,
             "Total factions encountered": 6,
             "Mounts owned": 2,
-            "Total kills": 762,
-            "Total kills that grant experience or honor": 717,
-            "Creatures killed": 761,
+            "Total kills": 818,
+            "Total kills that grant experience or honor": 764,
+            "Creatures killed": 817,
             "Different creature types killed": 6,
-            "Creature type killed the most": 494,
+            "Creature type killed the most": 511,
             "Critters killed": 1,
-            "Total Killing Blows": 662,
-            "World Killing Blows": 662,
+            "Total Killing Blows": 718,
+            "World Killing Blows": 718,
             "Continent with the most Killing Blows": 553,
             "Total deaths": 17,
             "Deaths from drowning": 1,
             "Deaths from falling": 1,
-            "Quests completed": 122,
+            "Quests completed": 132,
             "Average quests completed per day": 0,
             "Professions learned": 2,
             "Professions at maximum skill": 2,
@@ -317539,8 +317535,8 @@
             "Cooking Recipes known": 10,
             "Highest Enchanting skill": 70,
             "Enchanting formulae learned": 31,
-            "Materials produced from disenchanting": 552,
-            "Items disenchanted": 266,
+            "Materials produced from disenchanting": 560,
+            "Items disenchanted": 270,
             "Highest Tailoring skill": 55,
             "Tailoring Patterns learned": 60,
             "Flight paths taken": 6,
@@ -321837,7 +321833,7 @@
         "className": "Druid",
         "level": 20,
         "experience": 4113,
-        "lastLogin": "2026-12-26T08:22:40.000Z",
+        "lastLogin": "2026-12-27T10:57:16.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -326864,7 +326860,7 @@
       "surname": "Bloodbather",
       "slug": "kromaku-bloodbather",
       "rank": 4,
-      "level": 17,
+      "level": 18,
       "classId": 1,
       "className": "Warrior",
       "raceId": 4,
@@ -326873,9 +326869,9 @@
         "gender": "FEMALE",
         "race": "Night Elf",
         "className": "Warrior",
-        "level": 17,
-        "experience": 13138,
-        "lastLogin": "2026-12-26T04:46:03.000Z",
+        "level": 18,
+        "experience": 2724,
+        "lastLogin": "2026-12-27T11:11:22.000Z",
         "itemLevel": null,
         "achievementPoints": 1,
         "title": null,
@@ -326884,7 +326880,7 @@
           "trees": [
             {
               "name": "Arms",
-              "points": 13
+              "points": 14
             }
           ]
         },
@@ -326981,7 +326977,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 35 / 35"
+              "durability": "Durability 33 / 35"
             }
           },
           {
@@ -327019,7 +327015,7 @@
                 }
               ],
               "req": "Requires Level 11",
-              "durability": "Durability 75 / 75"
+              "durability": "Durability 72 / 75"
             }
           },
           {
@@ -327063,7 +327059,7 @@
                 }
               ],
               "req": "Requires Level 12",
-              "durability": "Durability 60 / 60"
+              "durability": "Durability 57 / 60"
             }
           },
           {
@@ -327140,7 +327136,7 @@
                 }
               ],
               "req": "Requires Level 12",
-              "durability": "Durability 25 / 25"
+              "durability": "Durability 24 / 25"
             }
           },
           {
@@ -327188,7 +327184,7 @@
               "spells": [
                 "Chance on hit: Blasts a target for 42 Fire damage."
               ],
-              "durability": "Durability 70 / 70"
+              "durability": "Durability 67 / 70"
             }
           },
           {
@@ -327233,16 +327229,16 @@
         "stats": {
           "attributes": {
             "strength": [
-              39,
-              54
+              41,
+              56
             ],
             "agility": [
-              37,
-              42
+              38,
+              43
             ],
             "stamina": [
-              39,
-              46
+              40,
+              47
             ],
             "intellect": [
               22,
@@ -327254,11 +327250,11 @@
             ],
             "armor": [
               50,
-              845
+              847
             ],
             "defense": [
-              84,
-              84
+              86,
+              86
             ]
           },
           "resistances": {
@@ -327269,21 +327265,21 @@
             "shadow": 0
           },
           "melee": {
-            "min": 72.7,
-            "max": 93.7,
+            "min": 74.2,
+            "max": 95.2,
             "speed": 3.1,
-            "dps": 26.8,
-            "offDps": 5.7,
+            "dps": 27.3,
+            "offDps": 5.9,
             "hit": 0,
-            "crit": 6.1,
+            "crit": 5.9,
             "haste": 0
           },
           "ranged": {
-            "ap": 94,
-            "min": 27.4,
-            "max": 34.4,
+            "ap": 97,
+            "min": 27.9,
+            "max": 34.9,
             "hit": 0,
-            "crit": 2.8,
+            "crit": 2.5,
             "haste": 0
           },
           "spell": {
@@ -327295,18 +327291,18 @@
             "regen": 0,
             "regenCombat": 0
           },
-          "parry": 7,
-          "block": 5,
+          "parry": 6.8,
+          "block": 4.8,
           "speed": 102,
-          "health": 564,
+          "health": 593,
           "power": 100,
           "powerType": "Rage",
-          "crit": 6.1,
+          "crit": 5.9,
           "haste": 0,
-          "dodge": 7.1,
-          "attackPower": 152,
+          "dodge": 6.8,
+          "attackPower": 159,
           "spellPower": 0,
-          "dps": 26.8
+          "dps": 27.3
         },
         "questsCompleted": 132,
         "honorableKills": 0,
@@ -327351,26 +327347,26 @@
         "statistics": {
           "values": {
             "Times camped": 4,
-            "Bandages used": 23,
-            "Bandage used most": 16,
-            "Health potions consumed": 2,
+            "Bandages used": 25,
+            "Bandage used most": 18,
+            "Health potions consumed": 3,
             "Elixirs consumed": 11,
-            "Food eaten": 32,
+            "Food eaten": 33,
             "Most factions at Honored or higher": 1,
             "Most Alliance factions at Exalted": 4,
             "Total factions encountered": 7,
             "Mounts owned": 1,
             "Total 5-player dungeons entered": 1,
             "Durgen Dirgehammer Kills (Hall of Thanes)": 1,
-            "Total kills": 833,
-            "Total kills that grant experience or honor": 767,
-            "Creatures killed": 812,
+            "Total kills": 889,
+            "Total kills that grant experience or honor": 809,
+            "Creatures killed": 868,
             "Different creature types killed": 7,
-            "Creature type killed the most": 403,
+            "Creature type killed the most": 430,
             "Critters killed": 21,
-            "Total Killing Blows": 683,
-            "World Killing Blows": 654,
-            "Continent with the most Killing Blows": 334,
+            "Total Killing Blows": 741,
+            "World Killing Blows": 712,
+            "Continent with the most Killing Blows": 378,
             "Total deaths": 4,
             "Total raid and dungeon deaths": 1,
             "Total deaths in 5-player dungeons": 1,
@@ -327392,7 +327388,7 @@
             "Highest Engineering skill": 150,
             "Engineering Schematics learned": 25,
             "Flight paths taken": 3,
-            "Number of times hearthed": 5
+            "Number of times hearthed": 6
           },
           "bosses": [
             {
@@ -335554,7 +335550,7 @@
         "className": "Paladin",
         "level": 60,
         "experience": 0,
-        "lastLogin": "2026-12-26T23:16:20.000Z",
+        "lastLogin": "2026-12-27T10:24:17.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -335679,7 +335675,7 @@
                 }
               ],
               "req": "Requires Level 58",
-              "durability": "Durability 72 / 80"
+              "durability": "Durability 80 / 80"
             }
           },
           {
@@ -335740,7 +335736,7 @@
                 }
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 71 / 80",
+              "durability": "Durability 80 / 80",
               "set": "Battlegear of Valor (1/8)"
             }
           },
@@ -335787,7 +335783,7 @@
                 }
               ],
               "req": "Requires Level 55",
-              "durability": "Durability 123 / 135"
+              "durability": "Durability 135 / 135"
             }
           },
           {
@@ -335817,7 +335813,7 @@
                 }
               ],
               "req": "Requires Level 58",
-              "durability": "Durability 41 / 45"
+              "durability": "Durability 45 / 45"
             }
           },
           {
@@ -335851,7 +335847,7 @@
                 }
               ],
               "req": "Requires Level 58",
-              "durability": "Durability 91 / 100"
+              "durability": "Durability 100 / 100"
             }
           },
           {
@@ -335881,7 +335877,7 @@
                 }
               ],
               "req": "Requires Level 54",
-              "durability": "Durability 59 / 65",
+              "durability": "Durability 65 / 65",
               "set": "Lightforge Armor (2/8)"
             }
           },
@@ -335915,7 +335911,7 @@
                   "g": true
                 }
               ],
-              "durability": "Durability 40 / 45",
+              "durability": "Durability 45 / 45",
               "set": "Soulforge Armor (1/8)"
             }
           },
@@ -335950,7 +335946,7 @@
                 }
               ],
               "req": "Requires Level 54",
-              "durability": "Durability 40 / 45",
+              "durability": "Durability 45 / 45",
               "set": "Lightforge Armor (2/8)"
             }
           },
@@ -336126,7 +336122,7 @@
                 }
               ],
               "req": "Requires Level 59",
-              "durability": "Durability 95 / 105"
+              "durability": "Durability 105 / 105"
             }
           },
           {
@@ -336152,7 +336148,7 @@
                 }
               ],
               "req": "Requires Level 60",
-              "durability": "Durability 107 / 120"
+              "durability": "Durability 120 / 120"
             }
           },
           {
@@ -336394,13 +336390,6 @@
             "tier": 3
           },
           {
-            "faction": "The Watchers",
-            "standing": "Neutral",
-            "value": 0,
-            "max": 3000,
-            "tier": 3
-          },
-          {
             "faction": "Timbermaw Hold",
             "standing": "Unfriendly",
             "value": 700,
@@ -336437,7 +336426,7 @@
             "Most factions at Revered or higher": 1,
             "Most factions at Honored or higher": 6,
             "Most Alliance factions at Exalted": 5,
-            "Total factions encountered": 26,
+            "Total factions encountered": 25,
             "Equipped epic items in item slots": 4,
             "Epic items acquired": 2,
             "Mounts owned": 4,
@@ -336494,7 +336483,7 @@
             "Resurrected by priests": 4,
             "Revived by druids": 1,
             "Spirit returned to body by shamans": 4,
-            "Quests completed": 818,
+            "Quests completed": 817,
             "Average quests completed per day": 0,
             "Quests abandoned": 190,
             "Professions learned": 2,
@@ -336502,7 +336491,7 @@
             "Secondary skills at maximum skill": 2,
             "Weapon skills at maximum skill": 7,
             "Cooking skill": 53,
-            "Cooking Recipes known": 16,
+            "Cooking Recipes known": 14,
             "First Aid skill": 335,
             "First Aid Manuals learned": 6,
             "Highest Alchemy skill": 300,
@@ -342245,12 +342234,668 @@
       "surname": "Summon",
       "slug": "joe-summon",
       "rank": 4,
-      "level": 12,
+      "level": 17,
       "classId": 9,
       "className": "Warlock",
       "raceId": 1,
       "race": "Human",
-      "details": null,
+      "details": {
+        "gender": "FEMALE",
+        "race": "Human",
+        "className": "Warlock",
+        "level": 14,
+        "experience": 10273,
+        "lastLogin": "2026-12-27T05:35:43.000Z",
+        "itemLevel": null,
+        "achievementPoints": 0,
+        "title": null,
+        "spec": {
+          "name": "Affliction",
+          "trees": [
+            {
+              "name": "Affliction",
+              "points": 10
+            }
+          ]
+        },
+        "professions": [
+          {
+            "name": "Skinning",
+            "type": "primary",
+            "skill": 81,
+            "max": 150,
+            "recipes": 2,
+            "known": [
+              "Camp Chair",
+              "Skinning"
+            ]
+          },
+          {
+            "name": "Cooking",
+            "type": "secondary",
+            "skill": 1,
+            "max": 75,
+            "recipes": 4,
+            "known": [
+              "Basic Campfire",
+              "Charred Wolf Meat",
+              "Herb Baked Egg",
+              "Roasted Boar Meat"
+            ]
+          }
+        ],
+        "equipment": [
+          {
+            "slot": "Shirt",
+            "slotType": "SHIRT",
+            "id": 6097,
+            "name": "Acolyte's Shirt",
+            "quality": "COMMON",
+            "level": null,
+            "tip": {
+              "type": "Shirt",
+              "sub": "Miscellaneous"
+            }
+          },
+          {
+            "slot": "Chest",
+            "slotType": "CHEST",
+            "id": 1561,
+            "name": "Harvester's Robe",
+            "quality": "UNCOMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when picked up",
+              "type": "Chest",
+              "sub": "Cloth",
+              "armor": "28 Armor",
+              "stats": [
+                {
+                  "t": "+2 Spell Power",
+                  "g": true
+                },
+                {
+                  "t": "+2 Spirit",
+                  "g": true
+                }
+              ],
+              "durability": "Durability 50 / 50"
+            }
+          },
+          {
+            "slot": "Waist",
+            "slotType": "WAIST",
+            "id": 983,
+            "name": "Red Linen Sash",
+            "quality": "COMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when picked up",
+              "type": "Waist",
+              "sub": "Cloth",
+              "armor": "9 Armor",
+              "durability": "Durability 13 / 16"
+            }
+          },
+          {
+            "slot": "Legs",
+            "slotType": "LEGS",
+            "id": 2970,
+            "name": "Spellbinder Pants",
+            "quality": "UNCOMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when equipped",
+              "type": "Legs",
+              "sub": "Cloth",
+              "armor": "25 Armor",
+              "stats": [
+                {
+                  "t": "+3 Intellect",
+                  "g": false
+                },
+                {
+                  "t": "+2 Stamina",
+                  "g": false
+                }
+              ],
+              "req": "Requires Level 11",
+              "durability": "Durability 38 / 40"
+            }
+          },
+          {
+            "slot": "Feet",
+            "slotType": "FEET",
+            "id": 6537,
+            "name": "Willow Boots of Holy Wrath",
+            "quality": "UNCOMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when equipped",
+              "type": "Feet",
+              "sub": "Cloth",
+              "armor": "19 Armor",
+              "stats": [
+                {
+                  "t": "+4 Holy Damage",
+                  "g": true
+                }
+              ],
+              "req": "Requires Level 10",
+              "durability": "Durability 25 / 25"
+            }
+          },
+          {
+            "slot": "Wrist",
+            "slotType": "WRIST",
+            "id": 3373,
+            "name": "Patchwork Bracers",
+            "quality": "POOR",
+            "level": null,
+            "tip": {
+              "type": "Wrist",
+              "sub": "Cloth",
+              "armor": "7 Armor",
+              "req": "Requires Level 4",
+              "durability": "Durability 12 / 16"
+            }
+          },
+          {
+            "slot": "Hands",
+            "slotType": "HANDS",
+            "id": 1479,
+            "name": "Salma's Oven Mitts",
+            "quality": "COMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when picked up",
+              "type": "Hands",
+              "sub": "Cloth",
+              "armor": "13 Armor",
+              "durability": "Durability 16 / 16"
+            }
+          },
+          {
+            "slot": "Back",
+            "slotType": "BACK",
+            "id": 2165,
+            "name": "Old Blanchy's Blanket",
+            "quality": "COMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when picked up",
+              "type": "Back",
+              "sub": "Cloth",
+              "armor": "9 Armor"
+            }
+          },
+          {
+            "slot": "Main Hand",
+            "slotType": "MAIN_HAND",
+            "id": 2140,
+            "name": "Carving Knife of the Falcon",
+            "quality": "UNCOMMON",
+            "level": null,
+            "tip": {
+              "bind": "Binds when equipped",
+              "type": "One-Hand",
+              "sub": "Dagger",
+              "damage": "6 - 13 Damage",
+              "speed": "Speed 1.60",
+              "dps": "(5.9 damage per second)",
+              "stats": [
+                {
+                  "t": "+1 Intellect",
+                  "g": false
+                },
+                {
+                  "t": "+1 Agility",
+                  "g": false
+                }
+              ],
+              "req": "Requires Level 6",
+              "durability": "Durability 30 / 30"
+            }
+          }
+        ],
+        "stats": {
+          "attributes": {
+            "strength": [
+              24,
+              24
+            ],
+            "agility": [
+              25,
+              26
+            ],
+            "stamina": [
+              28,
+              30
+            ],
+            "intellect": [
+              36,
+              40
+            ],
+            "spirit": [
+              37,
+              42
+            ],
+            "armor": [
+              0,
+              162
+            ],
+            "defense": [
+              67,
+              67
+            ]
+          },
+          "resistances": {
+            "arcane": 0,
+            "fire": 0,
+            "nature": 0,
+            "frost": 0,
+            "shadow": 0
+          },
+          "melee": {
+            "min": 7.6,
+            "max": 14.6,
+            "speed": 1.6,
+            "dps": 6.9,
+            "offDps": 0.8,
+            "hit": 0,
+            "crit": 5.8,
+            "haste": 0
+          },
+          "ranged": {
+            "ap": 0,
+            "min": 1,
+            "max": 1,
+            "hit": 0,
+            "crit": 3.4,
+            "haste": 0
+          },
+          "spell": {
+            "healing": 2,
+            "hit": 0,
+            "crit": 5.8,
+            "haste": 0,
+            "penetration": 0,
+            "regen": 52,
+            "regenCombat": 0
+          },
+          "parry": 0,
+          "block": 0,
+          "speed": 100,
+          "health": 318,
+          "power": 577,
+          "powerType": "Mana",
+          "crit": 5.8,
+          "haste": 0,
+          "dodge": 5,
+          "attackPower": 14,
+          "spellPower": 2,
+          "dps": 6.9
+        },
+        "questsCompleted": 110,
+        "honorableKills": 0,
+        "reputations": [
+          {
+            "faction": "Stormwind",
+            "standing": "Honored",
+            "value": 0,
+            "max": 12000,
+            "tier": 5
+          },
+          {
+            "faction": "Ironforge",
+            "standing": "Friendly",
+            "value": 250,
+            "max": 6000,
+            "tier": 4
+          },
+          {
+            "faction": "Darnassus",
+            "standing": "Friendly",
+            "value": 250,
+            "max": 6000,
+            "tier": 4
+          },
+          {
+            "faction": "Gnomeregan Exiles",
+            "standing": "Friendly",
+            "value": 250,
+            "max": 6000,
+            "tier": 4
+          }
+        ],
+        "titles": [],
+        "statistics": {
+          "values": {
+            "Times camped": 9,
+            "Health potions consumed": 6,
+            "Mana potions consumed": 2,
+            "Beverages consumed": 1,
+            "Food eaten": 12,
+            "Healthstones used": 10,
+            "Most factions at Honored or higher": 1,
+            "Most Alliance factions at Exalted": 4,
+            "Total factions encountered": 6,
+            "Mounts owned": 3,
+            "Total kills": 580,
+            "Total kills that grant experience or honor": 576,
+            "Creatures killed": 579,
+            "Different creature types killed": 5,
+            "Creature type killed the most": 392,
+            "Critters killed": 1,
+            "Total Killing Blows": 587,
+            "World Killing Blows": 587,
+            "Continent with the most Killing Blows": 587,
+            "Total deaths": 5,
+            "Quests completed": 86,
+            "Average quests completed per day": 0,
+            "Quests abandoned": 1,
+            "Professions learned": 1,
+            "Professions at maximum skill": 1,
+            "Secondary skills at maximum skill": 1,
+            "Weapon skills at maximum skill": 3,
+            "Cooking skill": 1,
+            "Cooking Recipes known": 10,
+            "Highest Skinning skill": 80,
+            "Flight paths taken": 3,
+            "Number of times hearthed": 4
+          },
+          "bosses": [],
+          "groups": [
+            {
+              "name": "Character",
+              "stats": [
+                "Times camped"
+              ]
+            },
+            {
+              "name": "Character · Consumables",
+              "stats": [
+                "Health potions consumed",
+                "Mana potions consumed",
+                "Beverages consumed",
+                "Food eaten",
+                "Healthstones used"
+              ]
+            },
+            {
+              "name": "Character · Reputation",
+              "stats": [
+                "Most factions at Honored or higher",
+                "Most Alliance factions at Exalted",
+                "Total factions encountered"
+              ]
+            },
+            {
+              "name": "Character · Gear",
+              "stats": [
+                "Mounts owned"
+              ]
+            },
+            {
+              "name": "Kills",
+              "stats": [
+                "Total kills",
+                "Total kills that grant experience or honor"
+              ]
+            },
+            {
+              "name": "Kills · Creatures",
+              "stats": [
+                "Creatures killed",
+                "Different creature types killed",
+                "Creature type killed the most",
+                "Critters killed"
+              ]
+            },
+            {
+              "name": "Kills · Killing Blows",
+              "stats": [
+                "Total Killing Blows",
+                "World Killing Blows",
+                "Continent with the most Killing Blows"
+              ]
+            },
+            {
+              "name": "Deaths",
+              "stats": [
+                "Total deaths"
+              ]
+            },
+            {
+              "name": "Quests",
+              "stats": [
+                "Quests completed",
+                "Average quests completed per day",
+                "Quests abandoned"
+              ]
+            },
+            {
+              "name": "Skills",
+              "stats": [
+                "Professions learned",
+                "Professions at maximum skill",
+                "Secondary skills at maximum skill",
+                "Weapon skills at maximum skill"
+              ]
+            },
+            {
+              "name": "Skills · Secondary Skills",
+              "stats": [
+                "Cooking skill",
+                "Cooking Recipes known"
+              ]
+            },
+            {
+              "name": "Skills · Professions",
+              "stats": [
+                "Highest Skinning skill"
+              ]
+            },
+            {
+              "name": "Travel",
+              "stats": [
+                "Flight paths taken",
+                "Number of times hearthed"
+              ]
+            }
+          ]
+        },
+        "render": {
+          "main": "https://render.worldofwarcraft.com/forever-eu/character/6945/177/197489585-main-raw.png",
+          "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6945/177/197489585-avatar.jpg",
+          "box": {
+            "x": 680,
+            "y": 422,
+            "w": 219,
+            "h": 554,
+            "W": 1600,
+            "H": 1200
+          }
+        },
+        "mounts": 4,
+        "pets": 8,
+        "achievements": {
+          "total": 34,
+          "points": 0,
+          "list": [
+            {
+              "id": 62046,
+              "name": "Master of Alterac Valley",
+              "date": "2026-12-25T16:16:00.000Z"
+            },
+            {
+              "id": 62014,
+              "name": "Artisan Alchemist",
+              "date": "2026-12-23T10:42:00.000Z"
+            },
+            {
+              "id": 62013,
+              "name": "Expert Alchemist",
+              "date": "2026-12-23T09:54:00.000Z"
+            },
+            {
+              "id": 62012,
+              "name": "Journeyman Alchemist",
+              "date": "2026-12-23T09:32:00.000Z"
+            },
+            {
+              "id": 61999,
+              "name": "Master Paladin",
+              "date": "2026-12-23T08:25:00.000Z"
+            },
+            {
+              "id": 765,
+              "name": "Explore Badlands",
+              "date": "2026-12-20T04:12:00.000Z"
+            },
+            {
+              "id": 61998,
+              "name": "Experienced Paladin",
+              "date": "2026-12-18T02:04:00.000Z"
+            },
+            {
+              "id": 62023,
+              "name": "Artisan Engineer",
+              "date": "2026-12-16T07:06:00.000Z"
+            },
+            {
+              "id": 62022,
+              "name": "Expert Engineer",
+              "date": "2026-12-16T06:47:00.000Z"
+            },
+            {
+              "id": 62021,
+              "name": "Journeyman Engineer",
+              "date": "2026-12-16T05:53:00.000Z"
+            },
+            {
+              "id": 627,
+              "name": "Explore Dun Morogh",
+              "date": "2026-12-13T19:34:00.000Z"
+            },
+            {
+              "id": 62054,
+              "name": "Lord Valthalak Laid to Rest",
+              "date": "2026-12-13T14:47:00.000Z"
+            },
+            {
+              "id": 61997,
+              "name": "Novice Paladin",
+              "date": "2026-12-13T10:25:00.000Z"
+            },
+            {
+              "id": 841,
+              "name": "Explore Wetlands",
+              "date": "2026-12-08T12:24:00.000Z"
+            },
+            {
+              "id": 779,
+              "name": "Explore Loch Modan",
+              "date": "2026-12-08T12:16:00.000Z"
+            },
+            {
+              "id": 775,
+              "name": "Explore Burning Steppes",
+              "date": "2026-12-08T12:01:00.000Z"
+            },
+            {
+              "id": 776,
+              "name": "Explore Elwynn Forest",
+              "date": "2026-12-08T11:53:00.000Z"
+            },
+            {
+              "id": 782,
+              "name": "Explore Swamp of Sorrows",
+              "date": "2026-11-27T22:43:00.000Z"
+            },
+            {
+              "id": 62020,
+              "name": "Artisan Enchanter",
+              "date": "2026-11-27T00:03:00.000Z"
+            },
+            {
+              "id": 62019,
+              "name": "Expert Enchanter",
+              "date": "2026-11-26T23:00:00.000Z"
+            },
+            {
+              "id": 62018,
+              "name": "Journeyman Enchanter",
+              "date": "2026-11-26T22:01:00.000Z"
+            },
+            {
+              "id": 62026,
+              "name": "Artisan Leatherworker",
+              "date": "2026-11-26T21:10:00.000Z"
+            },
+            {
+              "id": 62025,
+              "name": "Expert Leatherworker",
+              "date": "2026-11-24T18:37:00.000Z"
+            },
+            {
+              "id": 61504,
+              "name": "Master Druid",
+              "date": "2026-11-24T16:27:00.000Z"
+            },
+            {
+              "id": 62356,
+              "name": "Explore Mount Hyjal",
+              "date": "2026-11-23T22:25:00.000Z"
+            },
+            {
+              "id": 853,
+              "name": "Explore Felwood",
+              "date": "2026-11-22T09:40:00.000Z"
+            },
+            {
+              "id": 774,
+              "name": "Explore Searing Gorge",
+              "date": "2026-11-21T15:28:00.000Z"
+            },
+            {
+              "id": 62354,
+              "name": "Explore Riverglades",
+              "date": "2026-11-19T13:34:00.000Z"
+            },
+            {
+              "id": 61503,
+              "name": "Experienced Druid",
+              "date": "2026-11-19T12:05:00.000Z"
+            },
+            {
+              "id": 62024,
+              "name": "Journeyman Leatherworker",
+              "date": "2026-11-14T19:45:00.000Z"
+            },
+            {
+              "id": 780,
+              "name": "Explore Redridge Mountains",
+              "date": "2026-11-14T11:58:00.000Z"
+            },
+            {
+              "id": 61502,
+              "name": "Novice Druid",
+              "date": "2026-11-13T20:54:00.000Z"
+            },
+            {
+              "id": 844,
+              "name": "Explore Darkshore",
+              "date": "2026-11-11T15:31:00.000Z"
+            },
+            {
+              "id": 855,
+              "name": "Explore Moonglade",
+              "date": "2026-11-10T17:34:00.000Z"
+            }
+          ]
+        }
+      },
       "detailsStale": false
     },
     {
@@ -342269,7 +342914,7 @@
         "className": "Rogue",
         "level": 22,
         "experience": 8834,
-        "lastLogin": "2026-12-27T01:16:08.000Z",
+        "lastLogin": "2026-12-27T08:57:00.000Z",
         "itemLevel": null,
         "achievementPoints": 0,
         "title": null,
@@ -344073,7 +344718,7 @@
       "surname": "Redbard",
       "slug": "john-redbard",
       "rank": 4,
-      "level": 5,
+      "level": 7,
       "classId": 7,
       "className": "Shaman",
       "raceId": 3,
@@ -345952,6 +346597,7 @@
       "11995": "https://render.worldofwarcraft.com/forever-eu/icons/56/133347.jpg",
       "11996": "https://render.worldofwarcraft.com/forever-eu/icons/56/133355.jpg",
       "11997": "https://render.worldofwarcraft.com/forever-eu/icons/56/133350.jpg",
+      "11998": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
       "11999": "https://render.worldofwarcraft.com/forever-eu/icons/56/133344.jpg",
       "12002": "https://render.worldofwarcraft.com/forever-eu/icons/56/133346.jpg",
       "12004": "https://render.worldofwarcraft.com/forever-eu/icons/56/133343.jpg",
@@ -346028,6 +346674,7 @@
       "12608": "https://render.worldofwarcraft.com/forever-eu/icons/56/133770.jpg",
       "12640": "https://render.worldofwarcraft.com/forever-eu/icons/56/133138.jpg",
       "12641": "https://render.worldofwarcraft.com/forever-eu/icons/56/132629.jpg",
+      "12654": "https://render.worldofwarcraft.com/forever-eu/icons/56/132169.jpg",
       "12709": "https://render.worldofwarcraft.com/forever-eu/icons/56/135343.jpg",
       "12776": "https://render.worldofwarcraft.com/forever-eu/icons/56/133042.jpg",
       "12846": "https://render.worldofwarcraft.com/forever-eu/icons/56/133440.jpg",
@@ -350503,6 +351150,7 @@
       "11995": true,
       "11996": true,
       "11997": true,
+      "11998": true,
       "11999": true,
       "12002": true,
       "12004": true,
@@ -350579,6 +351227,7 @@
       "12608": true,
       "12640": true,
       "12641": true,
+      "12654": true,
       "12709": true,
       "12776": true,
       "12846": true,
